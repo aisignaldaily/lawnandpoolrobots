@@ -1,12 +1,12 @@
 # Lawn and Pool Robots (lawnandpoolrobots.com)
 
-Affiliate review site: robot lawn mowers, robotic pool cleaners, and their setup and care. Owner: Raheel. All site email (hello@lawnandpoolrobots.com), notifications and questions go to raheelsohail@gmail.com. Timezone America/Chicago. Sister sites: stillwaterandsteam.com, teeroomjournal.com (do not cross-link heavily).
+Affiliate review site: robot lawn mowers, robotic pool cleaners, pool heat pumps, robot and battery snow blowers, and their setup and care. Owner: Raheel. All site email (hello@lawnandpoolrobots.com), notifications and questions go to raheelsohail@gmail.com. Timezone America/Chicago. Sister sites: stillwaterandsteam.com, teeroomjournal.com (do not cross-link heavily).
 
 ## How the site works
 - Static site. Edit sources, run `python3 build.py`, commit BOTH sources and `public/`, push to `main`.
 - Cloudflare Pages serves `public/` (no build command). Pushing to `main` deploys in ~1 minute.
 - `src/pages/*.html`: page bodies with front matter (title, description). `{{guides:<hub>}}`, `{{guides:all}}`, `{{latest:N}}` insert guide cards.
-- `src/guides/<slug>.md`: articles. Front matter: title, description, hub (robot-mowers|pool-robots|setup-care), type (Buying guide|Comparison|How-to|Deals|Review), date, updated (YYYY-MM-DD), minutes, optional `draft: true`.
+- `src/guides/<slug>.md`: articles. Front matter: title, description, hub (robot-mowers|pool-robots|snow-clearing|setup-care), type (Buying guide|Comparison|How-to|Deals|Review), date, updated (YYYY-MM-DD), minutes, optional `draft: true`.
 - `static/`: style.css, favicon, robots.txt, `_redirects` (affiliate short links `/go/<name>`). `ga_id.txt` holds the Google Analytics ID.
 - `social/<slug>.md`: social kit per guide (not published).
 - Commit as "Lawn and Pool Robots" <aisignaldaily.news@gmail.com>; push with `git -c push.negotiate=true push origin HEAD:main`.
@@ -24,4 +24,5 @@ Affiliate review site: robot lawn mowers, robotic pool cleaners, and their setup
 Searcher-wording title and H2s; answer-first sentence under the title and every H2; one ORIGINAL cross-brand table (8-12 products, each row sourced); "Good for / Skip it if"; true cost-to-own math; FAQ in searcher wording; 3-5 internal links; visible updated date; sources. About one guide per day; never pad or duplicate. Seasonality: mower demand peaks April to July; publish mower buying guides before March.
 
 ## Affiliate programs (apply at 8-10 guides)
+Snow clearing and pool heat pumps (added 2026-12-08): Greenworks (6% base, Rakuten), EGO via retailers, Yarbo (robot snow blower), online pool-equipment retailers for heat pumps. Snow safety: auger hazards, never clear a jam by hand; rated clearing area is a best-case figure.
 Pool: Aiper (8-10%, 45d), CHASING (10%, Awin), Beatbot (~8%), WYBOT (Awin). Mowers: Mammotion (Impact/FlexOffers; also pool), Segway Navimow (Awin, 90d), eufy (7-15%), ANTHBOT (10%+, Awin), Hookii (5-12%, Awin), Sunseeker (5%, 60d), Ecovacs (5%), Dreame (6%+). Low: Worx (3%), Husqvarna (5%, dealer-led).

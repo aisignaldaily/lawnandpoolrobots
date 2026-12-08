@@ -46,7 +46,7 @@ h1,h2,h3{line-height:1.15}
 .section-title{margin:0 0 8px;font-family:var(--serif);font-weight:500;font-size:clamp(32px,4vw,42px)}
 .section-lead{margin:0 0 40px;color:var(--muted);font-size:17px}
 .row{display:flex;flex-wrap:wrap;gap:24px}
-.hub-card{flex:1 1 240px;min-width:0;background:var(--card);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.hub-card{flex:1 1 190px;min-width:0;background:var(--card);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
 .hub-card .img{height:190px}
 .hub-card .body{padding:24px 26px 28px}
 .hub-card h3{margin:0 0 8px;font-family:var(--serif);font-size:28px;font-weight:600}

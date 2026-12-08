@@ -8,7 +8,7 @@ Sources:
 
 Front matter: lines of "key: value" between two "---" lines at the top.
 Pages:  title, description, [path]  (index -> /, 404 -> /404.html, others -> /<slug>/)
-Guides: title, description, hub (robot-mowers|pool-robots|setup-care),
+Guides: title, description, hub (robot-mowers|pool-robots|snow-clearing|setup-care),
         type (Buying guide|Comparison|How-to|Deals|Review), date, updated, minutes, [draft: true]
 
 Placeholders usable in page bodies: {{guides:<hub>}} (cards for that hub, or "all"), {{latest:N}}.
@@ -23,7 +23,8 @@ OUT = ROOT / "public"
 SITE = "https://lawnandpoolrobots.com"
 GA_ID = (ROOT / "ga_id.txt").read_text().strip() if (ROOT / "ga_id.txt").exists() else ""
 TEMPLATE = (ROOT / "templates" / "base.html").read_text().replace("{{ga_id}}", GA_ID)
-HUB_NAMES = {"robot-mowers": "Robot mowers", "pool-robots": "Pool robots", "setup-care": "Setup and care"}
+HUB_NAMES = {"robot-mowers": "Robot mowers", "pool-robots": "Pool robots", "setup-care": "Setup and care",
+             "snow-clearing": "Snow clearing"}
 
 
 def parse(path):
