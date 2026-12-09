@@ -79,7 +79,7 @@ Like the Dreame, it runs on LiDAR and cameras with no wire or antenna. It's rate
 
 ### Mammotion LUBA 3 AWD: for larger, mixed yards (when back in stock)
 
-It combines LiDAR, vision and RTK. The 3000 and 5000 versions include an RTK station, and coverage runs from 0.37 to 1.25 acres. Every version showed "out of stock" on December 7, so treat it as one to watch.
+It combines LiDAR, vision and RTK. The 3000 and 5000 versions include an RTK station, and coverage runs from 0.37 to 1.25 acres. Every version showed "out of stock" on December 7, so treat it as one to watch. For a model-by-model look at both brands, see [Navimow vs Mammotion (LUBA)](/guides/navimow-vs-mammotion/).
 
 - **Good for:** half-acre-plus lawns with both open areas and tree cover.
 - **Skip it if:** you need a mower before spring and stock hasn't returned.
