@@ -157,7 +157,7 @@ Some do. RTK-only mowers lose accuracy under thick canopy, as Navimow and Mammot
 
 ### Do wire-free robot mowers need Wi-Fi or a subscription?
 
-Not always. Many use Bluetooth or 4G instead of Wi-Fi. Some include 4G free for 1–5 years and then charge: Sunseeker charges $49 a year and the Navimow X4 $32.90 a year. Navimow offers lifetime free network RTK.
+Not always. Many use Bluetooth or 4G instead of Wi-Fi. Some include 4G free for 1–5 years and then charge: Sunseeker charges $49 a year and the Navimow X4 $32.90 a year. Navimow offers lifetime free network RTK. Our guide to [whether robot lawn mowers need Wi-Fi or a subscription](/guides/do-robot-lawn-mowers-need-wifi-or-subscription/) compares 8 mowers' rules.
 
 ### What is the cheapest robot lawn mower without a boundary wire?
 
