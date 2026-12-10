@@ -112,6 +112,8 @@ Both use network RTK plus cameras with no local station. The X330 is rated for 1
 - **Good for:** open acre-plus lots with good cellular coverage.
 - **Skip it if:** cell signal is weak at your property, because network RTK depends on it.
 
+For a full acre compared across 7 brands, see our guide to the [best robot lawn mower for 1 acre](/guides/best-robot-lawn-mower-for-1-acre/).
+
 ### Husqvarna Automower 410 iQ: longest warranty
 
 The 410 iQ uses Husqvarna's EPOS satellite system with an included reference station, plus radar obstacle detection. It has the longest warranty here at 4 years and comes with 6 spare blades. It's also among the priciest per rated acre.

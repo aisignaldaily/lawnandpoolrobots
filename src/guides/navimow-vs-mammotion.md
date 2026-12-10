@@ -19,7 +19,7 @@ For most yards, the choice comes down to three things: lawn size, sky view and s
 - **Small, open lawn under 0.25 acre, tight budget:** Navimow i206 AWD ($999) or i210 AWD ($1,299). Mammotion has no current model this cheap.
 - **Small lawn under trees or close to the house:** it's close. Navimow i215 LiDAR ($1,599) and Mammotion LUBA mini 2 AWD 1500H ($1,699 on sale) both use LiDAR plus cameras, cover 0.37 acre and need no RTK. The LUBA is rated for steeper slopes (80% vs 45%).
 - **Steep yard:** Mammotion (80% across the range) or the new Navimow X4 (84%, shipping late December 2026 to January 2027).
-- **About 1 acre:** Navimow X330 ($2,299) or X430 ($2,499 pre-order) cost less than the Mammotion LUBA 3 AWD 5000 ($3,299, out of stock). The LUBA 3 adds LiDAR on top of RTK, which helps near trees and buildings.
+- **About 1 acre:** Navimow X330 ($2,299) or X430 ($2,499 pre-order) cost less than the Mammotion LUBA 3 AWD 5000 ($3,299, out of stock). The LUBA 3 adds LiDAR on top of RTK, which helps near trees and buildings. Our [best robot lawn mower for 1 acre](/guides/best-robot-lawn-mower-for-1-acre/) guide compares these with Sunseeker, Dreame, Worx and Husqvarna.
 - **2.5 acres:** only Navimow has a current model rated that high (X390, $4,499).
 
 ## Navimow vs Mammotion comparison table (December 2026)
