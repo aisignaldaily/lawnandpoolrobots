@@ -26,3 +26,6 @@ Searcher-wording title and H2s; answer-first sentence under the title and every 
 ## Affiliate programs (apply at 8-10 guides)
 Snow clearing and pool heat pumps (added 2026-12-08): Greenworks (6% base, Rakuten), EGO via retailers, Yarbo (robot snow blower), online pool-equipment retailers for heat pumps. Snow safety: auger hazards, never clear a jam by hand; rated clearing area is a best-case figure.
 Pool: Aiper (8-10%, 45d), CHASING (10%, Awin), Beatbot (~8%), WYBOT (Awin). Mowers: Mammotion (Impact/FlexOffers; also pool), Segway Navimow (Awin, 90d), eufy (7-15%), ANTHBOT (10%+, Awin), Hookii (5-12%, Awin), Sunseeker (5%, 60d), Ecovacs (5%), Dreame (6%+). Low: Worx (3%), Husqvarna (5%, dealer-led).
+
+## Pain gaps (added 2026-12-11)
+Before choosing a topic, read research/pain-gaps.md. Prefer its topics and add its table columns where they apply. It is not published (build.py only copies static/ and generated pages).
