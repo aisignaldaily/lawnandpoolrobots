@@ -111,6 +111,8 @@ For how the biggest network RTK and LiDAR brands compare model by model, see [Na
 - **Power near water:** the dock and power supply sit outdoors. Follow the maker's electrical instructions, use an outdoor-rated outlet, and keep any Wi-Fi extender rated for outdoor use or inside a dry shed. Keep extenders away from sprinklers.
 - **Theft:** a mower without a live connection can't send location alerts. If it's visible from the street, the PIN lock and 4G tracking are worth weighing.
 
+**Run your own numbers:** the [robot mower vs lawn service calculator](/robot-mower-payback-calculator/) shows when a robot mower pays for itself, including blades, battery and connectivity fees.
+
 ## FAQ
 
 ### Do robot lawn mowers need Wi-Fi?

@@ -145,6 +145,8 @@ If you'd rather keep a boundary wire, or want help with setup, see our [setup an
 - **Electrical:** charging stations and power supplies sit outdoors. Follow the maker's electrical instructions, keep power supplies off the ground and away from sprinklers and pools, and use a GFCI-protected outdoor outlet as the maker specifies.
 - **Slopes:** stay within the stated slope, and remember the boundary figure is often much lower. Wet grass reduces grip.
 
+**Run your own numbers:** the [robot mower vs lawn service calculator](/robot-mower-payback-calculator/) shows when a robot mower pays for itself, including blades, battery and connectivity fees.
+
 ## FAQ
 
 ### Can a robot lawn mower handle 1 acre?

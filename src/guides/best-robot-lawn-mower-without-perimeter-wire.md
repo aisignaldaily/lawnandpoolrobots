@@ -151,6 +151,8 @@ When a wire-free mower isn't the better buy:
 - **Electrical:** charging stations and power supplies sit outdoors. Follow the maker's electrical instructions, keep power supplies off the ground and away from sprinklers and pools, and use a GFCI-protected outdoor outlet as the maker specifies.
 - **Slopes:** stay within the stated slope limit. It's a best-case figure, so wet grass reduces grip.
 
+**Run your own numbers:** the [robot mower vs lawn service calculator](/robot-mower-payback-calculator/) shows when a robot mower pays for itself, including blades, battery and connectivity fees.
+
 ## FAQ
 
 ### Do robot lawn mowers without perimeter wire work under trees?

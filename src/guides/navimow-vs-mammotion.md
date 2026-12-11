@@ -137,6 +137,8 @@ When neither brand is the better buy:
 - **Electrical:** charging stations and power supplies sit outdoors. Follow the maker's electrical instructions and use a GFCI-protected outdoor outlet. Keep power supplies off the ground and away from sprinklers and pools.
 - **Slopes:** stay within the stated limit and remember it's a best-case figure. Wet grass reduces grip.
 
+**Run your own numbers:** the [robot mower vs lawn service calculator](/robot-mower-payback-calculator/) shows when a robot mower pays for itself, including blades, battery and connectivity fees.
+
 ## FAQ
 
 ### Is Navimow better than Mammotion?

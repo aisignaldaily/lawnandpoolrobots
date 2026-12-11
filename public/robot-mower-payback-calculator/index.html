@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robot Lawn Mower vs Lawn Service Payback Calculator | Lawn and Pool Robots</title>
+<meta name="description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and connectivity fees with what you pay a mowing service each season.">
+<link rel="canonical" href="https://lawnandpoolrobots.com/robot-mower-payback-calculator/">
+<meta property="og:title" content="Robot Lawn Mower vs Lawn Service Payback Calculator | Lawn and Pool Robots">
+<meta property="og:description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and connectivity fees with what you pay a mowing service each season.">
+<meta property="og:url" content="https://lawnandpoolrobots.com/robot-mower-payback-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lawn and Pool Robots">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IS','IE','IT','LV','LI','LT','LU','MT','NL','NO','PL','PT','RO','SK','SI','ES','SE','GB','CH']});
+gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+try{var c=localStorage.getItem('sws-consent');if(c)gtag('consent','update',{analytics_storage:c});}catch(e){}
+gtag('js',new Date());gtag('config','G-4310BHBM6M');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-4310BHBM6M"></script>
+</head>
+<body>
+<div class="perks"><strong>Reader perks:</strong> some brands give extra savings when you shop through our links or use our reader codes. <a href="/deals/">See current deals</a></div>
+<div class="disclose">Independent and reader-supported. If you buy through our links we may earn a commission, at no extra cost to you. It never decides our rankings.</div>
+
+<header class="wrap site-header">
+<a class="brand" href="/" aria-label="Lawn and Pool Robots home">
+<svg aria-hidden="true" width="34" height="34" viewBox="0 0 34 34" fill="none" stroke="#2F7A6D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="17" r="14"></circle><path d="M6 21c3.5-2.4 7.5-2.4 11 0s7.5 2.4 11 0"></path><path d="M11 15v-5M14 15V8M17 15v-6M20 15V9M23 15v-4"></path></svg>
+<span>Lawn and Pool Robots</span>
+</a>
+<nav class="nav" aria-label="Main">
+<a href="/robot-mowers/">Robot mowers</a><a href="/pool-robots/">Pool robots</a><a href="/snow-clearing/">Snow clearing</a><a href="/setup-care/">Setup and care</a><a href="/guides/">Guides</a><a href="/tools/">Calculators</a><a href="/deals/">Deals</a>
+</nav>
+</header>
+
+<main>
+<div class="wrap narrow page-head">
+<p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Calculators</a> / Robot mower payback</p>
+<h1>Does a robot lawn mower pay for itself compared with a lawn service?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Pick a mower or enter your own, add its running costs, and compare with what a mowing service charges. Mower prices were checked on December 10, 2026; see our <a href="/guides/best-robot-lawn-mower-for-1-acre/">1-acre robot mower guide</a> for sources.</p>
+</div>
+<div class="wrap narrow prose" style="padding-bottom:96px">
+<div class="calc">
+<div class="calc-grid">
+<div><label for="rm-model">Mower</label><select id="rm-model">
+<option value="2299">Segway Navimow X330: $2,299</option><option value="2499">Sunseeker X7 Gen 2: $2,499</option><option value="2499.99">Ecovacs GOAT A3000 LiDAR PRO: $2,499.99</option><option value="2999.99">Worx Landroid Vision Cloud 4WD: $2,999.99</option><option value="3299.99">Husqvarna Automower 420 iQ: $3,299.99 (MSRP)</option><option value="custom">Enter my own</option></select>
+<input id="rm-price" type="number" min="0" value="2299" style="margin-top:8px" aria-label="Mower price"></div>
+<div><label for="rm-setup">Install, accessories or garage ($)</label><input id="rm-setup" type="number" min="0" value="0"><div class="hint">Most wire-free mowers are self-installed. Add a dealer install quote if you'll use one.</div></div>
+<div><label for="rm-run">Blades and electricity per year ($)</label><input id="rm-run" type="number" min="0" value="65"><div class="hint">Default from our Navimow X330 example: about $48 of blades and $17 of power a year.</div></div>
+<div><label for="rm-net">Cellular or connectivity fee per year ($)</label><input id="rm-net" type="number" min="0" value="0"><div class="hint">Many include 4G free for 1 to 5 years, then charge; Navimow lists $32.90 a year on the X4 after the free period.</div></div>
+<div><label for="rm-batt">Replacement battery within 5 years ($)</label><input id="rm-batt" type="number" min="0" value="370"><div class="hint">Navimow's listed 8Ah battery. Use 0 if you don't expect to replace it.</div></div>
+<div><label for="rm-visit">Lawn service price per visit ($)</label><input id="rm-visit" type="number" min="0" value="56"><div class="hint">LawnStarter's 2026 average for a typical lawn ($43 to $70). Bigger lots cost more.</div></div>
+<div><label for="rm-visits">Mowing visits per year</label><input id="rm-visits" type="number" min="0" value="26"><div class="hint">Example: weekly for about six months. Set it to your season.</div></div>
+<div><label for="rm-time">Or value of your own time per mow ($)</label><input id="rm-time" type="number" min="0" value="0"><div class="hint">If you mow yourself, put a value on each mow instead and set the service price to 0.</div></div>
+</div>
+<div class="calc-out" aria-live="polite">
+<div><b id="rm-o-svc">–</b><span>service per year</span></div>
+<div><b id="rm-o-run">–</b><span>robot running cost per year</span></div>
+<div><b id="rm-o-pay">–</b><span>to break even</span></div>
+<div><b id="rm-o-5">–</b><span>5-year difference</span></div>
+</div>
+<p class="calc-note" id="rm-note"></p>
+</div>
+<h2>How the calculator works</h2>
+<ul>
+<li><strong>Robot cost:</strong> mower plus setup, then blades, power and any connectivity fee each year; the battery is added once within 5 years.</li>
+<li><strong>Service cost:</strong> price per visit × visits per year (or the value of your own time per mow).</li>
+<li><strong>Break-even:</strong> purchase and setup ÷ the yearly saving.</li>
+<li>Robot mowers still need edges trimmed and leaves cleared, and rated area and slope figures are each brand's best case. Keep children and pets away while it mows.</li>
+</ul>
+<p>Sources: mower prices from the brand and retailer pages linked in our <a href="/guides/best-robot-lawn-mower-for-1-acre/">1-acre guide</a> (checked December 10, 2026); lawn service price from <a href="https://lawnstarter.com/blog/cost/lawn-mowing-price">LawnStarter's 2026 mowing cost guide</a>.</p>
+<h2>Related</h2>
+<ul>
+<li><a href="/guides/do-robot-lawn-mowers-need-wifi-or-subscription/">Do robot lawn mowers need Wi-Fi or a subscription?</a></li>
+<li><a href="/guides/best-robot-lawn-mower-without-perimeter-wire/">Best robot lawn mower without a perimeter wire</a></li>
+<li><a href="/pool-robot-cost-calculator/">Pool robot vs pool service calculator</a></li>
+</ul>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function v(i){return parseFloat($(i).value)||0}
+function money(x){var n=Math.round(Math.abs(x));return (x<0?"−$":"$")+n.toLocaleString()}
+function calc(){
+ var up=v("rm-price")+v("rm-setup"), run=v("rm-run")+v("rm-net"), svc=(v("rm-visit")+v("rm-time"))*v("rm-visits"), save=svc-run;
+ $("rm-o-svc").textContent=money(svc); $("rm-o-run").textContent=money(run);
+ if(save<=0){$("rm-o-pay").textContent="Never";$("rm-note").textContent="At these numbers the robot costs more to run each year than the service, so it doesn't pay back on cost alone."}
+ else{var mo=(up+v("rm-batt"))/save*12;$("rm-o-pay").textContent=mo<120?Math.ceil(mo)+" months":Math.round(mo/12)+" years";$("rm-note").textContent="Break-even includes the replacement battery. Estimate only."}
+ $("rm-o-5").textContent=money(svc*5-(up+run*5+v("rm-batt")));
+}
+$("rm-model").addEventListener("change",function(){if(this.value!=="custom"){$("rm-price").value=this.value}calc()});
+["rm-price","rm-setup","rm-run","rm-net","rm-batt","rm-visit","rm-visits","rm-time"].forEach(function(i){$(i).addEventListener("input",calc)});
+calc();
+})();
+</script>
+
+</main>
+
+<footer class="site-footer">
+<div class="wrap">
+<div class="foot-cols">
+<div style="flex:1 1 320px;min-width:0">
+<p style="margin:0 0 12px;font-family:var(--serif);font-size:26px;color:var(--ground);font-weight:600">Lawn and Pool Robots</p>
+<p style="margin:0;line-height:1.7;max-width:380px">Lawn and Pool Robots is reader-supported. When you buy through links on our site, we may earn an affiliate commission. It never changes which products we recommend.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:56px">
+<div class="col"><span class="foot-title">Explore</span><a href="/robot-mowers/">Robot mowers</a><a href="/pool-robots/">Pool robots</a><a href="/snow-clearing/">Snow clearing</a><a href="/setup-care/">Setup and care</a><a href="/tools/">Calculators</a><a href="/deals/">Deals</a></div>
+<div class="col"><span class="foot-title">About</span><a href="/about/">About us</a><a href="/how-we-review/">How we review</a><a href="/affiliate-disclosure/">Affiliate disclosure</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></div>
+</div>
+</div>
+<p class="copy">© 2026 Lawn and Pool Robots · Information only. Always follow the maker's safety instructions around children, pets and pools.</p>
+</div>
+</footer>
+<div id="consent" class="consent" hidden>
+<p>We use Google Analytics cookies to see which guides are useful. <a href="/privacy/">Privacy policy</a></p>
+<button type="button" data-c="granted">Accept</button><button type="button" data-c="denied" class="ghost">Decline</button>
+</div>
+<script>
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';
+if(h.indexOf('/go/')===0){gtag('event','affiliate_click',{brand:h.split('/')[2]||'',link_url:h,page_path:location.pathname,transport_type:'beacon'});}
+else if(/^https?:/.test(h)&&a.hostname!==location.hostname&&a.closest('.prose')){gtag('event','brand_link_click',{link_domain:a.hostname,link_url:h,page_path:location.pathname,transport_type:'beacon'});}});
+(function(){var s;try{s=localStorage.getItem('sws-consent');}catch(e){}var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}
+if(s||(tz.indexOf('Europe/')!==0&&tz!=='Atlantic/Reykjavik'))return;var b=document.getElementById('consent');b.hidden=false;
+b.addEventListener('click',function(e){var v=e.target.getAttribute&&e.target.getAttribute('data-c');if(!v)return;try{localStorage.setItem('sws-consent',v);}catch(x){}gtag('consent','update',{analytics_storage:v});b.hidden=true;});})();
+</script>
+</body>
+</html>
