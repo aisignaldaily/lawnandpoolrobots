@@ -1,0 +1,27 @@
+# Lawn and Pool Robots
+
+> Independent guides to robot lawn mowers and robotic pool cleaners. Compare lawn size, slopes, pool type, navigation, running costs and warranties.
+
+Independent buying guides by Raheel, researched from maker specifications, prices checked on the date shown, and owner feedback. Products are not tested in person unless a guide says so. Every guide links its sources.
+
+## Robot mowers
+- [Best robot lawn mower for 1 acre (2026): 11 models from 7 brands compared](https://lawnandpoolrobots.com/guides/best-robot-lawn-mower-for-1-acre/): The best robot lawn mowers for 1 acre, compared across 7 brands: rated area vs real yards, slope, RTK vs LiDAR vs vision, 4G fees, warranty and 5-year cost.
+- [Navimow vs Mammotion (LUBA): which robot mower should you buy? 12 models compared](https://lawnandpoolrobots.com/guides/navimow-vs-mammotion/): Navimow vs Mammotion LUBA compared across 12 current models: price, rated area, slope limits, RTK vs LiDAR, 4G fees, warranty and true 5-year cost to own.
+- [Best robot lawn mower without perimeter wire (2026): 10 wire-free models compared](https://lawnandpoolrobots.com/guides/best-robot-lawn-mower-without-perimeter-wire/): The best robot lawn mowers without a perimeter wire, compared across 10 brands: rated area, slope, RTK vs LiDAR vs vision, 4G fees, warranty and 5-year cost.
+
+## Setup and care
+- [Do robot lawn mowers need Wi-Fi or a subscription? 8 mowers checked (2026)](https://lawnandpoolrobots.com/guides/do-robot-lawn-mowers-need-wifi-or-subscription/): Most robot mowers mow without Wi-Fi once set up, but 4G and network RTK often cost $20 to $50 a year after 1 to 3 free years. 8 brands' rules compared.
+
+## Tools and site pages
+- [About us | Lawn and Pool Robots](https://lawnandpoolrobots.com/about/): Who runs Lawn and Pool Robots, why we started it, and how we keep our recommendations independent.
+- [About Raheel, who runs Lawn and Pool Robots](https://lawnandpoolrobots.com/author-raheel/): Raheel runs Lawn and Pool Robots, an independent site about robot lawn mowers, robotic pool cleaners, pool heat pumps and snow clearing. How the guides are researched, what has and hasn't been tried in person, and how to get in touch.
+- [Deals | Lawn and Pool Robots](https://lawnandpoolrobots.com/deals/): Reader codes for robot lawn mowers and robotic pool cleaners, listed only when a brand provides one. None are live yet.
+- [All guides | Lawn and Pool Robots](https://lawnandpoolrobots.com/guides/): Every Lawn and Pool Robots buying guide, comparison and how-to for robot lawn mowers, robotic pool cleaners, and their setup and care.
+- [How we review | Lawn and Pool Robots](https://lawnandpoolrobots.com/how-we-review/): The method behind every Lawn and Pool Robots guide: specs, true running costs, yard and pool requirements, owner feedback and honest labels.
+- [Pool Robot vs Pool Service and Corded vs Cordless Cost Calculator | Lawn and Pool Robots](https://lawnandpoolrobots.com/pool-robot-cost-calculator/): Does a robotic pool cleaner pay for itself? Compare it with a cleaning service, and see the 5-year cost of corded vs cordless including battery replacement.
+- [Robotic pool cleaners: buying guides and comparisons | Lawn and Pool Robots](https://lawnandpoolrobots.com/pool-robots/): Robotic pool cleaners and pool heat pumps compared by pool type and size, cleaning coverage, runtime, heating cost and true cost to own.
+- [Robot Lawn Mower vs Lawn Service Payback Calculator | Lawn and Pool Robots](https://lawnandpoolrobots.com/robot-mower-payback-calculator/): Does a robot lawn mower pay for itself? Compare the mower, blades, battery and connectivity fees with what you pay a mowing service each season.
+- [Robot lawn mowers: buying guides and comparisons | Lawn and Pool Robots](https://lawnandpoolrobots.com/robot-mowers/): Wire-free and boundary-wire robot mowers compared by lawn size, slope limit, navigation (RTK, LiDAR, vision), edge cutting, noise and true cost to own.
+- [Robot mower and pool robot setup and care guides | Lawn and Pool Robots](https://lawnandpoolrobots.com/setup-care/): How to set up, map and maintain robot mowers and pool robots: charging stations, blades, filters, batteries, winter storage and running costs.
+- [Snow clearing: robot and battery snow blowers compared | Lawn and Pool Robots](https://lawnandpoolrobots.com/snow-clearing/): Robot snow blowers and battery snow blowers compared by clearing width, snow depth, driveway size, runtime, charging and true cost to own.
+- [Calculators: Robot Mower and Pool Robot Payback | Lawn and Pool Robots](https://lawnandpoolrobots.com/tools/): Free calculators: does a robot lawn mower pay for itself against a mowing service, and what a pool robot costs over 5 years, corded vs cordless.
