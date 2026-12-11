@@ -9,6 +9,9 @@ Independent buying guides by Raheel, researched from maker specifications, price
 - [Navimow vs Mammotion (LUBA): which robot mower should you buy? 12 models compared](https://lawnandpoolrobots.com/guides/navimow-vs-mammotion/): Navimow vs Mammotion LUBA compared across 12 current models: price, rated area, slope limits, RTK vs LiDAR, 4G fees, warranty and true 5-year cost to own.
 - [Best robot lawn mower without perimeter wire (2026): 10 wire-free models compared](https://lawnandpoolrobots.com/guides/best-robot-lawn-mower-without-perimeter-wire/): The best robot lawn mowers without a perimeter wire, compared across 10 brands: rated area, slope, RTK vs LiDAR vs vision, 4G fees, warranty and 5-year cost.
 
+## Pool robots
+- [Aiper vs Beatbot: which robotic pool cleaner should you buy? 11 models compared](https://lawnandpoolrobots.com/guides/aiper-vs-beatbot/): Aiper vs Beatbot compared across 11 cordless pool robots: price, pool size, runtime, surface skimming, filters, battery, warranty and 5-year cost to own.
+
 ## Setup and care
 - [Do robot lawn mowers need Wi-Fi or a subscription? 8 mowers checked (2026)](https://lawnandpoolrobots.com/guides/do-robot-lawn-mowers-need-wifi-or-subscription/): Most robot mowers mow without Wi-Fi once set up, but 4G and network RTK often cost $20 to $50 a year after 1 to 3 free years. 8 brands' rules compared.
 
