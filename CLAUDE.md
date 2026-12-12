@@ -21,7 +21,7 @@ Affiliate review site: robot lawn mowers, robotic pool cleaners, pool heat pumps
 - Never bid on brand names in paid ads.
 
 ## SEO / AEO checklist for every guide
-Searcher-wording title and H2s; answer-first sentence under the title and every H2; one ORIGINAL cross-brand table (8-12 products, each row sourced); "Good for / Skip it if"; true cost-to-own math; FAQ in searcher wording; 3-5 internal links; visible updated date; sources. About one guide per day; never pad or duplicate. Seasonality: mower demand peaks April to July; publish mower buying guides before March.
+Searcher-wording title and H2s; answer-first sentence under the title and every H2; one ORIGINAL cross-brand table (8-12 products, each row sourced); who should skip it (format varies per the Voice section); true cost-to-own math; FAQ in searcher wording; 3-5 internal links; visible updated date; sources. About one guide per day; never pad or duplicate. Seasonality: mower demand peaks April to July; publish mower buying guides before March.
 
 ## Affiliate programs (apply at 8-10 guides)
 Snow clearing and pool heat pumps (added 2026-12-08): Greenworks (6% base, Rakuten), EGO via retailers, Yarbo (robot snow blower), online pool-equipment retailers for heat pumps. Snow safety: auger hazards, never clear a jam by hand; rated clearing area is a best-case figure.
