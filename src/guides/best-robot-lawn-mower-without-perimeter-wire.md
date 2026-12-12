@@ -175,7 +175,7 @@ It's easier to set up and to change the map, and there's no wire to break. The t
 
 It's a best-case figure for an open, simple lawn. Husqvarna, for example, rates the 410 iQ at 0.5 acre ±20%, but only 0.25 acre for irregular yards. Choose a model rated comfortably above your actual lawn size.
 
-More guides are on the way. Browse all [robot mower guides](/robot-mowers/) or the full [guide library](/guides/).
+More guides are on the way. Browse all [robot mower guides](/robot-mowers/) or the full [guide library](/guides/). In winter, the same RTK-and-app approach shows up in robot snow blowers; see our [battery snow blowers for gravel driveways](/guides/best-battery-snow-blower-for-gravel-driveway/) comparison, which includes the Yarbo.
 
 ## Sources
 
