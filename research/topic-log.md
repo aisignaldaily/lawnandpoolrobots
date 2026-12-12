@@ -10,3 +10,12 @@
 - Chosen phrasing: "best battery snow blower for gravel driveway" (Google autocomplete phrasing recorded 2026-12-08 in the project keyword notes: "best battery snow blower for a gravel driveway or seniors"). Published as /guides/best-battery-snow-blower-for-gravel-driveway/. First guide in the snow-clearing hub; season is now (Dec-Jan peak).
 - Autocomplete could NOT be re-pulled today: suggestqueries.google.com and api.bing.com were blocked from the shell and from WebFetch in this run. Bing presence not re-confirmed.
 - Runner-ups (snow, from the same 2026-12-08 list): "best snow blower for seniors" (battery, lightweight), "robot snow blower" / "is a robot snow blower worth it" (Yarbo), "single stage vs two stage battery snow blower". Mowers still needed before March: "best robot lawn mower for small yard", "for steep hills", "for 1/2 acre", "robot lawn mower vs riding mower".
+
+## 2026-12-12: How long do robotic pool cleaners last? (Saturday, pool how-to)
+- Refresh check: oldest guide updated 2026-12-07 (5 days), so no refresh; new guide.
+- Chosen phrasing: "how long do robotic pool cleaners last" (recorded autocomplete phrasing in the project keyword notes, Pool questions cluster). Published as /guides/how-long-do-robotic-pool-cleaners-last/.
+- Autocomplete could NOT be re-pulled today: suggestqueries.google.com and api.bing.com needed approval in WebFetch and weren't fetched. Bing presence not re-confirmed.
+- Why this over the first listed pool how-to ("Pool heat pump sizing calculator"): it sits directly on pain gap #2 (sealed cordless batteries), and heat pump sizing has no pain gap and is off-season (pools Mar-Aug). Heat pump sizing stays next in line; it should ship with a real calculator page.
+- Top results read (Pool Nerd, Shasta Pools, PoolResearch, Clark Rubber, Beatbot blog): each gives a year range with no data. None has a brand warranty table, battery-as-a-part availability and price, price per warranty year, or replacement-cycle cost math; Shasta is a Beatbot dealer quoting a maker rep.
+- Information gain added: cross-brand table with "battery sold as a part?" and "price per covered year" columns; "what each source says" table; 6-year cost math with assumptions; owner-complaint pattern (TFP threads); "What we couldn't verify" section.
+- Runner-ups: "corded vs cordless robotic pool cleaner" (now partly covered here; a dedicated comparison could still work), "are robotic pool cleaners worth it", "how do robotic pool cleaners work", "pool heat pump sizing".

@@ -10,3 +10,6 @@ Use these as priority topics and as columns in comparison tables. Summarize owne
 2. Cordless pool robot batteries fade and are usually sealed (The Pool Nerd; Trouble Free Pool owners: batteries stop holding charge after a couple of years, cheap units under a year; Swim University: 60-90 min per charge).
    - Guide: corded vs cordless robotic pool cleaners, 5-year cost.
    - Table columns: battery replaceable (yes/no), replacement cost, warranty years, runtime.
+
+## Added 2026-12-12: repair costs land just after the warranty (pool robots)
+Owners across Dolphin, Polaris and Aiper report a major failure (motor, control board, power supply or battery) at 2-5 years, often just past the warranty, with repair quotes near a new robot's price (motor ~$450 on a ~$600 robot; Polaris Freedom battery block $731.95 on a $1,199 robot; Dolphin Liberty battery listed $1,432.30). Evidence: troublefreepool.com threads 252779 (Dolphin S200), 251712 (Dolphin, Polaris iQ), post 2688819 (Aiper Seagull 3000). Table column: price per warranty-covered year; "battery or motor sold as a part (price)".
