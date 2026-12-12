@@ -15,10 +15,10 @@ This guide was researched from specs, prices and owner feedback on December 11, 
 ## Quick picks: best battery snow blowers for gravel right now
 
 - **Best value for gravel:** [Toro Power Max e24 60V with one 10.0Ah battery (39925)](https://toro.com/product/39925), $1,499 at Toro. Toro lists gravel and paved as clearing surfaces. It's rated for up to 20 car spaces in up to 10 inches of snow per charge.
-- **Best for longer gravel drives:** [Toro Power Max e24 with two 6.0Ah batteries (39924)](https://www.homedepot.com/p/60-Volt-Power-Max-E-24-in-2-Stage-Cordless-Electric-Snow-Blower-Headlight-w-Two-6-0-Ah-Batteries-Charger-Included-39924/316817667), $1,599 at Home Depot (Toro lists it at $1,649 through dealers). Rated for up to 24 car spaces in up to 10 inches.
-- **Best if you already own EGO batteries:** [EGO SNT2400 (tool only)](https://www.acehardware.com/p/7017430), $939 at Ace Hardware, or the [SNT2405 kit with two 7.5Ah batteries](https://www.acehardware.com/departments/lawn-and-garden/snow-removal-and-equipment/snow-blowers/7008474?xs=1) at $1,649. EGO lists adjustable skid shoes in the [SNT2400 specs](https://egopowerplus.com/two-stage-snow-blower-snt2400/), and it has the longest tool warranty here: 5 years.
-- **Most claimed clearing per kit:** [Ryobi 40V HP 24" two-stage kit (RY40870)](https://www.ryobitools.com/products/46396038685), $1,999 with four 6Ah batteries. Ryobi rates it at up to 31 car spaces per charge.
-- **Hands-off option:** [Yarbo Y40 Core + Snow Blower Module Gen 2](https://www.yarbo.com/products/snow-blower-robot?country=CA), $5,199 on sale (list $6,199). Yarbo says it can be used on gravel driveways, with settings adjusted in the app and a metal chute to handle stray stones.
+- Best for longer gravel drives: [Toro Power Max e24 with two 6.0Ah batteries (39924)](https://www.homedepot.com/p/60-Volt-Power-Max-E-24-in-2-Stage-Cordless-Electric-Snow-Blower-Headlight-w-Two-6-0-Ah-Batteries-Charger-Included-39924/316817667), $1,599 at Home Depot (Toro lists it at $1,649 through dealers). Rated for up to 24 car spaces in up to 10 inches.
+- Best if you already own EGO batteries: [EGO SNT2400 (tool only)](https://www.acehardware.com/p/7017430), $939 at Ace Hardware, or the [SNT2405 kit with two 7.5Ah batteries](https://www.acehardware.com/departments/lawn-and-garden/snow-removal-and-equipment/snow-blowers/7008474?xs=1) at $1,649. EGO lists adjustable skid shoes in the [SNT2400 specs](https://egopowerplus.com/two-stage-snow-blower-snt2400/), and it has the longest tool warranty here: 5 years.
+- Most claimed clearing per kit: [Ryobi 40V HP 24" two-stage kit (RY40870)](https://www.ryobitools.com/products/46396038685), $1,999 with four 6Ah batteries. Ryobi rates it at up to 31 car spaces per charge.
+- Hands-off option: [Yarbo Y40 Core + Snow Blower Module Gen 2](https://www.yarbo.com/products/snow-blower-robot?country=CA), $5,199 on sale (list $6,199). Yarbo says it can be used on gravel driveways, with settings adjusted in the app and a metal chute to handle stray stones.
 
 ## Can you use a battery snow blower on a gravel driveway?
 
@@ -27,8 +27,8 @@ Yes, but only a two-stage (or three-stage) machine with its skid shoes set above
 Three habits matter more than the brand:
 
 - **Leave a thin layer.** On gravel you want to skim, not scrape. The snow you leave packs down and protects the stones underneath. Popular Science's gravel guide describes skid shoes the same way: they lift the machine so it skims the top and leaves a thin layer over the gravel.
-- **Take deep snow in two passes.** Bob Vila suggests raising the skid shoes to clear the top layer, then lowering them for the rest.
-- **Watch the scraper bar.** EGO's FAQ for the SNT2400 advises extra caution on gravel because the scraper bar can catch on large cracks or debris.
+- Take deep snow in two passes. Bob Vila suggests raising the skid shoes to clear the top layer, then lowering them for the rest.
+- Watch the scraper bar. EGO's FAQ for the SNT2400 advises extra caution on gravel because the scraper bar can catch on large cracks or debris.
 
 ## Battery snow blowers for gravel compared (December 2026)
 
@@ -64,19 +64,19 @@ A single-stage still makes sense for a paved walk next to a gravel drive. If tha
 - Good for: households already on EGO's 56V system, since the batteries also run EGO mowers and leaf blowers. Adjustable skid shoes are in the spec list, and the tool warranty is 5 years.
 - Skip it if: you have a long drive and only want to buy one kit. Its claim is 18 car spaces in 8 inches of snow, the lowest here, and the battery warranty is 3 years.
 
-**Toro Power Max e24 (39924, $1,599; 39925, $1,499)**
+Toro Power Max e24 (39924, $1,599; 39925, $1,499)
 - Good for: gravel owners who want a maker that names gravel as a supported surface. It has the deepest stated test condition here (up to 10 inches) and a third battery port. Bob Vila's gravel roundup picked it as its best electric model and says its reviewers got about 30 minutes from one battery.
 - Skip it if: you want a long warranty. Toro gives 3 years on the tool and battery. The 39924 is sold through dealers at Toro's list price, and Home Depot showed no stock at the store we checked.
 
-**Ryobi 40V HP 24" (RY40870, $1,999) and 22" (RY408150, $1,499)**
+Ryobi 40V HP 24" (RY40870, $1,999) and 22" (RY408150, $1,499)
 - Good for: big gravel drives. The 24" kit's four batteries give it the highest claimed clearing of any kit with a listed price (31 car spaces) and the longest throw (55 ft). Ryobi's skid shoes are cheap to replace at $24.97 a pair.
 - Skip it if: you want to know the test conditions. Ryobi doesn't state the snow depth behind its car-space claims. The 22" model's narrower path also means more passes.
 
-**Greenworks 80V 24" two-stage ($1,879.99 at Best Buy)**
+Greenworks 80V 24" two-stage ($1,879.99 at Best Buy)
 - Good for: owners of other Greenworks 80V tools. Greenworks gives a 4-year warranty on both the tool and the battery, and Costco members can get the battery warranty extended to 8 years by registering.
 - Skip it if: you want gravel guidance from the maker. None of the Greenworks pages we checked mention skid shoes or gravel, and the online kit we found has only two 4Ah batteries.
 
-**Yarbo Y40 + Snow Blower Module ($5,199)**
+Yarbo Y40 + Snow Blower Module ($5,199)
 - Good for: people who can't or shouldn't push a 24-inch machine, and those who want snow cleared during the storm. Yarbo rates it down to -13°F and on slopes up to 36% (20°).
 - Skip it if: you get big dumps at once. Its intake is 12 inches, and Yarbo's own page says clearing during the storm keeps snow below that height. Its 6,000 sq ft claim is for 1 inch of snow. It costs over three times as much as a walk-behind, and the warranty is 2 years. It needs an RTK setup and mapping before the first storm, much like a [wire-free robot mower](/guides/best-robot-lawn-mower-without-perimeter-wire/).
 
@@ -116,9 +116,9 @@ On gravel, a long drive also means slower passes, so pick a kit with a spare bat
 ## Safety notes
 
 - **Never clear a jam with your hands.** Stop the machine, remove the battery or safety key, wait for the auger and impeller to stop, and use the clearing tool. A jammed auger or impeller can spin suddenly once the jam frees.
-- **Aim the chute away from people, cars, pets and windows.** On gravel, a stone can still get picked up if the skid shoes are set low or the drive has ruts.
-- **Wear eye protection.** Craftsman also suggests a dust mask or respirator on gravel, which can kick up dust.
-- **Robot snow blowers move on their own.** Keep children and pets away while one is working, and follow the maker's setup and safety instructions.
+- Aim the chute away from people, cars, pets and windows. On gravel, a stone can still get picked up if the skid shoes are set low or the drive has ruts.
+- Wear eye protection. Craftsman also suggests a dust mask or respirator on gravel, which can kick up dust.
+- Robot snow blowers move on their own. Keep children and pets away while one is working, and follow the maker's setup and safety instructions.
 - The clearing area, depth and runtime figures above are the brand's best case. Buy for the storms you actually get.
 
 See also our [setup and care guides](/setup-care/) for storage tips.

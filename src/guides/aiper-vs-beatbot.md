@@ -12,15 +12,15 @@ minutes: 11
 
 This comparison was researched from specs, prices and owner feedback on December 11, 2026. We have not tested these robots ourselves. Pool size and runtime figures are each brand's best-case claims: runtime usually drops when a robot climbs walls, and big or oddly shaped pools take longer than the brochure suggests. Both brands are running holiday discounts, so prices can change quickly.
 
-## Aiper vs Beatbot: the short answer by pool and budget
+## Aiper or Beatbot: which fits your pool and budget?
 
 Pick by budget first, then by whether you want the robot to skim the water surface.
 
 - **Under $550, floor, walls and waterline:** Beatbot Sora 10 ($447 sale) over Aiper Scuba S1 ($529.99 sale). The Sora 10 is cheaper, Beatbot rates it for a larger pool (3,229 vs 1,600 sq ft) and lists a longer floor runtime (5 hours vs 3).
-- **$700 to $800, mid-size pool:** it's close. The Beatbot Sora 30 ($699 sale) lists the longer runtime (5 hours floor). The Aiper Scuba X1 ($799.99) includes the ultra-fine 3-micron filter and Aiper rates it for pools up to 66 ft long.
-- **Surface skimming on a budget:** Beatbot Sora 70 ($1,048 sale). Aiper's skimming models start about $650 higher.
-- **Large pool, everything in one robot:** Beatbot AquaSense 2 Ultra ($1,999 sale) and Aiper Scuba V3 Ultra ($1,999.99) cost the same and both list 3,875 sq ft coverage. The Beatbot has a clear 3-year warranty; Aiper's V3 Ultra page lists both 2 and 3 years, so confirm before you buy.
-- **Hands-off cleaning with a self-emptying dock:** only Beatbot sells one, the AquaSense X, at $4,250 ($250 deposit plus $4,000). It's a lot of money; most pools don't need it.
+- $700 to $800, mid-size pool: it's close. The Beatbot Sora 30 ($699 sale) lists the longer runtime (5 hours floor). The Aiper Scuba X1 ($799.99) includes the ultra-fine 3-micron filter and Aiper rates it for pools up to 66 ft long.
+- Surface skimming on a budget: Beatbot Sora 70 ($1,048 sale). Aiper's skimming models start about $650 higher.
+- Large pool, everything in one robot: Beatbot AquaSense 2 Ultra ($1,999 sale) and Aiper Scuba V3 Ultra ($1,999.99) cost the same and both list 3,875 sq ft coverage. The Beatbot has a clear 3-year warranty; Aiper's V3 Ultra page lists both 2 and 3 years, so confirm before you buy.
+- Hands-off cleaning with a self-emptying dock: only Beatbot sells one, the AquaSense X, at $4,250 ($250 deposit plus $4,000). It's a lot of money; most pools don't need it.
 
 For corded robots, older models or a budget cap, see all our [robotic pool cleaner guides](/pool-robots/). To compare any robot with paying a pool service, try the [pool robot cost calculator](/pool-robot-cost-calculator/).
 
@@ -45,11 +45,11 @@ Prices are from each brand's US store on 2026-12-11; "sale" means the page showe
 Notes on the table:
 
 - **Warranty terms:** Beatbot's [warranty policy](https://beatbot.com/pages/warranty-policy) lists 36 months for the Sora 70, AquaSense 2 Ultra and AquaSense X, and 24 months for the Sora 10 and Sora 30. The battery is covered as part of the main body. Filter baskets and roller brushes get only 3 months. Aiper's [warranty page](https://aiper.com/refund-and-warranty) lists 36 months for the X1 Pro Max and 24 months for the X1, V3 and S1. It doesn't list the S3 or V3 Ultra, so we used the store pages; consumables aren't covered.
-- **Coming soon:** Beatbot lists an AquaSense 3 (5 hours floor, 100 µm filter, 3-year warranty) and a Sora Neo R ($599, 861 sq ft, 3 hours) as "coming soon," with no ship dates. [TalkAndroid reported](https://www.talkandroid.com/535499-beatbots-aquasense-3-puts-ai-debris-hunting-in-a-1699-pool-robot-and-the-new-sora-neo-r-is-just-599/) the AquaSense 3 at $1,699. Aiper's Scuba X1 Pro is listed as no longer available.
-- **Beatbot lists battery capacity, and Aiper doesn't.** That doesn't make Aiper's batteries worse. It does make them harder to compare.
-- **The Sora 70 and Sora 30 product pages** showed older early-bird prices in places. We used the prices on Beatbot's main store listing today.
+- Coming soon: Beatbot lists an AquaSense 3 (5 hours floor, 100 µm filter, 3-year warranty) and a Sora Neo R ($599, 861 sq ft, 3 hours) as "coming soon," with no ship dates. [TalkAndroid reported](https://www.talkandroid.com/535499-beatbots-aquasense-3-puts-ai-debris-hunting-in-a-1699-pool-robot-and-the-new-sora-neo-r-is-just-599/) the AquaSense 3 at $1,699. Aiper's Scuba X1 Pro is listed as no longer available.
+- Beatbot lists battery capacity, and Aiper doesn't. That doesn't make Aiper's batteries worse. It does make them harder to compare.
+- The Sora 70 and Sora 30 product pages showed older early-bird prices in places. We used the prices on Beatbot's main store listing today.
 
-**Price check (2026-12-11):** the lowest prices we found were on each brand's own US store ([beatbot.com](https://beatbot.com) and [aiper.store](https://aiper.store/us/series/accessories)), all of them holiday sale prices. Retailers such as Best Buy also stock some Aiper models; compare the seller's warranty terms before you buy.
+Price check (2026-12-11): the lowest prices we found were on each brand's own US store ([beatbot.com](https://beatbot.com) and [aiper.store](https://aiper.store/us/series/accessories)), all of them holiday sale prices. Retailers such as Best Buy also stock some Aiper models; compare the seller's warranty terms before you buy.
 
 ![Bar chart of 5-year cost to own for eight Aiper and Beatbot pool robots, from $707 for the Beatbot Sora 10 to $2,259 for the Beatbot AquaSense 2 Ultra](/img/aiper-vs-beatbot-5-year-cost.png)
 
@@ -62,16 +62,16 @@ Neither brand is better across the board. Beatbot wins on price per feature righ
 Where Beatbot is ahead:
 
 - **Runtime.** Beatbot lists 5 hours of floor cleaning on every model in the table. Most Aiper models list 180 minutes in standard mode, and only the X1 Pro Max matches 5 hours.
-- **Cheaper surface skimming.** The Sora 70 adds skimming at $1,048. Aiper's cheapest skimming robot costs $1,699.99.
-- **Rated pool size at the low end.** The $447 Sora 10 is rated for 3,229 sq ft. Aiper's S1 is rated for 1,600 sq ft.
-- **A self-emptying dock**, if you want one (AquaSense X).
+- Cheaper surface skimming. The Sora 70 adds skimming at $1,048. Aiper's cheapest skimming robot costs $1,699.99.
+- Rated pool size at the low end. The $447 Sora 10 is rated for 3,229 sq ft. Aiper's S1 is rated for 1,600 sq ft.
+- A self-emptying dock, if you want one (AquaSense X).
 
 Where Aiper is ahead:
 
-- **Fine filtration included.** Most Aiper models ship with a 3-micron MicroMesh filter for fine dust and sand; Beatbot's standard baskets are 150 µm and the 3 µm basket is an extra $59.99.
-- **Cheaper replacement filters.** Aiper filter sets run $39.99 to $59.99 ([Aiper accessories](https://aiper.store/us/series/accessories)). Beatbot's listed baskets and brushes are $59.99 each.
-- **Long rectangular pools.** Aiper states the maximum pool length (66 ft for the X1, 100 ft for the X1 Pro Max), which helps if your pool is long and narrow.
-- **Extras on the V3 Ultra:** a built-in chlorine tablet chamber and camera-based debris detection, according to Aiper.
+- Fine filtration included. Most Aiper models ship with a 3-micron MicroMesh filter for fine dust and sand; Beatbot's standard baskets are 150 µm and the 3 µm basket is an extra $59.99.
+- Cheaper replacement filters. Aiper filter sets run $39.99 to $59.99 ([Aiper accessories](https://aiper.store/us/series/accessories)). Beatbot's listed baskets and brushes are $59.99 each.
+- Long rectangular pools. Aiper states the maximum pool length (66 ft for the X1, 100 ft for the X1 Pro Max), which helps if your pool is long and narrow.
+- Extras on the V3 Ultra: a built-in chlorine tablet chamber and camera-based debris detection, according to Aiper.
 
 ## Aiper vs Beatbot model by model
 
@@ -81,31 +81,31 @@ The Sora 10 is the better buy on paper: $83 cheaper, rated for twice the pool ar
 
 **Good for:** the Sora 10 suits a typical backyard pool where you want floor, wall and waterline cleaning for the least money. The Scuba S1 suits buyers who want the 3-micron filter included.
 
-**Skip it if:** you have heavy leaf fall on the surface (neither skims) or a pool much over 1,600 sq ft (skip the S1).
+Skip it if: you have heavy leaf fall on the surface (neither skims) or a pool much over 1,600 sq ft (skip the S1).
 
 ### Beatbot Sora 30 vs Aiper Scuba X1 vs Aiper Scuba S3 ($700 to $800)
 
 Pick the Sora 30 for runtime and price, and the Scuba X1 for fine filtration and a larger basket.
 
-**Good for:** the Sora 30 suits a pool around 3,000 sq ft that needs long floor cycles. The Scuba X1 ($799.99, down from $1,499.99) suits pools up to 2,150 sq ft with fine sand or dust. The S3 is similar in price to the Sora 30 but rated for a smaller pool, so it only makes sense if you prefer Aiper's app or the included filter.
+Good for: the Sora 30 suits a pool around 3,000 sq ft that needs long floor cycles. The Scuba X1 ($799.99, down from $1,499.99) suits pools up to 2,150 sq ft with fine sand or dust. The S3 is similar in price to the Sora 30 but rated for a smaller pool, so it only makes sense if you prefer Aiper's app or the included filter.
 
-**Skip it if:** your pool is very large. Look at the 3,000+ sq ft models below.
+Skip it if: your pool is very large. Look at the 3,000+ sq ft models below.
 
 ### Beatbot Sora 70 vs Aiper Scuba X1 Pro Max (surface skimming)
 
 The Sora 70 is $652 cheaper and both have 3-year warranties, so it's the default choice. The X1 Pro Max earns its price only if you want its longer stated skimming time (10 vs 7 hours), wireless charging dock or 3-micron filter.
 
-**Good for:** pools under trees where floating leaves and pollen are the main mess.
+Good for: pools under trees where floating leaves and pollen are the main mess.
 
-**Skip it if:** your pool has no surface debris problem. A cheaper floor-and-wall model does the same job underwater.
+Skip it if: your pool has no surface debris problem. A cheaper floor-and-wall model does the same job underwater.
 
 ### Beatbot AquaSense 2 Ultra vs Aiper Scuba V3 Ultra (premium)
 
 Same price, same stated 3,875 sq ft coverage. The Beatbot has the clearer warranty and a stated floor runtime. The Aiper adds a chlorine tablet chamber and camera debris detection.
 
-**Good for:** large pools with sun shelves and lots of debris.
+Good for: large pools with sun shelves and lots of debris.
 
-**Skip it if:** your pool is under 2,000 sq ft. You'd be paying for capacity you don't use.
+Skip it if: your pool is under 2,000 sq ft. You'd be paying for capacity you don't use.
 
 ## How much does an Aiper or Beatbot cost to own over 5 years?
 
@@ -114,8 +114,8 @@ Expect roughly $700 to $2,300 over five years for the eight matched models above
 Our assumptions:
 
 - **Filters:** one replacement filter or basket a year from year 2 (4 over 5 years). That's our estimate; neither brand gives an interval. We used Aiper's listed filter set prices ($39.99 to $59.99) and Beatbot's $59.99 basket price.
-- **Electricity:** at most about 0.4 kWh per full charge (88 W charger for 4.5 hours, Beatbot's top figure), two charges a week for a 26-week season, at 18¢/kWh. That's under $4 a year, so we rounded to $20 over five years.
-- **Not included:** brushes (Beatbot lists brushes at $59.99; Aiper doesn't list brush prices on its US store), chemicals and repairs.
+- Electricity: at most about 0.4 kWh per full charge (88 W charger for 4.5 hours, Beatbot's top figure), two charges a week for a 26-week season, at 18¢/kWh. That's under $4 a year, so we rounded to $20 over five years.
+- Not included: brushes (Beatbot lists brushes at $59.99; Aiper doesn't list brush prices on its US store), chemicals and repairs.
 
 | Model | Price | Filters (4) | Power (5 yr) | 5-year total | Warranty |
 |---|---|---|---|---|---|
@@ -128,7 +128,7 @@ Our assumptions:
 | Aiper Scuba V3 Ultra | $2,000 | $200 | $20 | $2,220 | 2 or 3 yr |
 | Beatbot AquaSense 2 Ultra | $1,999 | $240 | $20 | $2,259 | 3 yr |
 
-**The battery is the real wild card.** Every robot here is cordless, and neither brand publishes a replacement battery or an out-of-warranty battery price on its US store. Aiper's own help page says reduced capacity and shorter runtime are "normal" after the warranty ([Aiper support](https://aiper.com/blogs/troubleshooting/v3-battery-replacement/)). So the warranty length is the battery coverage you can count on. A 3-year model at $1,048 (Sora 70) gives you more covered years per dollar than a 2-year model at $800.
+The battery is the real wild card. Every robot here is cordless, and neither brand publishes a replacement battery or an out-of-warranty battery price on its US store. Aiper's own help page says reduced capacity and shorter runtime are "normal" after the warranty ([Aiper support](https://aiper.com/blogs/troubleshooting/v3-battery-replacement/)). So the warranty length is the battery coverage you can count on. A 3-year model at $1,048 (Sora 70) gives you more covered years per dollar than a 2-year model at $800.
 
 If you'd rather not bet on a sealed battery at all, a corded robot, a pressure-side cleaner or a weekly pool service may suit you better. Run your numbers in the [pool robot cost calculator](/pool-robot-cost-calculator/).
 
@@ -137,8 +137,8 @@ If you'd rather not bet on a sealed battery at all, a corded robot, a pressure-s
 Owner reports are mixed for both brands and mostly anecdotal, so treat them as patterns to check, not verdicts.
 
 - **Aiper Scuba S1 charging port:** in a long [Trouble Free Pool owner thread](https://www.troublefreepool.com/goto/post?id=2668564), several owners describe water or corrosion at the charge port stopping charging. They dry the port before charging. Several also say Aiper support replied within about a day and sent replacements under warranty.
-- **Runtime and weight:** in a [Trouble Free Pool cordless-robot thread](https://www.troublefreepool.com/goto/post?id=2699781), an Aiper S1 Pro owner praised its cleaning but found the roughly 3-hour runtime and weight a chore. A Beatbot owner there reported a lifting problem that Beatbot said a firmware update would fix. The thread's main poster says they work in the cordless robot industry, so weigh their brand comments with that in mind.
-- **Battery fade** is the common complaint across cordless robots of every brand, not just these two. Buy from the brand or an authorized dealer, because both warranties require it.
+- Runtime and weight: in a [Trouble Free Pool cordless-robot thread](https://www.troublefreepool.com/goto/post?id=2699781), an Aiper S1 Pro owner praised its cleaning but found the roughly 3-hour runtime and weight a chore. A Beatbot owner there reported a lifting problem that Beatbot said a firmware update would fix. The thread's main poster says they work in the cordless robot industry, so weigh their brand comments with that in mind.
+- Battery fade is the common complaint across cordless robots of every brand, not just these two. Buy from the brand or an authorized dealer, because both warranties require it.
 
 ## Safety notes
 

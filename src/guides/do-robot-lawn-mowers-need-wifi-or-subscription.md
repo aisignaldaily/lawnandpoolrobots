@@ -17,8 +17,8 @@ This guide was researched from specs, prices and owner feedback on December 9, 2
 No, not for most models once the map is made. Wi-Fi or Bluetooth is how you set the mower up, draw the map and change schedules from your phone. After that, many mowers follow their schedule without any connection. Whether yours can depends on how it finds its position:
 
 - **Boundary-wire mowers** (for example Husqvarna's wired Automowers) follow a buried wire. Husqvarna says that with a boundary wire or a local reference station, ["Wi-Fi is not required for mowing or navigation"](https://www.husqvarna.com/us/support/articles/how-to-connect-your-automower-robotic-lawn-mower-to-wi-fi-ka-70106/). The connection only adds app control.
-- **LiDAR and camera mowers** (Dreame A3 AWD Pro, Mammotion LUBA mini 2 AWD) map the yard with their own sensors. Dreame says mapping works over Bluetooth and [scheduled mowing doesn't need Wi-Fi](https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower).
-- **Network or cloud RTK mowers** (Navimow, Sunseeker X series, Worx Landroid Vision Cloud, some Husqvarna NERA models, Mammotion LUBA 3) get a satellite correction signal over the internet instead of from a base station in your yard. These are the ones that can depend on a connection. Husqvarna says its Wi-Fi-only models using EPOS through the Husqvarna Cloud ["cannot operate" without Wi-Fi](https://www.husqvarna.com/us/support/articles/how-to-connect-your-automower-robotic-lawn-mower-to-wi-fi-ka-70106/), though vision models can carry on for up to 50 meters on their cameras.
+- LiDAR and camera mowers (Dreame A3 AWD Pro, Mammotion LUBA mini 2 AWD) map the yard with their own sensors. Dreame says mapping works over Bluetooth and [scheduled mowing doesn't need Wi-Fi](https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower).
+- Network or cloud RTK mowers (Navimow, Sunseeker X series, Worx Landroid Vision Cloud, some Husqvarna NERA models, Mammotion LUBA 3) get a satellite correction signal over the internet instead of from a base station in your yard. These are the ones that can depend on a connection. Husqvarna says its Wi-Fi-only models using EPOS through the Husqvarna Cloud ["cannot operate" without Wi-Fi](https://www.husqvarna.com/us/support/articles/how-to-connect-your-automower-robotic-lawn-mower-to-wi-fi-ka-70106/), though vision models can carry on for up to 50 meters on their cameras.
 
 If you're comparing navigation types, our guide to the [best robot lawn mower without perimeter wire](/guides/best-robot-lawn-mower-without-perimeter-wire/) explains RTK, LiDAR and vision in more detail.
 
@@ -27,13 +27,13 @@ If you're comparing navigation types, our guide to the [best robot lawn mower wi
 Usually not to mow, but most wire-free models have an optional 4G data plan after a free period. Here's what each brand charges after the free period ends, from its own pages on 2026-12-09:
 
 - **Navimow:** $32.90 a year in the US and Canada. Navimow says renewal is ["recommended to maintain IoT features and the anti-theft function"](https://segwaynavimow.zendesk.com/hc/en-us/articles/54044479512601--Navimow-i2-AWD-Do-I-need-to-renew-4G-service-after-expiration-How-much-does-it-cost-for-renewing). If 4G stays expired for more than two years, you can't renew it again. Network RTK itself is free.
-- **Mammotion:** $19.90 for 3 months or $49.90 for 12 months. Mammotion says that if 4G lapses, the mower ["will still operate normally"](https://us.mammotion.com/blogs/news/mammotion-4g-service-guide) without the 4G-only features.
-- **eufy:** a 7-day 4G trial, then $19.99 a year for 1 GB in the US ([eufy 4G FAQ](https://service.eufy.com/article-description/eufy-Robot-Lawn-Mower-4G-Cellular-Data-FAQ)). eufy treats 4G as a backup for yards that Wi-Fi doesn't fully reach.
-- **Dreame:** the 4G "Link" service is free for 3 years on the A3 AWD Pro. After that it has to be renewed, but Dreame [doesn't publish a price](https://dreametech.zendesk.com/hc/en-us/articles/58109041740441-A3-AWD-Pro-Link-Module-Issues).
-- **Worx:** the optional Find My Landroid 4G accessory includes one year of service. After that it costs $29.99 for 1 year, $49.99 for 2, $69.99 for 3 or $99.99 for 5 ([Worx](https://www.worx.com/find-my-landroid-for-landroid-vision-gps-location-anti-theft-device-wa0856.html)). The RTK Cloud service is free for life.
-- **Sunseeker:** 24 or 60 months of NetRTK plus 4G is included, then €49 a year. Sunseeker states that ["continued use requires an active subscription"](https://sunseekerelite.com/global/x7-gen-2). Its US renewal price isn't published.
+- Mammotion: $19.90 for 3 months or $49.90 for 12 months. Mammotion says that if 4G lapses, the mower ["will still operate normally"](https://us.mammotion.com/blogs/news/mammotion-4g-service-guide) without the 4G-only features.
+- eufy: a 7-day 4G trial, then $19.99 a year for 1 GB in the US ([eufy 4G FAQ](https://service.eufy.com/article-description/eufy-Robot-Lawn-Mower-4G-Cellular-Data-FAQ)). eufy treats 4G as a backup for yards that Wi-Fi doesn't fully reach.
+- Dreame: the 4G "Link" service is free for 3 years on the A3 AWD Pro. After that it has to be renewed, but Dreame [doesn't publish a price](https://dreametech.zendesk.com/hc/en-us/articles/58109041740441-A3-AWD-Pro-Link-Module-Issues).
+- Worx: the optional Find My Landroid 4G accessory includes one year of service. After that it costs $29.99 for 1 year, $49.99 for 2, $69.99 for 3 or $99.99 for 5 ([Worx](https://www.worx.com/find-my-landroid-for-landroid-vision-gps-location-anti-theft-device-wa0856.html)). The RTK Cloud service is free for life.
+- Sunseeker: 24 or 60 months of NetRTK plus 4G is included, then €49 a year. Sunseeker states that ["continued use requires an active subscription"](https://sunseekerelite.com/global/x7-gen-2). Its US renewal price isn't published.
 
-One more model is worth knowing about. **Navimow Flex** rents you the mower itself: $100 a month for the i105n or $130 a month for the i110n, with no commitment. Blades and warranty are included while you pay ([Navimow Flex](https://navimow.com/pages/navimow-flex)). That's a true subscription. You return the mower when you cancel and never own it.
+One more model is worth knowing about. Navimow Flex rents you the mower itself: $100 a month for the i105n or $130 a month for the i110n, with no commitment. Blades and warranty are included while you pay ([Navimow Flex](https://navimow.com/pages/navimow-flex)). That's a true subscription. You return the mower when you cancel and never own it.
 
 ## Wi-Fi, 4G and subscription rules compared: 8 robot mowers
 
@@ -53,17 +53,17 @@ Prices are from each brand's US store on 2026-12-09 unless noted. "Needs a conne
 Notes on the table:
 
 - **Mammotion "free for life":** in a [July 1, 2026 post](https://us.mammotion.com/blogs/news/mammotion-inavi-service), Mammotion said iNavi network RTK and the 4G data it needs are free for the product's life on compatible models (LUBA 3 AWD 3000/5000, LUBA 2 AWD X, LUBA mini AWD, YUKA and YUKA mini). The US store [still sells 4G plans](https://us.mammotion.com/products/mammotion-4g-service), and the LUBA mini 2 AWD isn't on the iNavi list, so confirm the terms for your exact model.
-- **Dreame free period:** the US A3 AWD Pro page says 3 years. Dreame's Canadian A3 AWD page mentions both "1 Year of Complimentary 4G Data" and up to 3 years of Link service, so check which applies at checkout.
-- **Husqvarna:** wired Automowers don't need a connection to mow. Wi-Fi-only NERA models running EPOS through the Husqvarna Cloud do, and they need a 2.4 GHz network. Husqvarna says [5 GHz and 6 GHz aren't supported](https://www.husqvarna.com/us/support/articles/troubleshooting-wi-fi-issues-on-automower-robotic-lawn-mowers-ka-70107/).
+- Dreame free period: the US A3 AWD Pro page says 3 years. Dreame's Canadian A3 AWD page mentions both "1 Year of Complimentary 4G Data" and up to 3 years of Link service, so check which applies at checkout.
+- Husqvarna: wired Automowers don't need a connection to mow. Wi-Fi-only NERA models running EPOS through the Husqvarna Cloud do, and they need a 2.4 GHz network. Husqvarna says [5 GHz and 6 GHz aren't supported](https://www.husqvarna.com/us/support/articles/troubleshooting-wi-fi-issues-on-automower-robotic-lawn-mowers-ka-70107/).
 
 ## What still works without Wi-Fi or a 4G plan?
 
 On most current mowers, the schedule, mowing and return to the dock keep working. Remote features stop. Here's what brands say you lose without a live internet connection:
 
 - **Remote control from anywhere:** start, pause and change tasks away from home. On Mammotion this is a 4G feature.
-- **Live status and video:** progress, battery level and camera views. eufy says real-time camera viewing isn't available on 4G alone. Dreame lists live video as needing Wi-Fi even with its Link module.
-- **Anti-theft tracking:** GPS location alerts if the mower leaves your yard. This is the main reason Navimow gives for renewing.
-- **Map edits and firmware updates:** Dreame lists map creation and expansion, remote control mode and OTA updates as Wi-Fi features.
+- Live status and video: progress, battery level and camera views. eufy says real-time camera viewing isn't available on 4G alone. Dreame lists live video as needing Wi-Fi even with its Link module.
+- Anti-theft tracking: GPS location alerts if the mower leaves your yard. This is the main reason Navimow gives for renewing.
+- Map edits and firmware updates: Dreame lists map creation and expansion, remote control mode and OTA updates as Wi-Fi features.
 
 The practical takeaway: if your Wi-Fi reaches the dock and most of the lawn, you can usually skip the 4G renewal. If the yard is beyond Wi-Fi range, or theft is a worry, the $20 to $50 a year is the cheapest fix.
 
@@ -90,28 +90,28 @@ Also budget for a Wi-Fi fix if your router can't reach the lawn. Husqvarna and o
 
 **Pick a wired or LiDAR mower if you want zero ongoing fees.**
 
-- **Good for:** yards with weak cell signal, owners who dislike subscriptions, and lawns under trees where RTK struggles.
-- **Skip it if:** you want GPS theft tracking or remote control from work. Those need 4G.
+- Good for: yards with weak cell signal, owners who dislike subscriptions, and lawns under trees where RTK struggles.
+- Skip it if: you want GPS theft tracking or remote control from work. Those need 4G.
 
-**Pick a network RTK mower if your yard has open sky and good cell coverage.**
+Pick a network RTK mower if your yard has open sky and good cell coverage.
 
-- **Good for:** open lawns, where no base station is a real convenience.
-- **Skip it if:** your cell signal is poor, or the brand requires a paid plan to keep mowing. Read the terms first. Sunseeker's are the strictest we found.
+- Good for: open lawns, where no base station is a real convenience.
+- Skip it if: your cell signal is poor, or the brand requires a paid plan to keep mowing. Read the terms first. Sunseeker's are the strictest we found.
 
-**Rent through Navimow Flex if you're testing the idea.**
+Rent through Navimow Flex if you're testing the idea.
 
-- **Good for:** renters and people who'll move soon.
-- **Skip it if:** you plan to keep a mower more than about a year. Buying is cheaper.
+- Good for: renters and people who'll move soon.
+- Skip it if: you plan to keep a mower more than about a year. Buying is cheaper.
 
 For how the biggest network RTK and LiDAR brands compare model by model, see [Navimow vs Mammotion](/guides/navimow-vs-mammotion/).
 
 ## Safety notes
 
 - **Blades:** robot mowers have sharp spinning blades. Pause the mower from the app or the stop button before you walk onto the lawn. Keep children and pets indoors while it runs, and avoid night mowing when toads, rabbits and other wildlife are out. A remote "stop" only works if the mower is connected, so don't rely on the app alone.
-- **Power near water:** the dock and power supply sit outdoors. Follow the maker's electrical instructions, use an outdoor-rated outlet, and keep any Wi-Fi extender rated for outdoor use or inside a dry shed. Keep extenders away from sprinklers.
-- **Theft:** a mower without a live connection can't send location alerts. If it's visible from the street, the PIN lock and 4G tracking are worth weighing.
+- Power near water: the dock and power supply sit outdoors. Follow the maker's electrical instructions, use an outdoor-rated outlet, and keep any Wi-Fi extender rated for outdoor use or inside a dry shed. Keep extenders away from sprinklers.
+- Theft: a mower without a live connection can't send location alerts. If it's visible from the street, the PIN lock and 4G tracking are worth weighing.
 
-**Run your own numbers:** the [robot mower vs lawn service calculator](/robot-mower-payback-calculator/) shows when a robot mower pays for itself, including blades, battery and connectivity fees.
+Run your own numbers: the [robot mower vs lawn service calculator](/robot-mower-payback-calculator/) shows when a robot mower pays for itself, including blades, battery and connectivity fees.
 
 ## FAQ
 

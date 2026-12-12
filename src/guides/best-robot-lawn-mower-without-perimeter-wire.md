@@ -15,19 +15,19 @@ This guide was researched from specs, prices and owner feedback on December 7, 2
 ## Quick picks: best wire-free robot mowers right now
 
 - **Best under $1,000:** [Segway Navimow i206 AWD](https://navimow.com/products/navimow-i2-awd-robot-lawn-mower), $999, rated 0.15 acre, network RTK plus camera, lifetime free network RTK.
-- **Best for trees and shade (no satellites):** [Dreame A3 AWD 1000](https://yardcare.dreametech.com/products/a3-awd-robot-lawn-mower), $1,399.99 on sale (list $1,999.99), LiDAR plus vision, no RTK station.
-- **Best for steep small yards:** [Mammotion LUBA mini 2 AWD](https://us.mammotion.com/products/luba-mini-2-awd-robot-lawn-mower), $1,699 on sale, rated for 80% slopes.
-- **Best budget RTK pick:** [ANTHBOT Genie 1000](https://anthbot.com/products/genie-600-wireless-robot-lawn-mower), $799 on sale, rated 0.49 acre, RTK station included.
-- **Best for 1 acre and up:** [Segway Navimow X330](https://navimow.com/pages/navimow-x3-specs), $2,299 (MSRP $2,799), rated 1 acre, 4G free for 2 years.
-- **Longest warranty:** [Husqvarna Automower 410 iQ](https://www.husqvarna.com/us/robotic-lawn-mowers/automower-410-iq?article=970727401), $2,599.99, 4-year warranty, EPOS reference station included.
+- Best for trees and shade (no satellites): [Dreame A3 AWD 1000](https://yardcare.dreametech.com/products/a3-awd-robot-lawn-mower), $1,399.99 on sale (list $1,999.99), LiDAR plus vision, no RTK station.
+- Best for steep small yards: [Mammotion LUBA mini 2 AWD](https://us.mammotion.com/products/luba-mini-2-awd-robot-lawn-mower), $1,699 on sale, rated for 80% slopes.
+- Best budget RTK pick: [ANTHBOT Genie 1000](https://anthbot.com/products/genie-600-wireless-robot-lawn-mower), $799 on sale, rated 0.49 acre, RTK station included.
+- Best for 1 acre and up: [Segway Navimow X330](https://navimow.com/pages/navimow-x3-specs), $2,299 (MSRP $2,799), rated 1 acre, 4G free for 2 years.
+- Longest warranty: [Husqvarna Automower 410 iQ](https://www.husqvarna.com/us/robotic-lawn-mowers/automower-410-iq?article=970727401), $2,599.99, 4-year warranty, EPOS reference station included.
 
 ## How do wire-free robot mowers find the edge of the lawn?
 
 Wire-free mowers find the lawn's edge with one of three systems, or a combination of them. You draw the map in an app, often by steering the mower around the edge once. The mower then follows that map.
 
 - **RTK (satellite positioning):** accurate to a few centimeters when the antenna can see open sky. "Network RTK" models (Navimow, Sunseeker X7, Worx Vision Cloud) use a correction signal over 4G, so you don't install a station. Other models ship with a base station you mount in the yard. Navimow's own support pages say [thick tree canopy](https://navimow.com/blogs/navimow-academy/how-does-wire-free-robotic-mowers-work-under-thick-tree-canopies) and [walls weaken the signal](https://navimow.com/blogs/navimow-academy/why-is-my-navimow-gps-rtk-or-positioning-signal-weak). Mammotion says the same in its [RTK signal guide](https://us.mammotion.com/blogs/news/can-luba-get-well-rtk-signal-in-my-lawn).
-- **LiDAR:** a laser scanner builds a 3D map of fences, walls and trees. It works under shade and needs no satellite. Examples: Dreame A3, Mammotion LUBA mini 2, Ecovacs GOAT O1000 LiDAR PRO.
-- **Vision only:** cameras recognize grass and edges. Simple to set up, but it relies on light and clear edges. Example: eufy E18.
+- LiDAR: a laser scanner builds a 3D map of fences, walls and trees. It works under shade and needs no satellite. Examples: Dreame A3, Mammotion LUBA mini 2, Ecovacs GOAT O1000 LiDAR PRO.
+- Vision only: cameras recognize grass and edges. Simple to set up, but it relies on light and clear edges. Example: eufy E18.
 
 Most 2026 models fuse two or three of these. Fusion is the main reason they cope with mixed yards better than earlier wire-free mowers did. If you'd rather keep a wire, or want help choosing a layout, our [setup and care guides](/setup-care/) cover installation.
 
@@ -61,56 +61,56 @@ Also worth knowing:
 At $999, this is the cheapest wire-free mower in the table from a major brand. It's rated for 0.15 acre on 45% slopes. Network RTK is free for life where coverage exists, and Navimow includes a GNSS antenna for yards without coverage. The i210 version ($1,299) is rated for 0.25 acre. Replacement blade assemblies are $23.99 and a battery is $159.99, both listed on Navimow's site.
 
 - **Good for:** small, open front or back yards; buyers who want low running costs and a known brand.
-- **Skip it if:** your lawn is mostly under trees, or bigger than about 0.15 acre (look at the i210 or larger).
+- Skip it if: your lawn is mostly under trees, or bigger than about 0.15 acre (look at the i210 or larger).
 
 ### Dreame A3 AWD 1000: best for shaded yards
 
 LiDAR plus binocular cameras means no RTK station and no reliance on satellites. That's the main fix for yards with big trees or a lawn hemmed in by the house. The 80% slope rating and edge-cutting mode are strong for the price. Spare 12-blade sets list at $19.99.
 
-- **Good for:** quarter-acre lawns with trees, fences and walls; steep patches.
-- **Skip it if:** you need a confirmed free 4G period. The product page gives both 1 year and 3 years, so confirm before buying.
+- Good for: quarter-acre lawns with trees, fences and walls; steep patches.
+- Skip it if: you need a confirmed free 4G period. The product page gives both 1 year and 3 years, so confirm before buying.
 
 ### Mammotion LUBA mini 2 AWD: best for steep small yards
 
 Like the Dreame, it runs on LiDAR and cameras with no wire or antenna. It's rated for 0.37 acre and 80% slopes. The High version cuts 2.2–4.0 in, which suits taller cool-season grass. 4G is free for 3 years, then a subscription is required. Mammotion doesn't list the renewal price on the product page.
 
-- **Good for:** hilly lots under 0.37 acre where a 2WD mower would slip.
-- **Skip it if:** you want no recurring fee risk after year 3.
+- Good for: hilly lots under 0.37 acre where a 2WD mower would slip.
+- Skip it if: you want no recurring fee risk after year 3.
 
 ### Mammotion LUBA 3 AWD: for larger, mixed yards (when back in stock)
 
 It combines LiDAR, vision and RTK. The 3000 and 5000 versions include an RTK station, and coverage runs from 0.37 to 1.25 acres. Every version showed "out of stock" on December 7, so treat it as one to watch. For a model-by-model look at both brands, see [Navimow vs Mammotion (LUBA)](/guides/navimow-vs-mammotion/).
 
-- **Good for:** half-acre-plus lawns with both open areas and tree cover.
-- **Skip it if:** you need a mower before spring and stock hasn't returned.
+- Good for: half-acre-plus lawns with both open areas and tree cover.
+- Skip it if: you need a mower before spring and stock hasn't returned.
 
 ### eufy E18: simplest setup
 
 The E18 uses cameras only: no station, no wire, and no subscription mentioned. The trade-off is a 40% slope limit and a 0.3-acre rating. At $1,999.99 it costs more than LiDAR models with bigger ratings, and eufy's page doesn't state the warranty term.
 
-- **Good for:** flat, well-defined lawns with clear edges.
-- **Skip it if:** your yard is steep, or the grass runs into flower beds with no clear edge.
+- Good for: flat, well-defined lawns with clear edges.
+- Skip it if: your yard is steep, or the grass runs into flower beds with no clear edge.
 
 ### ANTHBOT Genie 1000: best budget RTK
 
 At $799 on sale, it's rated for 0.49 acre with an RTK station in the box. That's the most rated area per dollar in our table. It's a newer, smaller brand than Husqvarna or Segway, so weigh that against the 3-year warranty.
 
-- **Good for:** open half-acre lawns on a budget.
-- **Skip it if:** you have heavy tree cover (RTK needs sky) or want a long-established service network.
+- Good for: open half-acre lawns on a budget.
+- Skip it if: you have heavy tree cover (RTK needs sky) or want a long-established service network.
 
 ### Ecovacs GOAT O1000 LiDAR PRO: tight spaces and edges
 
 Dual LiDAR, a TruEdge trimmer and a 31.5-inch minimum passage width make it good for narrow side yards. Ecovacs doesn't give a rated area on the page, only "small to medium lawn".
 
-- **Good for:** small yards with narrow gates and lots of edging.
-- **Skip it if:** you need a stated area rating to plan against.
+- Good for: small yards with narrow gates and lots of edging.
+- Skip it if: you need a stated area rating to plan against.
 
 ### Navimow X330 and Sunseeker X7 Gen 2: 1 acre and up
 
 Both use network RTK plus cameras with no local station. The X330 is rated for 1 acre at $2,299 with 4G free for 2 years. The X7 Gen 2 is rated up to 1.5 acres at $2,499, includes 24 months of NetRTK+ 4G, and then costs $49 a year.
 
-- **Good for:** open acre-plus lots with good cellular coverage.
-- **Skip it if:** cell signal is weak at your property, because network RTK depends on it.
+- Good for: open acre-plus lots with good cellular coverage.
+- Skip it if: cell signal is weak at your property, because network RTK depends on it.
 
 For a full acre compared across 7 brands, see our guide to the [best robot lawn mower for 1 acre](/guides/best-robot-lawn-mower-for-1-acre/).
 
@@ -118,8 +118,8 @@ For a full acre compared across 7 brands, see our guide to the [best robot lawn 
 
 The 410 iQ uses Husqvarna's EPOS satellite system with an included reference station, plus radar obstacle detection. It has the longest warranty here at 4 years and comes with 6 spare blades. It's also among the priciest per rated acre.
 
-- **Good for:** buyers who value dealer support and warranty over price.
-- **Skip it if:** your lawn is steeper than 15% at the edges, or you want the most area per dollar.
+- Good for: buyers who value dealer support and warranty over price.
+- Skip it if: your lawn is steeper than 15% at the edges, or you want the most area per dollar.
 
 ## What does a wire-free robot mower cost to own over 5 years?
 
@@ -141,17 +141,17 @@ Where a brand doesn't list a part price, we've used a rough budget figure and la
 When a wire-free mower isn't the better buy:
 
 - **A boundary-wire mower** usually costs less up front if your lawn is simple and you don't mind installing the wire once.
-- **A plain push or cordless mower** stays cheaper on a very small, flat lawn.
-- **A local lawn service** may make more sense if your yard has many separate zones, deep shade and weak cell coverage. That mix is the hardest case for every system above.
+- A plain push or cordless mower stays cheaper on a very small, flat lawn.
+- A local lawn service may make more sense if your yard has many separate zones, deep shade and weak cell coverage. That mix is the hardest case for every system above.
 
 ## Safety notes before you buy
 
 - **Blades:** robot mowers have spinning blades. Keep children and pets off the lawn while the mower runs, and use the app's schedule and child lock.
-- **Wildlife:** hedgehogs, rabbits, turtles and frogs are most active at dusk and night, so mow in daylight. Mammotion's LUBA 3 has a Wildlife Safety Mode, but no obstacle sensor is a guarantee.
-- **Electrical:** charging stations and power supplies sit outdoors. Follow the maker's electrical instructions, keep power supplies off the ground and away from sprinklers and pools, and use a GFCI-protected outdoor outlet as the maker specifies.
-- **Slopes:** stay within the stated slope limit. It's a best-case figure, so wet grass reduces grip.
+- Wildlife: hedgehogs, rabbits, turtles and frogs are most active at dusk and night, so mow in daylight. Mammotion's LUBA 3 has a Wildlife Safety Mode, but no obstacle sensor is a guarantee.
+- Electrical: charging stations and power supplies sit outdoors. Follow the maker's electrical instructions, keep power supplies off the ground and away from sprinklers and pools, and use a GFCI-protected outdoor outlet as the maker specifies.
+- Slopes: stay within the stated slope limit. It's a best-case figure, so wet grass reduces grip.
 
-**Run your own numbers:** the [robot mower vs lawn service calculator](/robot-mower-payback-calculator/) shows when a robot mower pays for itself, including blades, battery and connectivity fees.
+Run your own numbers: the [robot mower vs lawn service calculator](/robot-mower-payback-calculator/) shows when a robot mower pays for itself, including blades, battery and connectivity fees.
 
 ## FAQ
 

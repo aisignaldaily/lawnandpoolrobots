@@ -15,11 +15,11 @@ This guide was researched from specs, prices and owner feedback on December 10, 
 ## Quick picks: best robot lawn mowers for 1 acre right now
 
 - **Best price for an open acre:** [Segway Navimow X330](https://navimow.com/pages/navimow-x3-specs), $2,299 (MSRP $2,799). Rated 1 acre, network RTK plus vision, 4G free for 2 years.
-- **Best for a hilly acre:** [Segway Navimow X430](https://navimow.com/products/navimow-x4-robot-lawn-mower), $2,499 on pre-order. Rated 1 acre and 84% (40°) slopes, with delivery estimated for late December 2026.
-- **Most headroom for the money:** [Sunseeker X7 Gen 2](https://sunseekerelite.com/us/collections/robotic-lawn-mower-for-large-lawns), $2,499, rated up to 1.5 acres and 70% (35°) slopes.
-- **Best for trees and mixed yards:** [Mammotion LUBA 3 AWD 5000](https://us.mammotion.com/products/luba-3-awd-series), $3,299. It combines LiDAR, cameras and network RTK and is rated for 1.25 acres. It was out of stock on December 10.
-- **Best without satellites:** [Dreame A3 AWD Pro 5000](https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower/?sitelink=1), $2,449.99 on sale (list $3,499.99). It uses 3D vision only, with no RTK, and is rated 1.2 acres. It was sold out on December 10.
-- **Longest warranty:** [Husqvarna Automower 420 iQ](https://www.husqvarna.com/us/robotic-lawn-mowers/automower-420-iq/?article=970727501), $3,299.99 MSRP, with a 4-year warranty. Husqvarna rates it 1 acre ±20%, or only 0.5 acre for complex lawns.
+- Best for a hilly acre: [Segway Navimow X430](https://navimow.com/products/navimow-x4-robot-lawn-mower), $2,499 on pre-order. Rated 1 acre and 84% (40°) slopes, with delivery estimated for late December 2026.
+- Most headroom for the money: [Sunseeker X7 Gen 2](https://sunseekerelite.com/us/collections/robotic-lawn-mower-for-large-lawns), $2,499, rated up to 1.5 acres and 70% (35°) slopes.
+- Best for trees and mixed yards: [Mammotion LUBA 3 AWD 5000](https://us.mammotion.com/products/luba-3-awd-series), $3,299. It combines LiDAR, cameras and network RTK and is rated for 1.25 acres. It was out of stock on December 10.
+- Best without satellites: [Dreame A3 AWD Pro 5000](https://yardcare.dreametech.com/products/a3-awd-pro-robot-lawn-mower/?sitelink=1), $2,449.99 on sale (list $3,499.99). It uses 3D vision only, with no RTK, and is rated 1.2 acres. It was sold out on December 10.
+- Longest warranty: [Husqvarna Automower 420 iQ](https://www.husqvarna.com/us/robotic-lawn-mowers/automower-420-iq/?article=970727501), $3,299.99 MSRP, with a 4-year warranty. Husqvarna rates it 1 acre ±20%, or only 0.5 acre for complex lawns.
 
 ## How big a robot mower do you need for 1 acre?
 
@@ -29,10 +29,10 @@ A full acre is 43,560 sq ft. Ecovacs lists its GOAT A3000 LiDAR mowing about 4,3
 
 Some rules of thumb:
 
-- **Open lawn, few obstacles:** a mower rated for 1 acre is usually enough.
-- **Trees, beds, a pool or several zones:** pick a mower rated for 1.25–1.5 acres.
-- **Steep sections:** check both slope figures. Several brands allow far less slope at the boundary than in the middle of the lawn (Navimow X3: 50% inside, 25% at the edge; Husqvarna 420 iQ: 45% inside, 15% at the edge).
-- **More than about 1.5 acres of real lawn:** look at 2.5-acre models like the Navimow X390 ($4,499), or compare a riding mower or a lawn service.
+- Open lawn, few obstacles: a mower rated for 1 acre is usually enough.
+- Trees, beds, a pool or several zones: pick a mower rated for 1.25–1.5 acres.
+- Steep sections: check both slope figures. Several brands allow far less slope at the boundary than in the middle of the lawn (Navimow X3: 50% inside, 25% at the edge; Husqvarna 420 iQ: 45% inside, 15% at the edge).
+- More than about 1.5 acres of real lawn: look at 2.5-acre models like the Navimow X390 ($4,499), or compare a riding mower or a lawn service.
 
 ## Robot mowers for 1 acre: comparison table (December 2026)
 
@@ -61,56 +61,56 @@ A few page inconsistencies we noticed: Worx's page gives the slope as both 84% a
 At $2,299, this is the cheapest mower in our table with a full 1-acre rating. It uses network RTK over 4G (no base station) plus a 300° camera and ToF sensor. 4G is free for 2 years. The weak points are slope: 50% inside the lawn and only 25% at the boundary. Navimow lists the replacement 8Ah battery at $369.99 and the Blade Assembly Plus at $23.99. For more on the brand, see [Navimow vs Mammotion (LUBA)](/guides/navimow-vs-mammotion/).
 
 - **Good for:** open, gently sloped acre lots with good cellular coverage.
-- **Skip it if:** your lawn has steep edges, or you need headroom for a complex layout (the X350 at $2,799 is rated 1.5 acres).
+- Skip it if: your lawn has steep edges, or you need headroom for a complex layout (the X350 at $2,799 is rated 1.5 acres).
 
 ### Segway Navimow X430 and X450: best for a hilly acre
 
 The X4 series raises the slope rating to 84% (40°) and lowers the minimum cut to 0.75 in. It also adds a rain sensor. The X430 ($2,499) is rated 1 acre and the X450 ($2,999) 1.5 acres. Both were on pre-order on December 10, with delivery estimated for late December 2026 (X430) and January 2027 (X450). After the free period (1 year on the X430, 2 on the X450), 4G costs $32.90 a year. The page describes network RTK itself as free.
 
-- **Good for:** sloped acre lots; buyers happy to wait for spring delivery anyway.
-- **Skip it if:** you want a model with a track record, since the X4 hasn't shipped yet.
+- Good for: sloped acre lots; buyers happy to wait for spring delivery anyway.
+- Skip it if: you want a model with a track record, since the X4 hasn't shipped yet.
 
 ### Sunseeker X7 Gen 2 and X7 Plus Gen 2: most headroom
 
 Both are rated up to 1.5 acres (6,000 m²) and 70% slopes, and use network RTK plus binocular and iToF cameras. The iToF camera is meant for low light. The X7 Gen 2 ($2,499) includes 2 years of 4G and network RTK. The X7 Plus Gen 2 ($2,999) includes 5 years, according to Sunseeker's support page. After that you pay an annual fee in the app. Sunseeker's global page lists it at €49 a year and doesn't give a US price.
 
-- **Good for:** a full acre with a few obstacles, where you want a 1.5-acre rating for margin.
-- **Skip it if:** cell coverage at your property is weak, because network RTK depends on it.
+- Good for: a full acre with a few obstacles, where you want a 1.5-acre rating for margin.
+- Skip it if: cell coverage at your property is weak, because network RTK depends on it.
 
 ### Mammotion LUBA 3 AWD 5000: best for trees and mixed yards
 
 It combines all three positioning systems: 360° LiDAR, AI cameras and network RTK through Mammotion's iNavi service, which Mammotion says is free for life. LiDAR keeps it working under trees where RTK-only mowers drift. It's rated 1.25 acres and 80% slopes, and the High version cuts 2.2–4.0 in. 4G is free for 3 years and then needs a subscription. Mammotion doesn't list the price on the page. All versions were out of stock on December 10.
 
-- **Good for:** acre lots that mix open lawn with tree cover and slopes.
-- **Skip it if:** you need it before spring and stock hasn't returned, or you want the lowest price per acre.
+- Good for: acre lots that mix open lawn with tree cover and slopes.
+- Skip it if: you need it before spring and stock hasn't returned, or you want the lowest price per acre.
 
 ### Dreame A3 AWD Pro 5000: best without satellites
 
 It uses only 3D vision (OmniSense 3.0), with no RTK station and no network RTK. That means no worry about tree canopy blocking satellites. It's rated for 1.2 acres and 80% slopes, and it ships with 18 spare blades. The 3500 version ($1,889.99 on sale) is rated for 0.87 acre. Both were sold out on December 10. The 3-year free 4G then needs a separate purchase.
 
-- **Good for:** heavily treed acre lots and buyers who want no satellite setup.
-- **Skip it if:** your lawn has large open areas with few landmarks. Vision mowers need visible features, and Dreame doesn't mention a rain sensor on the page.
+- Good for: heavily treed acre lots and buyers who want no satellite setup.
+- Skip it if: your lawn has large open areas with few landmarks. Vision mowers need visible features, and Dreame doesn't mention a rain sensor on the page.
 
 ### Worx Landroid Vision Cloud 4WD (WR344)
 
 Worx combines RTK Cloud (lifetime free, per its page) with stereo cameras and V-SLAM for shaded areas. It's rated 1 acre and 84% slopes. Worx's page showed no price, and Tractor Supply listed it at $2,999.99. Its cutting range tops out at 3.54 in, lower than most here.
 
-- **Good for:** buyers who want no subscription fees and shop at big-box retailers.
-- **Skip it if:** you keep cool-season grass tall (above 3.5 in).
+- Good for: buyers who want no subscription fees and shop at big-box retailers.
+- Skip it if: you keep cool-season grass tall (above 3.5 in).
 
 ### Husqvarna Automower 420 iQ: longest warranty
 
 Husqvarna's EPOS system uses a reference station in the box plus satellites and cellular, with radar for obstacles. Its 4-year warranty is the longest here, and no subscription is mentioned. The catch is that it's rated only 0.5 acre for complex lawns and allows just 15% slope at the boundary. At $3,299.99 it's also the most expensive per real-world acre.
 
-- **Good for:** flat, open acre lots; buyers who value dealer support and warranty.
-- **Skip it if:** your yard is irregular or sloped at the edges.
+- Good for: flat, open acre lots; buyers who value dealer support and warranty.
+- Skip it if: your yard is irregular or sloped at the edges.
 
 ### Ecovacs GOAT A3000 LiDAR PRO: under an acre, no GPS
 
 It uses multiline LiDAR with no GPS setup. That makes it a fit for treed lots, but Ecovacs gives no maximum area for the PRO, and the related A3000 LiDAR is sold as a 3/4-acre mower. Cellular is a $99.99 add-on.
 
-- **Good for:** lawns of about 3/4 acre with tree cover.
-- **Skip it if:** you have a full acre.
+- Good for: lawns of about 3/4 acre with tree cover.
+- Skip it if: you have a full acre.
 
 ## What does a 1-acre robot mower cost to own over 5 years?
 
@@ -132,20 +132,20 @@ Owners on a long-running [TractorByNet robot mower thread](https://www.tractorby
 
 When a robot mower isn't the better buy for an acre:
 
-- **A riding mower or zero-turn** mows an acre in one session and doesn't care about trees or cell signal. If your acre is rough, close to pasture or full of holes, it's the safer choice.
-- **A lawn service** may cost less overall if your acre is split into many zones with heavy shade. Get two local quotes and compare them with the 5-year totals above.
-- **A smaller robot plus a push mower** can work if only part of the acre is regular lawn.
+- A riding mower or zero-turn mows an acre in one session and doesn't care about trees or cell signal. If your acre is rough, close to pasture or full of holes, it's the safer choice.
+- A lawn service may cost less overall if your acre is split into many zones with heavy shade. Get two local quotes and compare them with the 5-year totals above.
+- A smaller robot plus a push mower can work if only part of the acre is regular lawn.
 
 If you'd rather keep a boundary wire, or want help with setup, see our [setup and care guides](/setup-care/).
 
 ## Safety notes before you buy
 
 - **Blades:** robot mowers have spinning blades. Keep children and pets off the lawn while it runs, and use the schedule and child lock. A 1-acre mower runs many hours a week, so set mowing windows when the yard is empty.
-- **Wildlife:** hedgehogs, rabbits, turtles and frogs move at dusk and at night. Mow in daylight. Obstacle sensors are not a guarantee.
-- **Electrical:** charging stations and power supplies sit outdoors. Follow the maker's electrical instructions, keep power supplies off the ground and away from sprinklers and pools, and use a GFCI-protected outdoor outlet as the maker specifies.
-- **Slopes:** stay within the stated slope, and remember the boundary figure is often much lower. Wet grass reduces grip.
+- Wildlife: hedgehogs, rabbits, turtles and frogs move at dusk and at night. Mow in daylight. Obstacle sensors are not a guarantee.
+- Electrical: charging stations and power supplies sit outdoors. Follow the maker's electrical instructions, keep power supplies off the ground and away from sprinklers and pools, and use a GFCI-protected outdoor outlet as the maker specifies.
+- Slopes: stay within the stated slope, and remember the boundary figure is often much lower. Wet grass reduces grip.
 
-**Run your own numbers:** the [robot mower vs lawn service calculator](/robot-mower-payback-calculator/) shows when a robot mower pays for itself, including blades, battery and connectivity fees.
+Run your own numbers: the [robot mower vs lawn service calculator](/robot-mower-payback-calculator/) shows when a robot mower pays for itself, including blades, battery and connectivity fees.
 
 ## FAQ
 
