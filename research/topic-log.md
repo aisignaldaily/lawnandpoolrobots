@@ -27,3 +27,5 @@
 - Top results read: Husqvarna UK small-lawn guide (own models only), Dreame small-yard blog (picks Dreame A3, names others with no data), Ecovacs blog (own GOAT models, no prices), eufy UK and Mammotion EU blogs (own models). None has a cross-brand table, price per rated sq ft, robot vs mowing-service cost, or the "RTK fails next to walls in small yards" angle.
 - Information gain added: 10-model cross-brand table with "$ per 1,000 sq ft rated" and station/antenna columns; 5-year cost math vs lawn service with assumptions; RTK-near-walls pain gap (#1) as an H2 with Navimow/Mammotion support links; "What we couldn't verify" section (Worx and ANTHBOT price conflicts, eufy warranty, battery prices).
 - Runner-ups: "best robot lawn mower for steep hills" (★), "best robot lawn mower for 1/2 acre", "robot lawn mower vs riding mower", "best snow blower for seniors", "robot snow blower".
+
+PRIORITY (revenue review 2026-12-13, before March): 1) best robot lawn mower for hills/slopes (AWD; slope is maker best case) 2) Sunseeker vs Navimow 2027 (check S7 availability) 3) best robot mower for 1/2 acre 4) LiDAR vs RTK robot mower explained.
