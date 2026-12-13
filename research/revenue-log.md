@@ -13,3 +13,6 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 ## 2026-12-13 (computer on): Search Console + Bing Webmaster check
 - Google: 7 indexed; 4 'crawled - not indexed' (snow-clearing and setup-care hubs, how-we-review, wire-free mower guide). URL Inspection shows the wire-free guide IS now indexed (report lags). Thin hubs fill as guides grow.
 - Sitemaps submitted and read on both Google and Bing. Bing: 0 impressions yet. Nothing to fix; next check at the weekly review.
+
+## 2026-12-13: snow guide #2 (best battery snow blower for seniors)
+- Picked because it's on both Google and Bing autocomplete with buying intent, in peak season (Dec-Jan), and sends clicks to Greenworks/EGO/Ryobi/Toro retailers. Linked from the gravel guide to build the snow cluster. Next snow candidate with demand: "best battery snow blower for wet snow" (Bing autocomplete, matches the new pain gap).

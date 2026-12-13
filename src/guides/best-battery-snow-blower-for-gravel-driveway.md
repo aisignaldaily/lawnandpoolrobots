@@ -76,6 +76,8 @@ Greenworks 80V 24" two-stage ($1,879.99 at Best Buy)
 - Good for: owners of other Greenworks 80V tools. Greenworks gives a 4-year warranty on both the tool and the battery, and Costco members can get the battery warranty extended to 8 years by registering.
 - Skip it if: you want gravel guidance from the maker. None of the Greenworks pages we checked mention skid shoes or gravel, and the online kit we found has only two 4Ah batteries.
 
+If the person clearing the drive is older and two-stage machines at 136 lb and up feel like too much, our guide to the [best battery snow blower for seniors](/guides/best-battery-snow-blower-for-seniors/) compares lighter and self-propelled models by weight, start and reverse.
+
 Yarbo Y40 + Snow Blower Module ($5,199)
 - Good for: people who can't or shouldn't push a 24-inch machine, and those who want snow cleared during the storm. Yarbo rates it down to -13°F and on slopes up to 36% (20°).
 - Skip it if: you get big dumps at once. Its intake is 12 inches, and Yarbo's own page says clearing during the storm keeps snow below that height. Its 6,000 sq ft claim is for 1 inch of snow. It costs over three times as much as a walk-behind, and the warranty is 2 years. It needs an RTK setup and mapping before the first storm, much like a [wire-free robot mower](/guides/best-robot-lawn-mower-without-perimeter-wire/).
