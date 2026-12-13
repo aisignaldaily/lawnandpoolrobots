@@ -134,7 +134,7 @@ When a robot mower isn't the better buy for an acre:
 
 - A riding mower or zero-turn mows an acre in one session and doesn't care about trees or cell signal. If your acre is rough, close to pasture or full of holes, it's the safer choice.
 - A lawn service may cost less overall if your acre is split into many zones with heavy shade. Get two local quotes and compare them with the 5-year totals above.
-- A smaller robot plus a push mower can work if only part of the acre is regular lawn.
+- A smaller robot plus a push mower can work if only part of the acre is regular lawn. Our [small-yard robot mower comparison](/guides/best-robot-lawn-mower-for-small-yard/) covers models rated up to 1/4 acre.
 
 If you'd rather keep a boundary wire, or want help with setup, see our [setup and care guides](/setup-care/).
 

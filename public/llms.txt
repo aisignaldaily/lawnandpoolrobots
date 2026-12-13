@@ -5,6 +5,7 @@
 Independent buying guides by Raheel, researched from maker specifications, prices checked on the date shown, and owner feedback. Products are not tested in person unless a guide says so. Every guide links its sources.
 
 ## Robot mowers
+- [Best robot lawn mower for a small yard (2026): 10 models under 1/4 acre compared](https://lawnandpoolrobots.com/guides/best-robot-lawn-mower-for-small-yard/): The best robot lawn mowers for small yards under 1/4 acre: 10 models from Navimow, Mammotion, Worx, eufy, ANTHBOT and Dreame on price per sq ft, navigation and 5-year cost.
 - [Best robot lawn mower for 1 acre (2026): 11 models from 7 brands compared](https://lawnandpoolrobots.com/guides/best-robot-lawn-mower-for-1-acre/): The best robot lawn mowers for 1 acre, compared across 7 brands: rated area vs real yards, slope, RTK vs LiDAR vs vision, 4G fees, warranty and 5-year cost.
 - [Navimow vs Mammotion (LUBA): which robot mower should you buy? 12 models compared](https://lawnandpoolrobots.com/guides/navimow-vs-mammotion/): Navimow vs Mammotion LUBA compared across 12 current models: price, rated area, slope limits, RTK vs LiDAR, 4G fees, warranty and true 5-year cost to own.
 - [Best robot lawn mower without perimeter wire (2026): 10 wire-free models compared](https://lawnandpoolrobots.com/guides/best-robot-lawn-mower-without-perimeter-wire/): The best robot lawn mowers without a perimeter wire, compared across 10 brands: rated area, slope, RTK vs LiDAR vs vision, 4G fees, warranty and 5-year cost.

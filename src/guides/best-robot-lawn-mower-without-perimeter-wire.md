@@ -112,7 +112,7 @@ Both use network RTK plus cameras with no local station. The X330 is rated for 1
 - Good for: open acre-plus lots with good cellular coverage.
 - Skip it if: cell signal is weak at your property, because network RTK depends on it.
 
-For a full acre compared across 7 brands, see our guide to the [best robot lawn mower for 1 acre](/guides/best-robot-lawn-mower-for-1-acre/).
+For a full acre compared across 7 brands, see our guide to the [best robot lawn mower for 1 acre](/guides/best-robot-lawn-mower-for-1-acre/). For lawns under a quarter acre, including wired options from $599.99, see the [best robot lawn mower for a small yard](/guides/best-robot-lawn-mower-for-small-yard/).
 
 ### Husqvarna Automower 410 iQ: longest warranty
 
