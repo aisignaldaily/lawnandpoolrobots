@@ -19,3 +19,5 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 
 ## 2026-12-13: mower guide #6 (best robot lawn mower for steep hills)
 - Priority #1 from today's revenue review; both-engine phrasing; sends buyers to commissionable brands (Navimow Awin 90-day, Mammotion, Dreame, Sunseeker 60-day, Lymow). Adds an edge-slope column no brand blog has. Linked from the 1-acre and Navimow vs Mammotion guides. This is guide #10: launch boost done; affiliate applications are due (needs Raheel).
+
+- 2026-12-14: Bing demand check (computer on). Added priorities from search volumes; see CLAUDE.md 'Demand check' and topic-log.md.

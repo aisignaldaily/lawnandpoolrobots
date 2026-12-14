@@ -46,6 +46,9 @@ Before writing ANY guide, pick the topic with the most search value, not just th
 4. Use the exact searcher wording in the title, H2s and FAQ questions, and answer each in the first sentence (for AI answers: Google AI Overviews, Bing Copilot, ChatGPT).
 5. Record the chosen phrasing and the runner-up topics at the end of research/pain-gaps.md or research/topic-log.md so later runs skip them or pick them up.
 
+## Demand check (Bing Webmaster, 3-month impressions, pulled 2026-12-14)
+robot lawn mower 2.7K | robotic pool cleaner 639 | pool heat pump 462 | battery lawn mower 436. Robot mowers stay the main money hub (mower guides live before March). Add battery push and self-propelled mowers as an adjacent cluster: same buyers, more search, commissionable (EGO via retailers, Greenworks 6% on Rakuten, PowerSmart 10-15% on Awin).
+
 ## Season calendar (added 2026-12-11; our planning estimates, confirm with Google Trends when in doubt)
 Dec-Feb: snow-clearing topics plus mower buying guides that must be live before March (mower demand peaks Apr-Jul). Mar-Aug: pool robots and pool heat pumps. Sep-Nov: mower winter storage, snow blowers.
 When two candidate topics score about the same in the Topic value check, pick the one whose season is now or starts within 8 weeks (Google needs weeks to rank a new page).

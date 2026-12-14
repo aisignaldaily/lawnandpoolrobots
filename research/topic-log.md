@@ -45,3 +45,5 @@ PRIORITY (revenue review 2026-12-13, before March): 1) best robot lawn mower for
 - What they lack, and what we added: cross-brand 10-model table with an "edge slope" column and a "works under trees" column (pain gap #1); percent/degree conversion table and measuring method; "where brands disagree" table; 5-year cost math with install, blades and 4G; "What we couldn't verify" section (Mammotion 4G conflict, Sunseeker X7 area, warranties).
 - Pain gap used: #1 (RTK loses position under trees), as a table column and H2; plus maker-admitted wet-grass slipping (Navimow X and H1 support pages). No new 3-owner/2-brand complaint found (forum search returned tractor threads only).
 - Runner-ups: "best robot lawn mower for 1/2 acre", "Sunseeker vs Navimow", "LiDAR vs RTK robot mower", "do robot lawn mowers work on hills" (question version; partly answered in this guide's FAQ), "best robot lawn mower for 2 acres / large yards" (★).
+
+PRIORITY (Bing demand 2026-12-14): robot mower vs battery mower cost over 5 years | best battery lawn mower for 1/2 acre | EGO vs Greenworks battery mower | best robot mower for hills (keep) | pool heat pump sizing (spring).
