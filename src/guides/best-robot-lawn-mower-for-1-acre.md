@@ -34,6 +34,8 @@ Some rules of thumb:
 - Steep sections: check both slope figures. Several brands allow far less slope at the boundary than in the middle of the lawn (Navimow X3: 50% inside, 25% at the edge; Husqvarna 420 iQ: 45% inside, 15% at the edge).
 - More than about 1.5 acres of real lawn: look at 2.5-acre models like the Navimow X390 ($4,499), or compare a riding mower or a lawn service.
 
+If your real grass is closer to half an acre once you subtract the house and beds, see our [best robot lawn mower for 1/2 acre](/guides/best-robot-lawn-mower-for-half-acre/) comparison; those models cost several hundred dollars less.
+
 ## Robot mowers for 1 acre: comparison table (December 2026)
 
 Rated area and max slope are each brand's best-case claims. Prices come from the brand's US site on 2026-12-10, except the Worx price, which comes from Tractor Supply because Worx's own page showed no price. "Sale" means the page showed a discount. December is off-season, and several models were sold out.

@@ -21,3 +21,6 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Priority #1 from today's revenue review; both-engine phrasing; sends buyers to commissionable brands (Navimow Awin 90-day, Mammotion, Dreame, Sunseeker 60-day, Lymow). Adds an edge-slope column no brand blog has. Linked from the 1-acre and Navimow vs Mammotion guides. This is guide #10: launch boost done; affiliate applications are due (needs Raheel).
 
 - 2026-12-14: Bing demand check (computer on). Added priorities from search volumes; see CLAUDE.md 'Demand check' and topic-log.md.
+
+## 2026-12-14: mower guide #7 (best robot lawn mower for 1/2 acre)
+- Fills the gap between the small-yard (≤1/4 acre) and 1-acre guides; linked from both. Sends buyers to commissionable brands (Navimow Awin 90-day, Ecovacs, Dreame, Mammotion, ANTHBOT, Sunseeker) and links the payback calculator. Note for the calculator: add half-acre presets (Navimow H220 $2,199, Ecovacs A2000 $1,329) and LawnStarter's $49-$69 per mow for 1/4-1/2 acre.

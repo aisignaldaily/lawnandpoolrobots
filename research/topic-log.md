@@ -47,3 +47,11 @@ PRIORITY (revenue review 2026-12-13, before March): 1) best robot lawn mower for
 - Runner-ups: "best robot lawn mower for 1/2 acre", "Sunseeker vs Navimow", "LiDAR vs RTK robot mower", "do robot lawn mowers work on hills" (question version; partly answered in this guide's FAQ), "best robot lawn mower for 2 acres / large yards" (★).
 
 PRIORITY (Bing demand 2026-12-14): robot mower vs battery mower cost over 5 years | best battery lawn mower for 1/2 acre | EGO vs Greenworks battery mower | best robot mower for hills (keep) | pool heat pump sizing (spring).
+
+## 2026-12-14: Best robot lawn mower for 1/2 acre (Monday, mower buying guide)
+- Chosen phrasing: "best robot lawn mower for 1/2 acre" (recorded Google phrasing in the 2026-12-07 pull, claude/golf-and-robots-keyword-research.md; revenue review 2026-12-13 priority #3). Published as /guides/best-robot-lawn-mower-for-half-acre/. Next unused title in the mower buying list; mower guides must be live before March.
+- Autocomplete could NOT be re-pulled: suggestqueries.google.com and api.bing.com WebFetch permission requests timed out (scheduled run). Bing presence not re-confirmed.
+- Top results read: Mowrator blog (its own remote-control S1 first, spec conflicts, no warranty), Dreame CA half-acre collection (own models only), thewearify (13 models, no prices, no date, Amazon links only), eufy/Dreame/Sunseeker 1-acre blogs (own models). None has a cross-brand table with a "works under trees" column, lawn-vs-lot sizing, 5-year cost vs a service, or the Husqvarna complex-lawn derating.
+- Information gain added: 9-model, 7-brand table with edge slope, tree coverage and 4G-after-free-period columns; 5-year cost table with assumptions and listed Navimow battery prices; "do you actually have half an acre" sizing section; pain gap #1 (RTK under trees / internet) as an H2 with Navimow, Mammotion, Roborock support pages and an owner forum question; "What we couldn't verify" section.
+- Found: Navimow H2 (H220 $2,199, 0.5 acre, LiDAR-primary with NetRTK fallback) is new in the US lineup; X330 (1 acre) is only $100 more. Sunseeker X5 Gen 2 4G is required after 2 yrs ($49/yr).
+- Runner-ups: "best robot lawn mower for 2 acres / large yards" (★), "robot lawn mower vs riding mower", "Sunseeker vs Navimow", "LiDAR vs RTK robot mower", "best battery lawn mower for 1/2 acre" (Bing demand priority).
