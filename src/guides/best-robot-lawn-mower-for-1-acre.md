@@ -58,7 +58,7 @@ A few page inconsistencies we noticed: Worx's page gives the slope as both 84% a
 
 ### Segway Navimow X330: best price for an open acre
 
-At $2,299, this is the cheapest mower in our table with a full 1-acre rating. It uses network RTK over 4G (no base station) plus a 300° camera and ToF sensor. 4G is free for 2 years. The weak points are slope: 50% inside the lawn and only 25% at the boundary. Navimow lists the replacement 8Ah battery at $369.99 and the Blade Assembly Plus at $23.99. For more on the brand, see [Navimow vs Mammotion (LUBA)](/guides/navimow-vs-mammotion/).
+At $2,299, this is the cheapest mower in our table with a full 1-acre rating. It uses network RTK over 4G (no base station) plus a 300° camera and ToF sensor. 4G is free for 2 years. The weak points are slope: 50% inside the lawn and only 25% at the boundary. If your acre is hilly, our [robot mowers for steep hills comparison](/guides/best-robot-lawn-mower-for-steep-hills/) lines up the AWD models and their edge-slope limits. Navimow lists the replacement 8Ah battery at $369.99 and the Blade Assembly Plus at $23.99. For more on the brand, see [Navimow vs Mammotion (LUBA)](/guides/navimow-vs-mammotion/).
 
 - **Good for:** open, gently sloped acre lots with good cellular coverage.
 - Skip it if: your lawn has steep edges, or you need headroom for a complex layout (the X350 at $2,799 is rated 1.5 acres).

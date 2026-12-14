@@ -16,3 +16,6 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 
 ## 2026-12-13: snow guide #2 (best battery snow blower for seniors)
 - Picked because it's on both Google and Bing autocomplete with buying intent, in peak season (Dec-Jan), and sends clicks to Greenworks/EGO/Ryobi/Toro retailers. Linked from the gravel guide to build the snow cluster. Next snow candidate with demand: "best battery snow blower for wet snow" (Bing autocomplete, matches the new pain gap).
+
+## 2026-12-13: mower guide #6 (best robot lawn mower for steep hills)
+- Priority #1 from today's revenue review; both-engine phrasing; sends buyers to commissionable brands (Navimow Awin 90-day, Mammotion, Dreame, Sunseeker 60-day, Lymow). Adds an edge-slope column no brand blog has. Linked from the 1-acre and Navimow vs Mammotion guides. This is guide #10: launch boost done; affiliate applications are due (needs Raheel).
