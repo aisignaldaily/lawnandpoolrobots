@@ -32,7 +32,7 @@ Some rules of thumb:
 - Open lawn, few obstacles: a mower rated for 1 acre is usually enough.
 - Trees, beds, a pool or several zones: pick a mower rated for 1.25–1.5 acres.
 - Steep sections: check both slope figures. Several brands allow far less slope at the boundary than in the middle of the lawn (Navimow X3: 50% inside, 25% at the edge; Husqvarna 420 iQ: 45% inside, 15% at the edge).
-- More than about 1.5 acres of real lawn: look at 2.5-acre models like the Navimow X390 ($4,499), or compare a riding mower or a lawn service.
+- More than about 1.5 acres of real lawn: look at 2.5-acre models like the Navimow X390 ($4,499), or [compare a riding mower](/guides/robot-lawn-mower-vs-riding-mower/) or a lawn service.
 
 If your real grass is closer to half an acre once you subtract the house and beds, see our [best robot lawn mower for 1/2 acre](/guides/best-robot-lawn-mower-for-half-acre/) comparison; those models cost several hundred dollars less.
 
@@ -169,7 +169,7 @@ Many include 4G for 1–5 years and then charge. The Navimow X4 renews at $32.90
 
 ### Is a robot mower or a riding mower better for 1 acre?
 
-A robot mower wins on your time and noise. A riding mower wins on rough ground, heavy tree cover and up-front price. If your acre is open and reasonably smooth with good cell coverage, a robot is practical. If it's bumpy or shaded, a rider is the safer bet.
+A robot mower wins on your time and noise. A riding mower wins on rough ground and heavy tree cover. Over 5 years the cost is close: about $3,100 for a Navimow X330 against $3,160 to $3,560 for a basic gas rider in our [robot vs riding mower cost comparison](/guides/robot-lawn-mower-vs-riding-mower/). If your acre is open and reasonably smooth with good cell coverage, a robot is practical. If it's bumpy or shaded, a rider is the safer bet.
 
 ### Should I wait for spring to buy?
 

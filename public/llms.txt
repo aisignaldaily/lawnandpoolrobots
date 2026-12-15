@@ -5,6 +5,7 @@
 Independent buying guides by Raheel, researched from maker specifications, prices checked on the date shown, and owner feedback. Products are not tested in person unless a guide says so. Every guide links its sources.
 
 ## Robot mowers
+- [Robot lawn mower vs riding mower: 5-year cost for 1 acre](https://lawnandpoolrobots.com/guides/robot-lawn-mower-vs-riding-mower/): Robot lawn mower vs riding mower for 1 acre: about $3,100 vs $3,560 over 5 years. 11 models compared on price, slope, trees, fuel, upkeep and your time.
 - [Best robot lawn mower for 1/2 acre (2026): 9 models compared](https://lawnandpoolrobots.com/guides/best-robot-lawn-mower-for-half-acre/): The best robot lawn mower for 1/2 acre: 9 models from 7 brands compared on rated area, slope, trees, 4G fees and 5-year cost, with prices checked Dec 14.
 - [Best robot lawn mower for steep hills: 10 compared](https://lawnandpoolrobots.com/guides/best-robot-lawn-mower-for-steep-hills/): Robot mowers for steep hills compared on maker slope ratings, edge-slope limits, navigation under trees and 5-year cost. Prices checked Dec 13, 2026.
 - [Best robot lawn mower for a small yard (2026): 10 models under 1/4 acre compared](https://lawnandpoolrobots.com/guides/best-robot-lawn-mower-for-small-yard/): The best robot lawn mowers for small yards under 1/4 acre: 10 models from Navimow, Mammotion, Worx, eufy, ANTHBOT and Dreame on price per sq ft, navigation and 5-year cost.

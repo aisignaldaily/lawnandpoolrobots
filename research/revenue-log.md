@@ -24,3 +24,7 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 
 ## 2026-12-14: mower guide #7 (best robot lawn mower for 1/2 acre)
 - Fills the gap between the small-yard (≤1/4 acre) and 1-acre guides; linked from both. Sends buyers to commissionable brands (Navimow Awin 90-day, Ecovacs, Dreame, Mammotion, ANTHBOT, Sunseeker) and links the payback calculator. Note for the calculator: add half-acre presets (Navimow H220 $2,199, Ecovacs A2000 $1,329) and LawnStarter's $49-$69 per mow for 1/4-1/2 acre.
+
+## 2026-12-15: mower comparison (robot lawn mower vs riding mower, 5-year cost)
+- Catches buyers deciding between a $2,100-$3,200 rider and a robot, and sends robot-fit readers to commissionable brands (Navimow, Sunseeker, Mammotion, Yarbo) plus the 1-acre guide. Linked from the 1-acre and 1/2-acre guides and the payback calculator.
+- 1-acre guide FAQ now gives the 5-year figures instead of saying riders win on up-front price. Calculator idea: add a "compare with a riding mower" mode.
