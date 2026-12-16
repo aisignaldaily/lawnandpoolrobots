@@ -61,3 +61,5 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - CES announcements and any price moves on current models (old-model discounts are a real "Price check" story).
 - Whether Search Console shows the calculator or the rider guide getting impressions for "robot mower vs riding mower" or "is a robot mower worth it".
 - Awin: once Raheel is in the dashboard, read the real commission groups for CHASING and WYBOT.
+
+## 2026-12-16 (daily guide): safety guide targets "are robot lawn mowers safe for dogs and kids". Why: question cluster on both engines, no top result has test data or manual wording; links to mower buying guides and the payback calculator. No affiliate links yet (no /go lines).

@@ -90,7 +90,7 @@ Worx shows the Landroid Vision WR208 at $799.99 on its product page and $1,599.9
 
 ## Is a robot mower safe with kids, pets and wildlife?
 
-They're safer than a push mower, but they still have spinning blades. Most have lift and tilt sensors that stop the blades, and the wire-free ones add camera or LiDAR obstacle detection. Still, keep small children off the lawn while it runs and don't let anyone pick it up by hand mid-cut.
+They're safer than a push mower, but they still have spinning blades. Most have lift and tilt sensors that stop the blades, and the wire-free ones add camera or LiDAR obstacle detection. Independent tests keep finding that sensors miss a child lying on the grass (see [are robot lawn mowers safe for dogs and kids](/guides/are-robot-lawn-mowers-safe-for-dogs-and-kids/)). Keep small children off the lawn while it runs and don't let anyone pick it up by hand mid-cut.
 
 In a small yard, the mower and your kids or dog share the same space more often. Schedule mowing for when the yard is empty, and run it in daylight rather than overnight so it doesn't meet hedgehogs, toads or other animals that come out after dark. Pick up toys, hoses and dog waste before a run; camera mowers can misread small objects. Plug the charging station into an outdoor-rated, GFCI-protected outlet as the maker's manual specifies.
 

@@ -114,7 +114,7 @@ ANTHBOT's US product page wouldn't load for us on December 14, so the Genie 1000
 
 ## Is a robot mower safe around kids, dogs and wildlife?
 
-Safer than a riding mower, but it has spinning blades. Keep children and pets off the lawn while it runs, and don't pick it up mid-cut. On a half acre the mower runs for hours, so schedule it for daytime when hedgehogs, toads and rabbits are less likely to be out, and pick up toys, hoses and dog waste first. Plug the charging station into an outdoor-rated, GFCI-protected outlet, following the maker's electrical instructions. For setup tips, see the [setup and care hub](/setup-care/).
+Safer than a riding mower, but it has spinning blades. Keep children and pets off the lawn while it runs, and don't pick it up mid-cut. Our [kids and dogs safety guide](/guides/are-robot-lawn-mowers-safe-for-dogs-and-kids/) covers what the tests and manuals say. On a half acre the mower runs for hours, so schedule it for daytime when hedgehogs, toads and rabbits are less likely to be out, and pick up toys, hoses and dog waste first. Plug the charging station into an outdoor-rated, GFCI-protected outlet, following the maker's electrical instructions. For setup tips, see the [setup and care hub](/setup-care/).
 
 ## FAQ
 

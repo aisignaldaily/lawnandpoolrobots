@@ -72,3 +72,11 @@ PRIORITY (weekly revenue review 2026-12-16; autocomplete blocked again, order fr
 5) Week of CES (early January): use the Sunday explainer slot for what was announced for robot mowers and pool robots, only from maker press pages with prices labelled as announced, and re-check price tables in the 1-acre, 1/2-acre and Navimow vs Mammotion guides.
 Where a table has room, include ANTHBOT (Awin, at least 10%, 30-day cookie) with a price checked that day.
 Guides about the cost of a robot should link the payback calculator and name the mode that fits (service, own time or riding mower).
+
+## 2026-12-16: Are robot lawn mowers safe for dogs and kids? (Wednesday, mower how-to, hub setup-care)
+- Chosen phrasing: "are robot lawn mowers safe for dogs and kids" (recorded both-engine questions cluster: "are robot lawn mowers safe for dogs"; first unused mower how-to title after the wifi guide). Refresh rule not applicable (Wednesday; oldest guide 2026-12-09).
+- Autocomplete could NOT be re-pulled: WebFetch of suggestqueries.google.com and api.bing.com was refused (scheduled run). Not re-confirmed.
+- Top results read: Digital Trends (no date, no data, "no way for a dog to get hurt"), eufy/Anker (own blog, no numbers), Navimow blog (own X4/H2 claims, admits not 100% risk-free), robotmower.ai (unsourced "10x rarer"). None has test results, manual wording, blade design, or a mowing-hours check.
+- Information gain added: 4-row test timeline (Warentest 2018-2026); 9-row page-claim vs manual-rule table with blades and night columns; hedgehog feature table from the 2021 study; mowing-hours worked example; "What we couldn't verify".
+- Pain gap: none of the existing ones fit; added a new one (limb/small-animal detection) to pain-gaps.md.
+- Runner-ups: "do robot lawn mowers work on hills" (partly covered), "robot mower winter storage", "are robot lawn mowers waterproof", "robot lawn mower installation: wire-free setup".
