@@ -119,7 +119,7 @@ And skip it if you own a working rider. Keeping one going costs about $213 a yea
 
 Skip the rider if you have nowhere to store it, your slopes pass 13°, or the lawn is under half an acre. We'd skip the $4,399 EGO on cost alone too. It saves around $90 a year in gas against the S100, but even with the skipped engine service, its $1,900 higher price doesn't come back within 5 years. Buy it because you want quiet and no engine service.
 
-If you currently pay someone, both options win. LawnStarter lists [$59 to $114 a mow](https://lawnstarter.com/blog/cost/lawn-mowing-price) for 1/2 to 1 acre, which is $8,260 to $15,960 over 5 years at 28 mows. The [payback calculator](/robot-mower-payback-calculator/) lets you enter your own quote, or a value for your own time.
+If you currently pay someone, both options win. LawnStarter lists [$59 to $114 a mow](https://lawnstarter.com/blog/cost/lawn-mowing-price) for 1/2 to 1 acre, which is $8,260 to $15,960 over 5 years at 28 mows. The [payback calculator](/robot-mower-payback-calculator/) lets you enter your own quote, or a value for your own time. Switch it to riding mower mode to rerun the robot-against-rider math with your own gas price and mow count.
 
 ## How do you use either one safely?
 

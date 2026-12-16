@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Robot Lawn Mower vs Lawn Service Payback Calculator</title>
-<meta name="description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and connectivity fees with what you pay a mowing service each season.">
+<title>Robot Lawn Mower Payback Calculator: vs Service or Rider</title>
+<meta name="description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and 4G fees with a mowing service or a riding mower, with presets for 1/4, 1/2 and 1 acre.">
 <link rel="canonical" href="https://lawnandpoolrobots.com/robot-mower-payback-calculator/">
-<meta property="og:title" content="Robot Lawn Mower vs Lawn Service Payback Calculator">
-<meta property="og:description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and connectivity fees with what you pay a mowing service each season.">
+<meta property="og:title" content="Robot Lawn Mower Payback Calculator: vs Service or Rider">
+<meta property="og:description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and 4G fees with a mowing service or a riding mower, with presets for 1/4, 1/2 and 1 acre.">
 <meta property="og:url" content="https://lawnandpoolrobots.com/robot-mower-payback-calculator/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lawn and Pool Robots">
@@ -15,8 +15,8 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Robot Lawn Mower vs Lawn Service Payback Calculator">
-<meta name="twitter:description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and connectivity fees with what you pay a mowing service each season.">
+<meta name="twitter:title" content="Robot Lawn Mower Payback Calculator: vs Service or Rider">
+<meta name="twitter:description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and 4G fees with a mowing service or a riding mower, with presets for 1/4, 1/2 and 1 acre.">
 <meta name="twitter:image" content="https://lawnandpoolrobots.com/og/default.png">
 <link rel="alternate" type="application/rss+xml" title="New guides" href="/feed.xml">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -51,42 +51,60 @@ gtag('js',new Date());gtag('config','G-4310BHBM6M');
 <main>
 <div class="wrap narrow page-head">
 <p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Calculators</a> / Robot mower payback</p>
-<h1>Does a robot lawn mower pay for itself compared with a lawn service?</h1>
-<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Pick a mower or enter your own, add its running costs, and compare with what a mowing service charges. Mower prices were checked on December 10, 2026; see our <a href="/guides/best-robot-lawn-mower-for-1-acre/">1-acre robot mower guide</a> for sources.</p>
+<h1>Does a robot lawn mower pay for itself against a lawn service or a riding mower?</h1>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Pick a mower and a lawn size, then compare with what a mowing service charges or with buying a gas riding mower. Navimow and Ecovacs prices, the service prices and the gas price were checked on December 16, 2026; the other 1-acre mower prices on December 10. Sources are at the bottom.</p>
 </div>
 <div class="wrap narrow prose" style="padding-bottom:96px">
 <div class="calc">
 <div class="calc-grid">
+<div><label for="rm-mode">Compare the robot with</label><select id="rm-mode">
+<option value="svc">A mowing service (or my own time)</option><option value="rider">Buying a gas riding mower</option></select>
+<div class="hint">Riding mower mode suits lawns of about an acre. Already own a rider that runs? Set its price to 0.</div></div>
 <div><label for="rm-model">Mower</label><select id="rm-model">
-<option value="2299">Segway Navimow X330: $2,299</option><option value="2499">Sunseeker X7 Gen 2: $2,499</option><option value="2499.99">Ecovacs GOAT A3000 LiDAR PRO: $2,499.99</option><option value="2999.99">Worx Landroid Vision Cloud 4WD: $2,999.99</option><option value="3299.99">Husqvarna Automower 420 iQ: $3,299.99 (MSRP)</option><option value="custom">Enter my own</option></select>
-<input id="rm-price" type="number" min="0" value="2299" style="margin-top:8px" aria-label="Mower price"></div>
+<optgroup label="About 1/4 acre"><option value="1299">Segway Navimow i210 AWD: $1,299</option></optgroup>
+<optgroup label="About 1/2 acre"><option value="1329">Ecovacs GOAT A2000 LiDAR PRO: $1,329</option><option value="2199">Segway Navimow H220: $2,199</option></optgroup>
+<optgroup label="About 1 acre"><option value="2299" selected>Segway Navimow X330: $2,299</option><option value="2499">Sunseeker X7 Gen 2: $2,499</option><option value="2499.99">Ecovacs GOAT A3000 LiDAR PRO: $2,499.99</option><option value="2999.99">Worx Landroid Vision Cloud 4WD: $2,999.99</option><option value="3299.99">Husqvarna Automower 420 iQ: $3,299.99 (MSRP)</option></optgroup>
+<option value="custom">Enter my own</option></select>
+<input id="rm-price" type="number" min="0" value="2299" style="margin-top:8px" aria-label="Mower price">
+<div class="hint">Rated areas are each brand's best-case claim. Count grass, not the whole lot.</div></div>
 <div><label for="rm-setup">Install, accessories or garage ($)</label><input id="rm-setup" type="number" min="0" value="0"><div class="hint">Most wire-free mowers are self-installed. Add a dealer install quote if you'll use one.</div></div>
 <div><label for="rm-run">Blades and electricity per year ($)</label><input id="rm-run" type="number" min="0" value="65"><div class="hint">Default from our Navimow X330 example: about $48 of blades and $17 of power a year.</div></div>
 <div><label for="rm-net">Cellular or connectivity fee per year ($)</label><input id="rm-net" type="number" min="0" value="0"><div class="hint">Many include 4G free for 1 to 5 years, then charge; Navimow lists $32.90 a year on the X4 after the free period.</div></div>
-<div><label for="rm-batt">Replacement battery within 5 years ($)</label><input id="rm-batt" type="number" min="0" value="370"><div class="hint">Navimow's listed 8Ah battery. Use 0 if you don't expect to replace it.</div></div>
-<div><label for="rm-visit">Lawn service price per visit ($)</label><input id="rm-visit" type="number" min="0" value="56"><div class="hint">LawnStarter's 2026 average for a typical lawn ($43 to $70). Bigger lots cost more.</div></div>
-<div><label for="rm-visits">Mowing visits per year</label><input id="rm-visits" type="number" min="0" value="26"><div class="hint">Example: weekly for about six months. Set it to your season.</div></div>
-<div><label for="rm-time">Or value of your own time per mow ($)</label><input id="rm-time" type="number" min="0" value="0"><div class="hint">If you mow yourself, put a value on each mow instead and set the service price to 0.</div></div>
+<div><label for="rm-batt">Replacement battery within 5 years ($)</label><input id="rm-batt" type="number" min="0" value="370"><div class="hint">Navimow lists $369.99 for the X330's 8Ah pack and $399.99 for the H220's 10Ah. Other brands here don't list one, so treat it as a budget. Use 0 if you don't expect to replace it.</div></div>
+<div class="rm-svc"><label for="rm-size">Lawn size (sets the service price)</label><select id="rm-size">
+<option value="58" selected>Typical lawn, US average: $58</option><option value="51">Up to 1/4 acre: $51</option><option value="59">1/4 to 1/2 acre: $59</option><option value="86.5">1/2 to 1 acre: $86.50</option><option value="custom">I have my own quote</option></select>
+<div class="hint">Midpoints of LawnStarter's 2026 ranges: $41 to $61, $49 to $69 and $59 to $114 a mow.</div></div>
+<div class="rm-svc"><label for="rm-visit">Lawn service price per visit ($)</label><input id="rm-visit" type="number" min="0" value="58"><div class="hint">LawnStarter's 2026 national average ($44 to $71 is typical). A real quote beats any average.</div></div>
+<div class="rm-rider" hidden><label for="rm-rprice">Riding mower price ($)</label><input id="rm-rprice" type="number" min="0" value="2099.99"><div class="hint">Default: Troy-Bilt Pony 42 at Tractor Supply, the cheapest 42-inch rider we found.</div></div>
+<div class="rm-rider" hidden><label for="rm-gal">Gas used per mow (gallons)</label><input id="rm-gal" type="number" min="0" step="0.1" value="1"><div class="hint">About 1 gallon an hour, an hour per acre on a 42-inch deck. Halve it for 1/2 acre.</div></div>
+<div class="rm-rider" hidden><label for="rm-gas">Gas price per gallon ($)</label><input id="rm-gas" type="number" min="0" step="0.01" value="3.39"><div class="hint">EIA US average for regular, week of December 14, 2026.</div></div>
+<div class="rm-rider" hidden><label for="rm-rsvc">Rider service and wear parts per year ($)</label><input id="rm-rsvc" type="number" min="0" value="116"><div class="hint">Our DIY budget: one maintenance kit a year plus blades, a belt and a starter battery over 5 years. A shop visit costs more.</div></div>
+<div><label for="rm-visits">Mows per year</label><input id="rm-visits" type="number" min="0" value="26"><div class="hint">Example: weekly for about six months. Set it to your season.</div></div>
+<div><label for="rm-time" id="rm-time-l">Or value of your own time per mow ($)</label><input id="rm-time" type="number" min="0" value="0"><div class="hint" id="rm-time-h">If you mow yourself, put a value on each mow instead and set the service price to 0.</div></div>
 </div>
 <div class="calc-out" aria-live="polite">
-<div><b id="rm-o-svc">–</b><span>service per year</span></div>
+<div><b id="rm-o-svc">–</b><span id="rm-l-svc">service per year</span></div>
 <div><b id="rm-o-run">–</b><span>robot running cost per year</span></div>
 <div><b id="rm-o-pay">–</b><span>to break even</span></div>
-<div><b id="rm-o-5">–</b><span>5-year difference</span></div>
+<div><b id="rm-o-5">–</b><span id="rm-l-5">5-year saving with the robot</span></div>
 </div>
 <p class="calc-note" id="rm-note"></p>
 </div>
 <h2>How the calculator works</h2>
 <ul>
 <li><strong>Robot cost:</strong> mower plus setup, then blades, power and any connectivity fee each year; the battery is added once within 5 years.</li>
-<li><strong>Service cost:</strong> price per visit × visits per year (or the value of your own time per mow).</li>
-<li><strong>Break-even:</strong> purchase and setup ÷ the yearly saving.</li>
-<li>Robot mowers still need edges trimmed and leaves cleared, and rated area and slope figures are each brand's best case. Keep children and pets away while it mows.</li>
+<li><strong>Service cost:</strong> price per visit × mows per year (or the value of your own time per mow).</li>
+<li><strong>Riding mower cost:</strong> the rider's price, then gas per mow × mows per year, plus service and wear parts. Add a value for your time if an hour on the seat matters to you.</li>
+<li><strong>Break-even:</strong> against a service, purchase, setup and battery ÷ the yearly saving. Against a rider, the extra you pay up front for the robot ÷ the yearly saving in running costs.</li>
+<li>Robot mowers still need edges trimmed and leaves cleared, and rated area and slope figures are each brand's best case. Keep children and pets away while any mower is running.</li>
 </ul>
-<p>Sources: mower prices from the brand and retailer pages linked in our <a href="/guides/best-robot-lawn-mower-for-1-acre/">1-acre guide</a> (checked December 10, 2026); lawn service price from <a href="https://lawnstarter.com/blog/cost/lawn-mowing-price">LawnStarter's 2026 mowing cost guide</a>.</p>
+<h2>What do the numbers usually say?</h2>
+<p>Against a service, a robot nearly always pays back inside two or three seasons. Against a riding mower on one acre it's close to a tie on money, so trees, slopes and your Saturdays should decide. Our <a href="/guides/robot-lawn-mower-vs-riding-mower/">robot vs riding mower comparison</a> has the itemized 5-year math, and the <a href="/guides/best-robot-lawn-mower-for-half-acre/">1/2-acre guide</a> explains when the cheaper Ecovacs is enough.</p>
+<p>Sources: Navimow prices and battery prices from <a href="https://navimow.com/collections/navimow-h-series-robot-lawn-mower">navimow.com</a> and its <a href="https://navimow.com/collections/accessories-for-x3-series">accessories page</a>, and the GOAT A2000 price from <a href="https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a2000-lidar-pro">ecovacs.com</a> (checked December 16, 2026). Other 1-acre mower prices from the brand and retailer pages linked in our <a href="/guides/best-robot-lawn-mower-for-1-acre/">1-acre guide</a> (checked December 10, 2026). Lawn service prices from <a href="https://lawnstarter.com/blog/cost/lawn-mowing-price">LawnStarter's 2026 mowing cost guide</a> (updated December 1, 2026). Riding mower price from <a href="https://www.tractorsupply.com/tsc/product/troy-bilt-pony-42-in-riding-lawn-mower-547cc-engine-2469710">Tractor Supply</a> (page copy from December 15, 2026). Gas price from the <a href="https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm">EIA weekly retail series</a>. We have no discount codes for any of these.</p>
 <h2>Related</h2>
 <ul>
 <li><a href="/guides/robot-lawn-mower-vs-riding-mower/">Robot lawn mower vs riding mower: 5-year cost</a></li>
+<li><a href="/guides/best-robot-lawn-mower-for-half-acre/">Best robot lawn mower for 1/2 acre</a></li>
 <li><a href="/guides/do-robot-lawn-mowers-need-wifi-or-subscription/">Do robot lawn mowers need Wi-Fi or a subscription?</a></li>
 <li><a href="/guides/best-robot-lawn-mower-without-perimeter-wire/">Best robot lawn mower without a perimeter wire</a></li>
 <li><a href="/pool-robot-cost-calculator/">Pool robot vs pool service calculator</a></li>
@@ -95,17 +113,39 @@ gtag('js',new Date());gtag('config','G-4310BHBM6M');
 <script>
 (function(){
 var $=function(i){return document.getElementById(i)};
-function v(i){return parseFloat($(i).value)||0}
+function v(i){return Math.max(0,parseFloat($(i).value)||0)}
 function money(x){var n=Math.round(Math.abs(x));return (x<0?"−$":"$")+n.toLocaleString()}
+function span(mo){return mo<120?Math.ceil(mo)+" months":Math.round(mo/12)+" years"}
+function show(cls,on){var e=document.querySelectorAll("."+cls);for(var i=0;i<e.length;i++){e[i].hidden=!on}}
 function calc(){
- var up=v("rm-price")+v("rm-setup"), run=v("rm-run")+v("rm-net"), svc=(v("rm-visit")+v("rm-time"))*v("rm-visits"), save=svc-run;
- $("rm-o-svc").textContent=money(svc); $("rm-o-run").textContent=money(run);
- if(save<=0){$("rm-o-pay").textContent="Never";$("rm-note").textContent="At these numbers the robot costs more to run each year than the service, so it doesn't pay back on cost alone."}
- else{var mo=(up+v("rm-batt"))/save*12;$("rm-o-pay").textContent=mo<120?Math.ceil(mo)+" months":Math.round(mo/12)+" years";$("rm-note").textContent="Break-even includes the replacement battery. Estimate only."}
- $("rm-o-5").textContent=money(svc*5-(up+run*5+v("rm-batt")));
+ var rider=$("rm-mode").value==="rider";
+ var up=v("rm-price")+v("rm-setup"), run=v("rm-run")+v("rm-net"), batt=v("rm-batt"), n=v("rm-visits");
+ show("rm-svc",!rider); show("rm-rider",rider);
+ $("rm-o-run").textContent=money(run);
+ if(!rider){
+  var svc=(v("rm-visit")+v("rm-time"))*n, save=svc-run;
+  $("rm-l-svc").textContent="service per year"; $("rm-o-svc").textContent=money(svc);
+  $("rm-time-l").textContent="Or value of your own time per mow ($)";
+  $("rm-time-h").textContent="If you mow yourself, put a value on each mow instead and set the service price to 0.";
+  if(save<=0){$("rm-o-pay").textContent="Never";$("rm-note").textContent="At these numbers the robot costs more to run each year than the service, so it doesn't pay back on cost alone."}
+  else{$("rm-o-pay").textContent=span((up+batt)/save*12);$("rm-note").textContent="Break-even includes the replacement battery. Estimate only."}
+  $("rm-o-5").textContent=money(svc*5-(up+run*5+batt));
+ }else{
+  var ryr=(v("rm-gal")*v("rm-gas")+v("rm-time"))*n+v("rm-rsvc"), extra=up+batt-v("rm-rprice"), sv=ryr-run;
+  $("rm-l-svc").textContent="rider running cost per year"; $("rm-o-svc").textContent=money(ryr);
+  $("rm-time-l").textContent="Value of your time per mow on the rider ($)";
+  $("rm-time-h").textContent="Optional. A 42-inch rider takes about an hour an acre. Leave 0 to compare cash only.";
+  if(extra<=0&&sv>=0){$("rm-o-pay").textContent="Day one";$("rm-note").textContent="The robot costs less to buy and no more to run at these numbers. Estimate only; check your slopes and tree cover before you buy."}
+  else if(sv<=0){$("rm-o-pay").textContent="Never";$("rm-note").textContent="At these numbers the rider costs less to run each year, so the robot doesn't pay back on cash alone. It can still win on time: add a value per mow."}
+  else{$("rm-o-pay").textContent=span(extra/sv*12);$("rm-note").textContent="Break-even is the robot's extra up-front cost (battery included) divided by the yearly running saving. Estimate only."}
+  $("rm-o-5").textContent=money(v("rm-rprice")+ryr*5-(up+run*5+batt));
+ }
 }
 $("rm-model").addEventListener("change",function(){if(this.value!=="custom"){$("rm-price").value=this.value}calc()});
-["rm-price","rm-setup","rm-run","rm-net","rm-batt","rm-visit","rm-visits","rm-time"].forEach(function(i){$(i).addEventListener("input",calc)});
+$("rm-size").addEventListener("change",function(){if(this.value!=="custom"){$("rm-visit").value=this.value}calc()});
+$("rm-mode").addEventListener("change",calc);
+$("rm-visit").addEventListener("input",function(){$("rm-size").value="custom"});
+["rm-price","rm-setup","rm-run","rm-net","rm-batt","rm-visit","rm-visits","rm-time","rm-rprice","rm-gal","rm-gas","rm-rsvc"].forEach(function(i){$(i).addEventListener("input",calc)});
 calc();
 })();
 </script>

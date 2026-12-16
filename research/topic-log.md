@@ -63,3 +63,12 @@ PRIORITY (Bing demand 2026-12-14): robot mower vs battery mower cost over 5 year
 - Information gain added: 11-model robot + rider table (slope limit, tree effect, warranty); itemized 5-year cost with assumptions; break-even by lawn size (1/2, 1, 2 acres); "why other comparisons differ" table; owner-complaint pattern on both sides; "What we couldn't verify".
 - Pain gaps used: #1 (satellite mowers under trees) and a new one, hydrostatic transmission wear on entry-level riders (added to pain-gaps.md).
 - Runner-ups: "robot lawn mower vs push mower" / robot vs battery mower 5-year cost (Bing demand priority), "mammotion vs husqvarna", "RTK vs LiDAR robot mower", "best battery riding mower for 1 acre" (EGO T6, Ryobi 80V $4,999; fits the battery mower cluster).
+
+PRIORITY (weekly revenue review 2026-12-16; autocomplete blocked again, order from recorded pulls + Bing volumes + Awin approval):
+1) "best battery snow blower for wet snow" (snow slot, in season now; Bing autocomplete Dec 13; build it on the wet-snow/plow-ridge pain gap; top results are broad CR/Bob Vila roundups with no wet-snow angle).
+2) "best battery lawn mower for 1/2 acre" (first guide of the battery mower cluster; include PowerSmart, which pays 10-15% on Awin, alongside EGO and Greenworks; column nobody has: acres per charge and cost of a second battery).
+3) "Sunseeker vs Navimow" or "LiDAR vs RTK robot mower" (mower guides before March; check Sunseeker S7 availability first).
+4) "aiper vs wybot" (Bing #1 for "aiper vs" on Dec 11; WYBOT is on Awin with a 45-day cookie) when the pool slot comes up.
+5) Week of CES (early January): use the Sunday explainer slot for what was announced for robot mowers and pool robots, only from maker press pages with prices labelled as announced, and re-check price tables in the 1-acre, 1/2-acre and Navimow vs Mammotion guides.
+Where a table has room, include ANTHBOT (Awin, at least 10%, 30-day cookie) with a price checked that day.
+Guides about the cost of a robot should link the payback calculator and name the mode that fits (service, own time or riding mower).

@@ -102,7 +102,7 @@ About $2,000 to $3,200 for the mowers we could price, against $6,860 to $9,660 f
 
 For the service, LawnStarter lists [$49 to $69 a mow](https://lawnstarter.com/blog/cost/lawn-mowing-price) for a 1/4 to 1/2 acre lawn. At 28 mows a year (weekly, about April to October), that's $1,372 to $1,932 a year, or **$6,860 to $9,660 over 5 years**.
 
-So a half-acre robot pays for itself against a service in about two seasons. If you mow yourself, the money case is weaker: you're buying back roughly an hour a week, and a battery push mower costs a fraction of any robot. Our [robot mower payback calculator](/robot-mower-payback-calculator/) runs it with your own prices.
+So a half-acre robot pays for itself against a service in about two seasons. If you mow yourself, the money case is weaker: you're buying back roughly an hour a week, and a battery push mower costs a fraction of any robot. Our [robot mower payback calculator](/robot-mower-payback-calculator/) has the H220 and the GOAT A2000 as presets, so you can run it with your own prices.
 
 ## Who should skip a robot mower on a half acre?
 
