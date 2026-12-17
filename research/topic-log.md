@@ -80,3 +80,13 @@ Guides about the cost of a robot should link the payback calculator and name the
 - Information gain added: 4-row test timeline (Warentest 2018-2026); 9-row page-claim vs manual-rule table with blades and night columns; hedgehog feature table from the 2021 study; mowing-hours worked example; "What we couldn't verify".
 - Pain gap: none of the existing ones fit; added a new one (limb/small-animal detection) to pain-gaps.md.
 - Runner-ups: "do robot lawn mowers work on hills" (partly covered), "robot mower winter storage", "are robot lawn mowers waterproof", "robot lawn mower installation: wire-free setup".
+
+## 2026-12-17: Best robot lawn mower for 2 acres (Thursday, mower buying guide)
+- Chosen phrasing: "best robot lawn mower for 2 acres" (recorded on both engines in the 2026-12-07 pull, "for 2 acres / large yards"). Next unused title in the mower buying list; must be live before March.
+- Autocomplete could NOT be re-pulled: the Google suggest request timed out again (scheduled run), Bing not tried.
+- Top results read: Navimow (own X390 and Terranox only), Mammotion (own LUBA 2 10000X, now sold out), MOVA (recommends a mower with no rated area on the page), Sunseeker (four brands, own X9 first, no rival prices), thewearify (no prices, most models far below 2 acres), thebestrobotmower large-yards page (good prices and FCC notes; no owner pattern, no cost table, no daily-coverage comparison).
+- Information gain added: rated area next to acres per 24 hours for 10 models; days per pass at 10 daylight hours (original chart); 5-year cost with listed battery prices; two X330s vs one X390; dealer vs maker disagreements; FCC Covered List section; "What we couldn't verify".
+- Pain gap used: #1 (satellite mowers under trees), with Yarbo forum, TractorByNet, Navimow and Mammotion evidence. No 2-acre model we read lists LiDAR.
+- NEW FACT FOR THE WHOLE MOWER HUB: on 2026-07-28 the FCC added foreign-made advanced robotic devices to the Covered List. Already-authorized models can still be sold and used; updates are waived until at least 2029-01-01; Husqvarna got the first conditional approval (Sept 2026). Sources in the 2-acre guide. Add a line to other mower guides at their refresh.
+- Prices moved: Yarbo Y40 + Mower Pro is $4,799 today (our rider guide recorded $5,199 on Dec 15). Fix at that guide's refresh.
+- Runner-ups: "are robot mowers banned in the US" / FCC robot mower rule explainer (strong news angle, several sites already cover it; check autocomplete), "best robot lawn mower for the price (budget picks)" (next in list), "Yarbo vs Mammotion", "best robot mower for 3 to 5 acres" (Yarbo, Kress KR236, Sunseeker X9 Plus), "best battery lawn mower for 1/2 acre" (Bing demand priority).

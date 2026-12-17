@@ -50,7 +50,7 @@ Yes, a lot. Robots are priced by area. A basic rider costs the same whatever you
 | 1 acre | ≈ $3,100 (Navimow X330) | ≈ $3,160 to $3,560 | Near tie |
 | 2 acres | ≈ $5,370 (Navimow X390, rated 2.5 acres) | ≈ $4,750 (Toro TimeCutter 42, rated 2 acres) | Rider, by about $600 |
 
-We halved or doubled the rider's fuel for each size and kept one service kit a year. On half an acre, a battery push mower undercuts both. Our [1/2-acre robot mower guide](/guides/best-robot-lawn-mower-for-half-acre/) has the full cost breakdown for that size.
+We halved or doubled the rider's fuel for each size and kept one service kit a year. The [2-acre robot mower guide](/guides/best-robot-lawn-mower-for-2-acres/) compares 10 models at that size, including how many days each needs per pass. On half an acre, a battery push mower undercuts both. Our [1/2-acre robot mower guide](/guides/best-robot-lawn-mower-for-half-acre/) has the full cost breakdown for that size.
 
 ## Robot and riding mowers compared, side by side
 

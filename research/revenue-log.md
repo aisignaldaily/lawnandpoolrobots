@@ -66,3 +66,6 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 
 ## 2026-12-17 Amazon Associates: decision to wait (revisit in weekly review)
 Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3%; Kitchen 4.5%; Health and Personal Care 1%; all other 4%. Cookie 24 hours (cart items can extend it). New accounts need 3 qualifying sales in 180 days or are closed. Required line: "As an Amazon Associate I earn from qualifying purchases". Email-link and price-display rules not verified (policies page did not load). Decision: do not join until a guide gets steady clicks on a product no brand program covers and traffic makes 3 sales in 180 days realistic; Raheel does the tax and sign-in. Brand programs on Awin/CJ pay 5%+ with longer cookies.
+
+## 2026-12-17 (daily guide): 2-acre robot mower guide plus calculator presets
+Guide targets "best robot lawn mower for 2 acres" (highest-priced mowers on the site, $2,599 to $6,999, so more commission per sale once programs approve us). Payback calculator gained a 2-acre group (Navimow X390, Yarbo Y40) and LawnStarter's 1 to 2 acre service price ($181.50 midpoint). Linked from the 1-acre and rider guides. No /go links yet.

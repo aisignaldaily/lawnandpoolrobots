@@ -22,3 +22,7 @@ Owners across John Deere (L110A, L130, X300) and a mower reported as a Cub Cadet
 
 ## Added 2026-12-16: sensors miss a limb lying flat and small animals (robot mowers, safety)
 Across four Stiftung Warentest rounds (2018, 2022, 2024, 04/2026) mowers mostly stop for a child test foot but drive over a lying dummy arm (2026: 10 of 14), and a 2021 study of 18 models found none detected juvenile hedgehogs (pivoting blades, skid plates and front-wheel drive cut severe damage). Every maker manual says not to run it with children or pets in the work area. Owner side is thin: dog waste on wheels (Lawn Forum, Husqvarna 430X/450X owners, undated). Evidence: guide are-robot-lawn-mowers-safe-for-dogs-and-kids sources. Table columns: blade type published, manual rule, night/wildlife mode.
+
+## Added 2026-12-17: large-yard evidence for gap #1, and a daily-coverage gap (robot mowers, 2 acres and up)
+- More evidence for satellite loss near trees: Yarbo forum threads 1334 (GPS lost beside a treeline) and 3294 (dock under trees), both 2025; Mammotion advises against RTK mowers where trees or walls cover over 30% of the lawn.
+- Rated area hides daily coverage: Navimow X390 is rated 2.5 acres but covers 1.25 to 1.35 a day running nonstop; Lymow calls its 1.73 a lab maximum. One Yarbo owner reports about 6 acres in around 4 days (thread 3899). Table columns: acres per 24 hours, days per pass in daylight only.

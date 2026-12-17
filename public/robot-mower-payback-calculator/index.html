@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Robot Lawn Mower Payback Calculator: vs Service or Rider</title>
-<meta name="description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and 4G fees with a mowing service or a riding mower, with presets for 1/4, 1/2 and 1 acre.">
+<meta name="description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and 4G fees with a mowing service or a riding mower, with presets from 1/4 acre to 2 acres.">
 <link rel="canonical" href="https://lawnandpoolrobots.com/robot-mower-payback-calculator/">
 <meta property="og:title" content="Robot Lawn Mower Payback Calculator: vs Service or Rider">
-<meta property="og:description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and 4G fees with a mowing service or a riding mower, with presets for 1/4, 1/2 and 1 acre.">
+<meta property="og:description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and 4G fees with a mowing service or a riding mower, with presets from 1/4 acre to 2 acres.">
 <meta property="og:url" content="https://lawnandpoolrobots.com/robot-mower-payback-calculator/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Lawn and Pool Robots">
@@ -16,7 +16,7 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Robot Lawn Mower Payback Calculator: vs Service or Rider">
-<meta name="twitter:description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and 4G fees with a mowing service or a riding mower, with presets for 1/4, 1/2 and 1 acre.">
+<meta name="twitter:description" content="Does a robot lawn mower pay for itself? Compare the mower, blades, battery and 4G fees with a mowing service or a riding mower, with presets from 1/4 acre to 2 acres.">
 <meta name="twitter:image" content="https://lawnandpoolrobots.com/og/default.png">
 <link rel="alternate" type="application/rss+xml" title="New guides" href="/feed.xml">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -52,28 +52,29 @@ gtag('js',new Date());gtag('config','G-4310BHBM6M');
 <div class="wrap narrow page-head">
 <p class="crumbs"><a href="/">Home</a> / <a href="/tools/">Calculators</a> / Robot mower payback</p>
 <h1>Does a robot lawn mower pay for itself against a lawn service or a riding mower?</h1>
-<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Pick a mower and a lawn size, then compare with what a mowing service charges or with buying a gas riding mower. Navimow and Ecovacs prices, the service prices and the gas price were checked on December 16, 2026; the other 1-acre mower prices on December 10. Sources are at the bottom.</p>
+<p style="margin:20px 0 0;font-size:18px;color:var(--muted)">Pick a mower and a lawn size, then compare with what a mowing service charges or with buying a gas riding mower. Navimow and Ecovacs prices, the service prices and the gas price were checked on December 16, 2026; the other 1-acre mower prices on December 10, and the 2-acre models on December 17. Sources are at the bottom.</p>
 </div>
 <div class="wrap narrow prose" style="padding-bottom:96px">
 <div class="calc">
 <div class="calc-grid">
 <div><label for="rm-mode">Compare the robot with</label><select id="rm-mode">
 <option value="svc">A mowing service (or my own time)</option><option value="rider">Buying a gas riding mower</option></select>
-<div class="hint">Riding mower mode suits lawns of about an acre. Already own a rider that runs? Set its price to 0.</div></div>
+<div class="hint">Riding mower mode starts from a 1-acre lawn; for 2 acres, double the gas per mow. Already own a rider that runs? Set its price to 0.</div></div>
 <div><label for="rm-model">Mower</label><select id="rm-model">
 <optgroup label="About 1/4 acre"><option value="1299">Segway Navimow i210 AWD: $1,299</option></optgroup>
 <optgroup label="About 1/2 acre"><option value="1329">Ecovacs GOAT A2000 LiDAR PRO: $1,329</option><option value="2199">Segway Navimow H220: $2,199</option></optgroup>
 <optgroup label="About 1 acre"><option value="2299" selected>Segway Navimow X330: $2,299</option><option value="2499">Sunseeker X7 Gen 2: $2,499</option><option value="2499.99">Ecovacs GOAT A3000 LiDAR PRO: $2,499.99</option><option value="2999.99">Worx Landroid Vision Cloud 4WD: $2,999.99</option><option value="3299.99">Husqvarna Automower 420 iQ: $3,299.99 (MSRP)</option></optgroup>
+<optgroup label="About 2 acres"><option value="4499">Segway Navimow X390: $4,499</option><option value="4799">Yarbo Y40 + Lawn Mower Pro: $4,799</option></optgroup>
 <option value="custom">Enter my own</option></select>
 <input id="rm-price" type="number" min="0" value="2299" style="margin-top:8px" aria-label="Mower price">
 <div class="hint">Rated areas are each brand's best-case claim. Count grass, not the whole lot.</div></div>
 <div><label for="rm-setup">Install, accessories or garage ($)</label><input id="rm-setup" type="number" min="0" value="0"><div class="hint">Most wire-free mowers are self-installed. Add a dealer install quote if you'll use one.</div></div>
 <div><label for="rm-run">Blades and electricity per year ($)</label><input id="rm-run" type="number" min="0" value="65"><div class="hint">Default from our Navimow X330 example: about $48 of blades and $17 of power a year.</div></div>
 <div><label for="rm-net">Cellular or connectivity fee per year ($)</label><input id="rm-net" type="number" min="0" value="0"><div class="hint">Many include 4G free for 1 to 5 years, then charge; Navimow lists $32.90 a year on the X4 after the free period.</div></div>
-<div><label for="rm-batt">Replacement battery within 5 years ($)</label><input id="rm-batt" type="number" min="0" value="370"><div class="hint">Navimow lists $369.99 for the X330's 8Ah pack and $399.99 for the H220's 10Ah. Other brands here don't list one, so treat it as a budget. Use 0 if you don't expect to replace it.</div></div>
+<div><label for="rm-batt">Replacement battery within 5 years ($)</label><input id="rm-batt" type="number" min="0" value="370"><div class="hint">Navimow lists $369.99 for the X330's 8Ah pack and $399.99 for the H220's 10Ah and $449.99 for the X390's 12.8Ah. Yarbo lists $1,199. Other brands here don't list one, so treat it as a budget. Use 0 if you don't expect to replace it.</div></div>
 <div class="rm-svc"><label for="rm-size">Lawn size (sets the service price)</label><select id="rm-size">
-<option value="58" selected>Typical lawn, US average: $58</option><option value="51">Up to 1/4 acre: $51</option><option value="59">1/4 to 1/2 acre: $59</option><option value="86.5">1/2 to 1 acre: $86.50</option><option value="custom">I have my own quote</option></select>
-<div class="hint">Midpoints of LawnStarter's 2026 ranges: $41 to $61, $49 to $69 and $59 to $114 a mow.</div></div>
+<option value="58" selected>Typical lawn, US average: $58</option><option value="51">Up to 1/4 acre: $51</option><option value="59">1/4 to 1/2 acre: $59</option><option value="86.5">1/2 to 1 acre: $86.50</option><option value="181.5">1 to 2 acres: $181.50</option><option value="custom">I have my own quote</option></select>
+<div class="hint">Midpoints of LawnStarter's 2026 ranges: $41 to $61, $49 to $69, $59 to $114 and $99 to $264 a mow.</div></div>
 <div class="rm-svc"><label for="rm-visit">Lawn service price per visit ($)</label><input id="rm-visit" type="number" min="0" value="58"><div class="hint">LawnStarter's 2026 national average ($44 to $71 is typical). A real quote beats any average.</div></div>
 <div class="rm-rider" hidden><label for="rm-rprice">Riding mower price ($)</label><input id="rm-rprice" type="number" min="0" value="2099.99"><div class="hint">Default: Troy-Bilt Pony 42 at Tractor Supply, the cheapest 42-inch rider we found.</div></div>
 <div class="rm-rider" hidden><label for="rm-gal">Gas used per mow (gallons)</label><input id="rm-gal" type="number" min="0" step="0.1" value="1"><div class="hint">About 1 gallon an hour, an hour per acre on a 42-inch deck. Halve it for 1/2 acre.</div></div>
@@ -100,7 +101,7 @@ gtag('js',new Date());gtag('config','G-4310BHBM6M');
 </ul>
 <h2>What do the numbers usually say?</h2>
 <p>Against a service, a robot nearly always pays back inside two or three seasons. Against a riding mower on one acre it's close to a tie on money, so trees, slopes and your Saturdays should decide. Our <a href="/guides/robot-lawn-mower-vs-riding-mower/">robot vs riding mower comparison</a> has the itemized 5-year math, and the <a href="/guides/best-robot-lawn-mower-for-half-acre/">1/2-acre guide</a> explains when the cheaper Ecovacs is enough.</p>
-<p>Sources: Navimow prices and battery prices from <a href="https://navimow.com/collections/navimow-h-series-robot-lawn-mower">navimow.com</a> and its <a href="https://navimow.com/collections/accessories-for-x3-series">accessories page</a>, and the GOAT A2000 price from <a href="https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a2000-lidar-pro">ecovacs.com</a> (checked December 16, 2026). Other 1-acre mower prices from the brand and retailer pages linked in our <a href="/guides/best-robot-lawn-mower-for-1-acre/">1-acre guide</a> (checked December 10, 2026). Lawn service prices from <a href="https://lawnstarter.com/blog/cost/lawn-mowing-price">LawnStarter's 2026 mowing cost guide</a> (updated December 1, 2026). Riding mower price from <a href="https://www.tractorsupply.com/tsc/product/troy-bilt-pony-42-in-riding-lawn-mower-547cc-engine-2469710">Tractor Supply</a> (page copy from December 15, 2026). Gas price from the <a href="https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm">EIA weekly retail series</a>. We have no discount codes for any of these.</p>
+<p>Sources: Navimow prices and battery prices from <a href="https://navimow.com/collections/navimow-h-series-robot-lawn-mower">navimow.com</a> and its <a href="https://navimow.com/collections/accessories-for-x3-series">accessories page</a>, and the GOAT A2000 price from <a href="https://www.ecovacs.com/us/shop/goat-robotic-lawn-mower/goat-a2000-lidar-pro">ecovacs.com</a> (checked December 16, 2026). Other 1-acre mower prices from the brand and retailer pages linked in our <a href="/guides/best-robot-lawn-mower-for-1-acre/">1-acre guide</a> (checked December 10, 2026), and the X390 and Yarbo prices from the pages linked in our <a href="/guides/best-robot-lawn-mower-for-2-acres/">2-acre guide</a> (checked December 17, 2026). Lawn service prices from <a href="https://lawnstarter.com/blog/cost/lawn-mowing-price">LawnStarter's 2026 mowing cost guide</a> (updated December 1, 2026). Riding mower price from <a href="https://www.tractorsupply.com/tsc/product/troy-bilt-pony-42-in-riding-lawn-mower-547cc-engine-2469710">Tractor Supply</a> (page copy from December 15, 2026). Gas price from the <a href="https://www.eia.gov/dnav/pet/pet_pri_gnd_a_epmr_pte_dpgal_w.htm">EIA weekly retail series</a>. We have no discount codes for any of these.</p>
 <h2>Related</h2>
 <ul>
 <li><a href="/guides/robot-lawn-mower-vs-riding-mower/">Robot lawn mower vs riding mower: 5-year cost</a></li>
