@@ -63,3 +63,6 @@ Dated record of revenue improvements (what changed and why). Newest at the botto
 - Awin: once Raheel is in the dashboard, read the real commission groups for CHASING and WYBOT.
 
 ## 2026-12-16 (daily guide): safety guide targets "are robot lawn mowers safe for dogs and kids". Why: question cluster on both engines, no top result has test data or manual wording; links to mower buying guides and the payback calculator. No affiliate links yet (no /go lines).
+
+## 2026-12-17 Amazon Associates: decision to wait (revisit in weekly review)
+Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3%; Kitchen 4.5%; Health and Personal Care 1%; all other 4%. Cookie 24 hours (cart items can extend it). New accounts need 3 qualifying sales in 180 days or are closed. Required line: "As an Amazon Associate I earn from qualifying purchases". Email-link and price-display rules not verified (policies page did not load). Decision: do not join until a guide gets steady clicks on a product no brand program covers and traffic makes 3 sales in 180 days realistic; Raheel does the tax and sign-in. Brand programs on Awin/CJ pay 5%+ with longer cookies.
