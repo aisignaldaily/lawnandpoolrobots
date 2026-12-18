@@ -76,3 +76,6 @@ Pinterest emailed hello@homepowerandair.com at 08:38 UTC: "we weren't able to ap
 
 ## 2026-12-18 Pinterest posting method decided
 Tested Pinterest's Create Pin tools in Chrome. Save-from-URL accepts our /pins/<slug>.jpg image but locks the destination link to the image URL, so it is not usable. The regular Create Pin page has "Publish at a later date" but needs the image uploaded from the computer. Decision (Raheel: "follow your lead"): no daily Pinterest routine; keep Pinterest as an occasional batch only, and put effort into guides and affiliate approvals. Created the board "Home Backup Power and Mini Split Guides" on the Home Power and Air Pinterest account; no pins are published.
+
+## 2026-12-18 (daily guide): first pool heating guide
+"Pool heat pump vs gas heater" (462 Bing impressions in 3 months for "pool heat pump"; top autocomplete phrase on both engines). Heat pumps sell online at $3,100 to $5,800, so they're among the higher-value pool products. Pool hub page now has a heating section linking it. To check in the weekly review: affiliate programs at PoolHeatPumps.com, Pool Supply Unlimited, Vita Pool Supply, Leslie's and Aquastrong (terms not read yet). Natural next tool: a pool heating cost calculator (pool size, cover, local rates) before spring.

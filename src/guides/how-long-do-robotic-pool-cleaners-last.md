@@ -149,6 +149,7 @@ No independent reliability data exists that we could find, so nobody can rank br
 ## Related guides and tools
 
 - [Aiper vs Beatbot: 11 cordless pool robots compared](/guides/aiper-vs-beatbot/)
+- [Pool heat pump vs gas heater: cost per season](/guides/pool-heat-pump-vs-gas-heater/)
 - [All robotic pool cleaner guides](/pool-robots/)
 - [Pool robot cost calculator](/pool-robot-cost-calculator/)
 - [Setup and care guides](/setup-care/)

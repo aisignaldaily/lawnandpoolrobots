@@ -130,7 +130,7 @@ Our assumptions:
 
 The battery is the real wild card. Every robot here is cordless, and neither brand publishes a replacement battery or an out-of-warranty battery price on its US store. Aiper's own help page says reduced capacity and shorter runtime are "normal" after the warranty ([Aiper support](https://aiper.com/blogs/troubleshooting/v3-battery-replacement/)). So the warranty length is the battery coverage you can count on. A 3-year model at $1,048 (Sora 70) gives you more covered years per dollar than a 2-year model at $800.
 
-For how many years a cordless robot really lasts and what happens when the battery fades, see [how long robotic pool cleaners last](/guides/how-long-do-robotic-pool-cleaners-last/). If you'd rather not bet on a sealed battery at all, a corded robot, a pressure-side cleaner or a weekly pool service may suit you better. Run your numbers in the [pool robot cost calculator](/pool-robot-cost-calculator/).
+For how many years a cordless robot really lasts and what happens when the battery fades, see [how long robotic pool cleaners last](/guides/how-long-do-robotic-pool-cleaners-last/). If you'd rather not bet on a sealed battery at all, a corded robot, a pressure-side cleaner or a weekly pool service may suit you better. Run your numbers in the [pool robot cost calculator](/pool-robot-cost-calculator/). Heating the pool too? That bill is usually much bigger than the robot's: see [pool heat pump vs gas heater, cost per season](/guides/pool-heat-pump-vs-gas-heater/).
 
 ## What do Aiper and Beatbot owners report?
 
