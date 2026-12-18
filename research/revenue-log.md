@@ -69,3 +69,6 @@ Amazon's rate page (stored copy Dec 16): Home Improvement, Home, Sports, Tools 3
 
 ## 2026-12-17 (daily guide): 2-acre robot mower guide plus calculator presets
 Guide targets "best robot lawn mower for 2 acres" (highest-priced mowers on the site, $2,599 to $6,999, so more commission per sale once programs approve us). Payback calculator gained a 2-acre group (Navimow X390, Yarbo Y40) and LawnStarter's 1 to 2 acre service price ($181.50 midpoint). Linked from the 1-acre and rider guides. No /go links yet.
+
+## 2026-12-18 Pinterest API access rejected (Social Poster app)
+Pinterest emailed hello@homepowerandair.com at 08:38 UTC: "we weren't able to approve your request for API access", no reason given; appeals go through a ticket under Pinterest API and Developer Tools. Decision (Raheel agreed): do not reapply, do not appeal, and do not create new Pinterest developer or business accounts (ban-evasion risk). Pinterest stays a side channel: when Chrome is on, queue 1-2 pins a day per account using Pinterest's own publish-later option, and Raheel presses Schedule on each. No Buffer. Revenue effort goes to guides and affiliate links (EcoFlow and Clearlight approved on Awin, not yet wired, need a Chrome click-test).
