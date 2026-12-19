@@ -99,3 +99,11 @@ Guides about the cost of a robot should link the payback calculator and name the
 - Pain gap: none of the pool robot ones fit, so added a new one (gas heater exchanger corrosion plus online warranty cuts) to pain-gaps.md.
 - Runner-ups: "are pool heat pumps worth it" (partly covered), "pool heat pump sizing calculator" (tool, spring), "best pool heat pumps" (reuse this table), "solar pool heating vs heat pump", "heat pump for above ground pool".
 - Seasonal energy prices: re-check EIA STEO at refresh. Hayward H250FDN was replaced by W3HS250FDN (OmniX).
+
+## 2026-12-19: Pool heat pump sizing calculator: what BTU for your pool? (Saturday, pool how-to, hub pool-robots)
+- First unused title in the pool how-to list. Refresh rule checked: oldest guide is 2026-12-07 (12 days), so a new guide. Follows yesterday's heat pump vs gas guide, which named this as a runner-up.
+- Autocomplete could NOT be re-pulled (permission requests timed out in the scheduled run). Phrasing is from the recorded list, not re-confirmed on either engine.
+- Top results read: Leslie's (gas-style area rule at 50F air, no cool-air derating, no cover number), ePoolSupply (good 50F example for one Pentair model, no table), The Pool Factory (4/5/6 BTU per gallon), Poolonomics (table by gallons, "oversize as much as possible"), pooldial and howmanybtus (calculators, no numeric derating, no models), mypool.tools (halves the rule for a cover, no derating), aquaticglee (DOE formula plus seasonal chart), Pentair calculator (savings only). None corrects the label BTU for cool air AND names models.
+- Information gain added: working calculator inside the guide; seven-rules-one-pool table and chart; 12-model table with output at 60F air and largest covered pool; breaker column; hours to add 10F; 5-year cost of sizing up vs buying a cover; "What we couldn't verify".
+- Pain gap: new one added (label BTU vs cool-air output, and panel limits).
+- Runner-ups: "best pool heat pumps (by pool size)" (reuse this table), "heat pump for above ground pool" (T55, Crosswind 65-I, W3HP50HA2, Aquastrong), "pool heat pump cover for winter and winterizing", "inverter vs single speed pool heat pump".

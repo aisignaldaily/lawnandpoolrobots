@@ -118,7 +118,7 @@ Below about 50°F, plan on a lot less heat. DOE says [efficiency drops below rou
 
 The bill is only half the problem. At 50°F, the Pentair, AquaCal and Hayward models here lose about a third of their warm-air output, just when the pool is losing heat fastest. So size for your coldest swimming month, not for July.
 
-DOE's sizing formula is simple: surface area x temperature rise x 12. For a 512 sq ft pool kept at 80°F when the coldest month averages 60°F, that's 512 x 20 x 12, or about 123,000 BTU/h. DOE bases this on a 1 to 1.25°F rise per hour and light wind.
+DOE's sizing formula is simple: surface area x temperature rise x 12. For a 512 sq ft pool kept at 80°F when the coldest month averages 60°F, that's 512 x 20 x 12, or about 123,000 BTU/h. DOE bases this on a 1 to 1.25°F rise per hour and light wind. Our [pool heat pump sizing calculator](/guides/pool-heat-pump-sizing-calculator/) does this for your pool, then corrects the label BTU for cool air and a cover.
 
 ## What breaks, and will the warranty cover it?
 
@@ -175,6 +175,7 @@ Not much today. From May 30, 2028, new gas heaters must reach about 84% efficien
 
 ## Keep planning
 
+- [Pool heat pump sizing calculator: what BTU for your pool?](/guides/pool-heat-pump-sizing-calculator/)
 - [All pool robot and pool heating guides](/pool-robots/)
 - [Pool robot cost calculator](/pool-robot-cost-calculator/): compare a cleaner with a weekly pool service
 - [How long robotic pool cleaners last](/guides/how-long-do-robotic-pool-cleaners-last/)

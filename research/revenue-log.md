@@ -79,3 +79,6 @@ Tested Pinterest's Create Pin tools in Chrome. Save-from-URL accepts our /pins/<
 
 ## 2026-12-18 (daily guide): first pool heating guide
 "Pool heat pump vs gas heater" (462 Bing impressions in 3 months for "pool heat pump"; top autocomplete phrase on both engines). Heat pumps sell online at $3,100 to $5,800, so they're among the higher-value pool products. Pool hub page now has a heating section linking it. To check in the weekly review: affiliate programs at PoolHeatPumps.com, Pool Supply Unlimited, Vita Pool Supply, Leslie's and Aquastrong (terms not read yet). Natural next tool: a pool heating cost calculator (pool size, cover, local rates) before spring.
+
+## 2026-12-19 (daily guide): pool heat pump sizing calculator
+Third calculator on the site, built into the guide and linked from /tools/, the pool hub and the heat pump vs gas guide. It ends in a model table priced $3,079 to $6,999 so a reader can go from BTU number to product page. Still no /go links; heat pump retailer programs not read yet (PoolHeatPumps.com, Outdoor Direct, ePoolSupply, Aquastrong). Re-check AquaCal 2025 model specs and prices before March.
