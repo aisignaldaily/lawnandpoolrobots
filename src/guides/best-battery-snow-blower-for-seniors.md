@@ -75,6 +75,8 @@ Here's the pattern, in our words:
 - On a [Straight Dope thread](https://boards.straightdope.com/t/electric-snow-blowers/1027022), an owner returned a Costco battery single-stage after it struggled with wet snow, and others recommended two-stage machines for the municipal plow berm.
 - Greenworks itself told a shopper on [Best Buy's Q&A](https://www.bestbuy.com/site/questions/greenworks-80v-20-cordless-brushless-snow-blower-with-4-0-ah-battery-and-rapid-charger-green/6548490?page=2) that its 20" single-stage "may feel a bit heavy in deeper or wet snow" and "does require some effort to push."
 
+For model-by-model wet-snow specs (auger, intake, battery energy), see our [best battery snow blower for wet snow guide](/guides/best-battery-snow-blower-for-wet-snow/).
+
 What that means for an older buyer: don't buy a push single-stage expecting it to clear the plow ridge. Either buy self-propelled, clear the ridge in small bites while it's fresh, or pay someone just for the berm. Clearing early, before snow gets wet and deep, also stretches the battery, per [Greenworks' runtime tips](https://greenworkstools.ca/blogs/news/battery-snow-thrower-runtime-tips).
 
 ## How much does a battery snow blower cost over 5 years vs hiring a plow?

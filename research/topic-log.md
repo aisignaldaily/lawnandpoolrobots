@@ -107,3 +107,12 @@ Guides about the cost of a robot should link the payback calculator and name the
 - Information gain added: working calculator inside the guide; seven-rules-one-pool table and chart; 12-model table with output at 60F air and largest covered pool; breaker column; hours to add 10F; 5-year cost of sizing up vs buying a cover; "What we couldn't verify".
 - Pain gap: new one added (label BTU vs cool-air output, and panel limits).
 - Runner-ups: "best pool heat pumps (by pool size)" (reuse this table), "heat pump for above ground pool" (T55, Crosswind 65-I, W3HP50HA2, Aquastrong), "pool heat pump cover for winter and winterizing", "inverter vs single speed pool heat pump".
+
+## 2026-12-20: Best battery snow blower for wet snow (Sunday, snow-clearing buying guide)
+- Chosen phrasing: "best battery snow blower for wet snow" (Bing autocomplete on 2026-12-13; weekly revenue review 2026-12-16 priority #1 for the snow slot). Published as /guides/best-battery-snow-blower-for-wet-snow/.
+- Why not the first unused snow-list title ("Best battery snow blowers, single-stage and two-stage compared"): still a broad head term owned by CR/Bob Vila and half-covered by the gravel and seniors guides (see 2026-12-13 note). Wet snow is specific, buying-intent and in season.
+- Autocomplete could NOT be re-pulled: Google and Bing suggest WebFetch permission requests timed out (scheduled run). Not re-confirmed today.
+- Top results read: Consumer Reports (paywalled), Bob Vila cordless (Oct 2026; no prices, no warranty, no cost math, wet-snow notes scattered), Family Handyman (2 models, Oct 2025, no wet-snow angle), Talk of the House wet-snow list (7 of 10 gas, no prices, no sources, self-contradictory on the EGO 21"). None converts wet snow into weight or battery run, lists auger material or kit battery energy, or compares single-stage + spare battery vs two-stage cost.
+- Information gain added: snow-weight table and chart (AccuWeather ratios); 8-model table with auger, intake, kit Wh, maker's wet-snow wording; owner-complaint pattern across 7 brands; 5-year cost of 4 paths (single-stage + spare battery ~= two-stage); "What we couldn't verify".
+- Prices moved: Toro 60V 7.5Ah battery is now $483.99 (model 88975 replaces 88675). Toro e24 39925 still $1,599, "not available online".
+- Runner-ups: "robot snow blower" / "is a robot snow blower worth it" (Yarbo), "single stage vs two stage battery snow blower" (partly answered here), "battery vs gas snow blower 5-year cost", "how long do snow blower batteries last in the cold", "cordless snow blower in costco".

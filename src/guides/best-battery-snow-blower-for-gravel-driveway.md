@@ -56,7 +56,7 @@ All two-stage, all self-propelled. Prices were checked on December 11, 2026. Cle
 
 You need a two-stage. A single-stage battery blower, like the lighter 21-inch models every brand sells, uses a rubber-edged auger that touches the ground. That's what lets it clean pavement down to the surface, and it's also what picks up stones. Popular Science's gravel guide says to avoid single-stage machines because they have no way to keep gravel out of the chute.
 
-A single-stage still makes sense for a paved walk next to a gravel drive. If that's your setup, use it on the pavement only.
+A single-stage still makes sense for a paved walk next to a gravel drive. If your snow is usually heavy and wet, our [wet snow guide](/guides/best-battery-snow-blower-for-wet-snow/) works out how much that cuts each kit's run. If that's your setup, use it on the pavement only.
 
 ## Which battery snow blower is best for gravel? Good for / skip it if
 
