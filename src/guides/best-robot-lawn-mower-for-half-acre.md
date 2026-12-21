@@ -140,6 +140,7 @@ Of the in-stock models we checked on December 14, the Ecovacs GOAT A2000 LiDAR P
 
 ## Related guides
 
+- [Best robot lawn mower under $1,000](/guides/best-robot-lawn-mower-under-1000/), 12 budget models with sale vs regular prices and 5-year cost.
 - [Best robot lawn mower for 1 acre](/guides/best-robot-lawn-mower-for-1-acre/), if your lawn is bigger than you thought.
 - [Best robot lawn mower without perimeter wire](/guides/best-robot-lawn-mower-without-perimeter-wire/), for how RTK, LiDAR and vision navigation differ.
 - [Navimow vs Mammotion](/guides/navimow-vs-mammotion/), if you're down to those two brands.
