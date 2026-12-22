@@ -161,7 +161,7 @@ Both list 3 years on the mower. Mammotion's US policy lists 3 years on the batte
 
 Not on Mammotion's US store on December 8, 2026: all three sizes showed "Out of Stock." Some retailers, such as [Best Buy](https://www.bestbuy.com/product/mammotion-luba-3-awd-3000-robot-lawn-mower0-75-acres360-lidar-rtk-ai-vision-tri-fusion-positioning1-0-2-7in-cut-white/J3R8FX76Q6), list it, so check stock and the seller's warranty terms.
 
-More comparisons are on the way. Browse all [robot mower guides](/robot-mowers/), the full [guide library](/guides/), or read [how we review](/how-we-review/).
+Weighing Mammotion against a dealer-sold brand instead? See [Mammotion vs Husqvarna](/guides/mammotion-vs-husqvarna/). Browse all [robot mower guides](/robot-mowers/), the full [guide library](/guides/), or read [how we review](/how-we-review/).
 
 ## Sources
 

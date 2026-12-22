@@ -102,7 +102,7 @@ Worx combines RTK Cloud (lifetime free, per its page) with stereo cameras and V-
 
 ### Husqvarna Automower 420 iQ: longest warranty
 
-Husqvarna's EPOS system uses a reference station in the box plus satellites and cellular, with radar for obstacles. Its 4-year warranty is the longest here, and no subscription is mentioned. The catch is that it's rated only 0.5 acre for complex lawns and allows just 15% slope at the boundary. At $3,299.99 it's also the most expensive per real-world acre.
+Husqvarna's EPOS system uses a reference station in the box plus satellites and cellular, with radar for obstacles. Its 4-year warranty is the longest here, and no subscription is mentioned. The catch is that it's rated only 0.5 acre for complex lawns and allows just 15% slope at the boundary. At $3,299.99 it's also the most expensive per real-world acre. Our [Mammotion vs Husqvarna](/guides/mammotion-vs-husqvarna/) comparison sets it against the LUBA 3 on slopes, repairs and 5-year cost.
 
 - Good for: flat, open acre lots; buyers who value dealer support and warranty.
 - Skip it if: your yard is irregular or sloped at the edges.
