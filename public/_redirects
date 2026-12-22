@@ -1,3 +1,9 @@
 # Affiliate short links, one per line:  /go/<name>  <affiliate tracking URL>  302
 # Added as each affiliate program approves the site. Example:
 # /go/brand-name  https://example-tracking-link  302
+/go/chasing  https://www.awin1.com/cread.php?awinmid=123698&awinaffid=3190435&ued=https%3A%2F%2Fwww.chasingcleaner.com%2F  302
+/go/chasing-hydro-4  https://www.awin1.com/cread.php?awinmid=123698&awinaffid=3190435&ued=https%3A%2F%2Fwww.chasingcleaner.com%2Fproducts%2Fhydro-4-robotic-pool-cleaner  302
+/go/chasing-hydro-4se  https://www.awin1.com/cread.php?awinmid=123698&awinaffid=3190435&ued=https%3A%2F%2Fwww.chasingcleaner.com%2Fproducts%2Fhydro-4se-corded-robotic-pool-cleaner  302
+/go/chasing-l1-ultra  https://www.awin1.com/cread.php?awinmid=123698&awinaffid=3190435&ued=https%3A%2F%2Fwww.chasingcleaner.com%2Fproducts%2Fl1-ultra-cordless-robotic-pool-cleaner  302
+/go/chasing-hydro-3s  https://www.awin1.com/cread.php?awinmid=123698&awinaffid=3190435&ued=https%3A%2F%2Fwww.chasingcleaner.com%2Fproducts%2Fhydro-3s-cordless-robotic-pool-cleaner  302
+/go/chasing-cordless  https://www.awin1.com/cread.php?awinmid=123698&awinaffid=3190435&ued=https%3A%2F%2Fwww.chasingcleaner.com%2Fcollections%2Fcordless-robotic-pool-cleaner  302
