@@ -125,3 +125,11 @@ Guides about the cost of a robot should link the payback calculator and name the
 - Pain gap used: #1 (satellite mowers under trees / internet and fees). ANTHBOT support and parts complaints (Trustpilot ~12 of 20 reviews; GadgetReview owner roundup) are one brand only, so not added to pain-gaps.md yet; watch for a second brand.
 - Prices moved: Sunseeker X3 Plus $1,399.99 at Best Buy today (Home Depot showed $758.39 in late Nov). Navimow i206 battery $159.99, 4G renewal $32.90/yr (Connect+). ANTHBOT spare battery $80. Ecovacs GOAT O1000 LiDAR PRO $949 (new sub-$1k LiDAR option). Worx Landroid S WR165 $499.99, L WR155 $749.99.
 - Runner-ups: "best robot lawn mower under $500" (only wired Worx S qualifies; thin), "best robot lawn mower for trees / shade" (LiDAR angle, strong pain gap), "ANTHBOT Genie 1000 vs Navimow i206", "robot lawn mower costco", "best battery lawn mower for 1/2 acre" (Bing demand priority).
+
+## 2026-12-22 Autocomplete pull for robotic pool cleaners (Google + Bing, US, via Chrome)
+Seeds: robotic pool cleaner, best robotic pool cleaner, cordless pool cleaner, robotic pool cleaner for, cordless robotic pool cleaner.
+- Both engines: "best robotic pool cleaner for inground pools", "robotic pool cleaner for above ground pool", "robotic pool cleaner for vinyl", best ... "under $500" (Google) and "under $1000" (Bing), "best robotic pool cleaner 2026".
+- Bing only: "cordless robotic pool cleaner vs corded", "for sloped pools", "for gunite pool", "for pebblecrete".
+- Google only: "for large pools", "with cord", "for leaves", "for the money", model queries (y10, c5, u8, y20).
+- Pick for the next pool guide: "cordless vs corded robotic pool cleaner" (Bing wording, long tail, and CHASING Hydro 4 is a 2-in-1 cordless/corded unit at $539 sale, 10% via /go/chasing-hydro-4). Runner-ups: best robotic pool cleaner for above ground pools; under $1,000; for vinyl liner pools.
+- Money notes: CHASING pays 10% but Awin shows 122-day average payment (exposure level 4), so include other brands (Aiper 8-10%, Beatbot, WYBOT once approved) and do not make CHASING the only pick.
