@@ -1,5 +1,5 @@
 ---
-title: "Mammotion vs Husqvarna robot mower: 10 models, 5-year cost"
+title: Mammotion vs Husqvarna robot mower: 10 models, 5-year cost
 description: Mammotion vs Husqvarna compared on 10 current models: slope limits at the edge, rated area on complex lawns, warranty, repairs, 4G fees and 5-year cost.
 hub: robot-mowers
 type: Comparison
