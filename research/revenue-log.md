@@ -86,3 +86,6 @@ Third calculator on the site, built into the guide and linked from /tools/, the 
 ## 2026-12-22: CHASING Cleaner approved on Awin and wired
 - Awin mid 123698, joined 22 Dec. Terms (Awin Commission Groups tab, read 22 Dec): 10% on robotic pool cleaners and accessories, 30-day cookie, 52-day auto validation, last-click, $50 payout minimum, excludes tax, shipping and discounted amounts. Awin shows average payment time 122 days and "Exposure Level 4" (advertiser over its credit limit and settlement terms): expect slow payment, so do not make CHASING the only pool pick.
 - Added /go/chasing, -hydro-4, -hydro-4se, -l1-ultra, -hydro-3s, -cordless. Prices seen on chasingcleaner.com 22 Dec: Hydro 4 $539 sale ($799 regular), L1 Ultra $1,299 sale ($1,799 regular). No guide linked to CHASING yet; the robotic pool cleaner buying guide is next in the pool queue and should use these links.
+
+## 2026-12-22: CHASING link click-tests
+All six /go/chasing* links click-tested live (home, hydro-4, hydro-4se, l1-ultra, hydro-3s, cordless collection): each lands on the right chasingcleaner.com page with Awin tracking (utm_source=awin, awc).
