@@ -33,7 +33,7 @@ Searcher-wording title and H2s; answer-first sentence under the title and every 
 
 ## Affiliate programs (apply at 8-10 guides)
 Snow clearing and pool heat pumps (added 2026-12-08): Greenworks (6% base, Rakuten), EGO via retailers, Yarbo (robot snow blower), online pool-equipment retailers for heat pumps. Snow safety: auger hazards, never clear a jam by hand; rated clearing area is a best-case figure.
-Pool: Aiper (8-10%, 45d), CHASING (10%, Awin), Beatbot (~8%), WYBOT (Awin). Mowers: Mammotion (Impact/FlexOffers; also pool), Segway Navimow (Awin, 90d), eufy (7-15%), ANTHBOT (10%+, Awin), Hookii (5-12%, Awin), Sunseeker (5%, 60d), Ecovacs (5%), Dreame (6%+). Low: Worx (3%), Husqvarna (5%, dealer-led).
+Pool: Aiper (8-10%, 45d), CHASING (10%, 30-day cookie, Awin; APPROVED 2026-12-22, links /go/chasing*; Awin shows slow payment, so never the only pool pick), Beatbot (~8%), WYBOT (Awin). Mowers: Mammotion (Impact/FlexOffers; also pool), Segway Navimow (Awin, 90d), eufy (7-15%), ANTHBOT (10%+, Awin), Hookii (5-12%, Awin), Sunseeker (5%, 60d), Ecovacs (5%), Dreame (6%+). Low: Worx (3%), Husqvarna (5%, dealer-led).
 Awin terms seen on public pages 2026-12-16 (Raheel's Awin account was approved that day; details and URLs in research/revenue-log.md): Anthbot US at least 10%, 30-day cookie; PowerSmart 10-15%, cookie not stated; Hookii 5% on its page, cookie not stated; CHASING Cleaner 30-day cookie and WYBOT 45-day cookie, rates not shown publicly. Navimow join request sent 2026-12-16.
 
 ## Pain gaps (added 2026-12-11)

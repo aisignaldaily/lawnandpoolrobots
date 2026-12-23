@@ -4,13 +4,13 @@ Guide: https://lawnandpoolrobots.com/guides/how-long-do-robotic-pool-cleaners-la
 ## Pinterest pins
 
 1. **How Long Do Robotic Pool Cleaners Last? 3-5 Years, and Why the Battery Decides**
-   Most pool robots last 3 to 5 years, and cordless ones usually age out at a sealed battery. See warranties, part prices and cost per year for 10 models.
+   Most pool robots last 3 to 5 years, and cordless ones usually age out at a sealed battery. See warranties, part prices and cost per year for 12 models.
 
-2. **Robotic Pool Cleaner Cost Per Year: $224 to $849 per Warranty Year**
-   We divided 10 robots' prices by their warranty years. Cheap cordless models win on paper; corded Dolphins win if you repair them.
+2. **Robotic Pool Cleaner Cost Per Year: $215 to $849 per Warranty Year**
+   We divided 12 robots' prices by their warranty years. Cheap cordless models win on paper; corded Dolphins win if you repair them.
 
-3. **Can You Replace a Pool Robot Battery? What 10 Models Offer**
-   Aiper, Beatbot and WYBOT don't list one. Polaris and Dolphin do, at $732 to $1,432, close to a new robot's price.
+3. **Can You Replace a Pool Robot Battery? What 12 Models Offer**
+   Aiper, Beatbot and WYBOT don't list one. CHASING sells a $299 battery buoy for the Hydro 4; Polaris and Dolphin list theirs at $732 to $1,434, close to a new robot's price.
 
 ## Short video script (20-30 s, faceless)
 

@@ -89,3 +89,27 @@ Third calculator on the site, built into the guide and linked from /tools/, the 
 
 ## 2026-12-22: CHASING link click-tests
 All six /go/chasing* links click-tested live (home, hydro-4, hydro-4se, l1-ultra, hydro-3s, cordless collection): each lands on the right chasingcleaner.com page with Awin tracking (utm_source=awin, awc).
+
+## 2026-12-23: weekly revenue review
+**Demand and season**
+- Autocomplete could NOT be pulled: WebFetch refused suggestqueries.google.com and api.bing.com (permission not answered, scheduled run); the shell proxy also blocks both hosts and chasingcleaner.com. `STALE BANK 2026-12-23` added to topic-log.md for mower, snow and battery mower seeds (pool bank is from the Dec 22 Chrome pull).
+- CES 2027 is January 6-9. Pre-announced, no prices yet: Pudu Tomo S wire-free mower with self-sharpening blades, booth 13306 (https://www.landscapemanagement.net/pudu-robotics-to-enter-the-lawn-care-industry-at-ces-2027-with-new-robotic-mower/, Dec 15); Y&G / Pangao YG-RM1000 and AWD YG-RM3000 LiDAR mowers, WYBOT S3 self-emptying and LiDAR C3, Beatbot AquaSense X / AquaSense 3 / Sora Neo R, Aiper Scuba V3, Mammotion SPINO E1 and S1 Pro, Roborock RockNeo mowers and RockAqua P1, Sunseeker S4 / S5 AWD / X7, Navimow i2 / H2 / X4 (third-party booth guide, updated Dec 22: https://robotownersna.com/blog/ces-2027-robot-booth-guide/). Treat the booth guide as a lead list, not a source for a page.
+- Dreame cancelled its CES 2027 booth; no reason given and no change to US sales or support reported (CNET via Yahoo, Dec 17: https://finance.yahoo.com/technology/articles/dreame-pulls-ces-2027-leaving-234154018.html). Nothing to change on our pages; do not speculate.
+- No new recall, FCC rule change or mower price cut found this week. The "Worx 57% off" and "Yarbo price cut" results are from Feb 2026 and May 2025.
+- Competitor check: no ranking lifespan page lists a battery sold as a part under $700 or divides price by warranty years (same gap as Dec 12); ours now has both for 12 models.
+
+**Prices re-checked today (lifespan guide, all 12 rows)**
+- Changed: Beatbot Sora 10 $447 -> $469 (https://beatbot.com/products/sora-10); Sora 70 $1,048 -> $1,199 (https://beatbot.com/products/sora-70); Dolphin Liberty battery $1,432.30 -> $1,433.68, extended lead time (https://www.poolweb.com/products/battery-liberty); Polaris Freedom still $1,199 but out of stock at Leslie's, $100 rebate to 12/31 (https://lesliespool.com/polaris-freedom-cordless-robotic-pool-cleaner/63426.html).
+- Unchanged: Aiper Scuba S1 $529.99, X1 Pro Max $1,699.99, Aiper Care Essential $79 (aiper.store/us); Dolphin Liberty 400 $1,549, Premier $2,499, Nautilus CC Plus Wi-Fi $849 out of stock (maytronics.com/en-us); Warrior SE $1,044.79 out of stock (poolwarehouse.com); WYBOT S2 Solar Vision $1,599.99; Polaris battery block $731.95 sold out (epoolsupply.com); Dolphin cable $342.99 Inyo in stock, $299.99 Sunplay sold out.
+- CHASING (https://www.chasingcleaner.com/collections/all-pool-cleaners and product pages): Hydro 4 (2026) $539 sale / $799, sold in corded mode, 2-year warranty, 49.2 ft cable; Battery Buoy $299 (14,400 mAh, 3.5 h claimed; the buoy product page was a stored copy from Oct 30, price confirmed on today's collection page); Hydro 4 SE corded $429 sale / $729, 2-year, 39.4 ft; L1 Ultra $1,299 / $1,799; Hydro 3S $509 / $749; older Hydro 4 listing from $319 with a 1-year warranty. Banner: "Christmas Sale: Up to 57% Off", no end date.
+
+**Changed today**
+1. Refreshed /guides/how-long-do-robotic-pool-cleaners-last/ (first guide to use the CHASING links). Added Hydro 4 SE ($215 per covered year, now the lowest in the table) and Hydro 4 (2026) with its $299 Battery Buoy as the only sub-$700 battery sold as a part. Links: /go/chasing-hydro-4 (twice) and /go/chasing-hydro-4se. Ten other brands' rows stay untracked next to them; the Dolphin and Sora 10 advice stays. Updated opening, 6-year cost table (Sora 10 plan $938 / $156 a year; new Hydro 4 + two buoys plan $1,137 / $190), chart (12 bars), FAQ, sources, "What we couldn't verify" (no owner reports on CHASING; buoy warranty not stated), "What changed" line. Title cut to 52 characters. Why: CHASING fits this guide's own two measures, so the link is earned by the data, and this is the pool page readers reach from Aiper vs Beatbot.
+2. Pool hub page: added a sentence and link sending cordless shoppers to the lifespan guide (battery part prices).
+3. topic-log.md: CES pre-announcements, new priority order (cordless vs corded pool guide on Dec 25 with today's table; RTK vs LiDAR before CES; CES explainer Jan 10; battery mower guide in January). pain-gaps.md: battery-as-a-part update. CLAUDE.md: CHASING status line.
+
+**Watch next week**
+- CES Jan 6-9: record announced models and prices from maker press pages only; re-check mower price tables the week after.
+- CHASING "Christmas Sale" has no end date: re-check $539 / $429 / $299 around Jan 2 and fix the lifespan guide if they revert.
+- aiper-vs-beatbot still shows Sora 10 $447 and Sora 70 $1,048: refresh it next (it is the oldest pool guide now, Dec 11).
+- First clicks on /go/chasing* in Awin once Raheel is signed in; WYBOT and Navimow application status.

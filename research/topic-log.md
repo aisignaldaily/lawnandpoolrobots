@@ -143,3 +143,17 @@ Seeds: robotic pool cleaner, best robotic pool cleaner, cordless pool cleaner, r
 - Pain gap used: #1 (satellite mowers under trees / internet and fees). Mail-in repair delay is one Mammotion owner plus one unanswered question, so not added to pain-gaps.md.
 - Found: Husqvarna 430X marked discontinued on husqvarna.com/us; all iQ models "out of stock online" (dealers only). LUBA 3 line sold out on Mammotion's US store; LUBA mini 2 1500H $1,699 in stock. Husqvarna NERA V (AI vision) launched in Europe Oct 2025; US "V iQ" due 2027.
 - Runner-ups: "RTK vs LiDAR robot mower" (next in list as "RTK vs vision vs LiDAR vs boundary-wire"), "Sunseeker vs Navimow", "Husqvarna 410 iQ vs Navimow X330", "best robot lawn mower for trees / shade" (LiDAR angle), "husqvarna V iQ" (watch for US launch news early 2027).
+
+## 2026-12-23: weekly revenue review (topic bank status and order)
+- Autocomplete could NOT be pulled: WebFetch refused suggestqueries.google.com and api.bing.com (permission not answered, scheduled run) and the shell proxy blocks both hosts. No new phrasing recorded.
+- STALE BANK 2026-12-23 (robot mower, snow and battery mower seeds: last both-engine pulls are 2026-12-07 and 2026-12-13). The pool robot bank is fresh (Chrome pull 2026-12-22, above), so pool topics come from that.
+- CES 2027 is January 6-9. Pre-announced so far (press pages and trade coverage read today, no prices published): Pudu Tomo S (first consumer mower, self-sharpening blades, wire-free), Y&G/Pangao YG-RM1000 and AWD YG-RM3000 (LiDAR), WYBOT S3 (self-emptying, solar dock) and LiDAR C3, Beatbot AquaSense X / AquaSense 3 / Sora Neo R, Aiper Scuba V3, Mammotion SPINO E1 and S1 Pro, Roborock RockNeo mowers and RockAqua P1. Dreame withdrew from the show floor (CNET, Dec 17). Sources in research/revenue-log.md.
+
+PRIORITY (weekly revenue review 2026-12-23):
+1) Pool slot (Friday Dec 25): "cordless vs corded robotic pool cleaner" (Bing wording, Dec 22 pull; pain gap #2). Reuse today's re-checked table in the lifespan guide: CHASING Hydro 4 SE $429 corded, Hydro 4 $539 + $299 Battery Buoy, Sora 10 $469, Scuba S1 $529.99. CHASING via /go/chasing-hydro-4 and /go/chasing-hydro-4se, next to Aiper, Beatbot and Dolphin; never CHASING alone.
+2) Mower buying/comparison slots through Jan 5: "RTK vs LiDAR robot mower" (explainer the CES LiDAR launches will feed), then "Sunseeker vs Navimow" (check S4/S5/X7 US pages first), then "best robot lawn mower for trees / shade".
+3) Snow slot (Sunday Dec 27): "is a robot snow blower worth it" (Yarbo; re-check the Y40 price that day, $4,799 on Dec 17) or "battery vs gas snow blower 5-year cost".
+4) Battery mower cluster: "best battery lawn mower for 1/2 acre" is still unwritten after two reviews. Give it the first free Monday in January (PowerSmart 10-15% on Awin, EGO, Greenworks).
+5) Sunday Jan 10 (after CES): "CES 2027 robot mowers and pool robots: what was announced", from maker press pages only, prices labelled as announced; same week re-check the price tables in the 1-acre, 1/2-acre, under-$1,000 and Navimow vs Mammotion guides.
+6) After that: "best robotic pool cleaner for above ground pool" and "robotic pool cleaner under $500" (both engines, Dec 22 pull), ahead of the March pool season.
+Refresh due: aiper-vs-beatbot (Dec 11) still shows the Sora 10 at $447 and Sora 70 at $1,048; today they are $469 and $1,199 on beatbot.com. Rider guide still shows Yarbo Y40 + Mower Pro at $5,199 (was $4,799 on Dec 17).
