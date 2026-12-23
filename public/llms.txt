@@ -23,6 +23,7 @@ Independent buying guides by Raheel, researched from maker specifications, price
 - [Aiper vs Beatbot: which robotic pool cleaner should you buy? 11 models compared](https://lawnandpoolrobots.com/guides/aiper-vs-beatbot/): Aiper vs Beatbot compared across 11 cordless pool robots: price, pool size, runtime, surface skimming, filters, battery, warranty and 5-year cost to own.
 
 ## Setup and care
+- [Are robot lawn mowers expensive to run? Yearly cost math](https://lawnandpoolrobots.com/guides/are-robot-lawn-mowers-expensive-to-run/): No. Electricity is about $12 to $55 a year at US prices, and the dock's standby can cost more than the mowing. Blades, a battery and 4G bring it to $84 to $177.
 - [Are robot lawn mowers safe for dogs and kids? Test results](https://lawnandpoolrobots.com/guides/are-robot-lawn-mowers-safe-for-dogs-and-kids/): Robot mowers are safe around dogs and kids only if nobody is on the lawn while they run. Test results, 7 makers' manuals and a mowing-hours check, Dec 2026.
 - [Do robot lawn mowers need Wi-Fi or a subscription? 8 mowers checked (2026)](https://lawnandpoolrobots.com/guides/do-robot-lawn-mowers-need-wifi-or-subscription/): Most robot mowers mow without Wi-Fi once set up, but 4G and network RTK often cost $20 to $50 a year after 1 to 3 free years. 8 brands' rules compared.
 

@@ -56,6 +56,8 @@ Notes on the table:
 - Dreame free period: the US A3 AWD Pro page says 3 years. Dreame's Canadian A3 AWD page mentions both "1 Year of Complimentary 4G Data" and up to 3 years of Link service, so check which applies at checkout.
 - Husqvarna: wired Automowers don't need a connection to mow. Wi-Fi-only NERA models running EPOS through the Husqvarna Cloud do, and they need a 2.4 GHz network. Husqvarna says [5 GHz and 6 GHz aren't supported](https://www.husqvarna.com/us/support/articles/troubleshooting-wi-fi-issues-on-automower-robotic-lawn-mowers-ka-70107/).
 
+A data plan is one of the bigger yearly costs of owning a robot mower, often bigger than the electricity. We add it all up in [are robot lawn mowers expensive to run?](/guides/are-robot-lawn-mowers-expensive-to-run/)
+
 ## What still works without Wi-Fi or a 4G plan?
 
 On most current mowers, the schedule, mowing and return to the dock keep working. Remote features stop. Here's what brands say you lose without a live internet connection:
