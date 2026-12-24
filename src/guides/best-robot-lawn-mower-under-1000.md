@@ -137,6 +137,7 @@ About 1/4 acre wire-free at regular prices, or 1/2 acre wired. On sale, ANTHBOT 
 - [Best robot lawn mower for a small yard](/guides/best-robot-lawn-mower-for-small-yard/), if your lawn is under 1/4 acre and you can stretch past $1,000.
 - [Best robot lawn mower for 1/2 acre](/guides/best-robot-lawn-mower-for-half-acre/), for the next size up.
 - [Best robot lawn mower without a perimeter wire](/guides/best-robot-lawn-mower-without-perimeter-wire/), for how RTK, LiDAR and vision differ.
+- [Costco robot lawn mower vs buying direct](/guides/costco-robot-lawn-mower/), for the Sunseeker S4 at $999.99 in Costco warehouses and why the return window matters in winter.
 - All mower guides: [robot mower hub](/robot-mowers/).
 
 ## Sources

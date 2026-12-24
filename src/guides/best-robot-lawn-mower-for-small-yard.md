@@ -118,6 +118,7 @@ The Worx Landroid M at $599.99 with a boundary wire. The cheapest wire-free one 
 
 - [Best robot lawn mower without a perimeter wire](/guides/best-robot-lawn-mower-without-perimeter-wire/), for the full wire-free lineup and how RTK, LiDAR and vision differ.
 - [Navimow vs Mammotion](/guides/navimow-vs-mammotion/), if you're down to those two brands.
+- [Costco robot lawn mower vs buying direct](/guides/costco-robot-lawn-mower/), for the 1/4-acre LiDAR Sunseeker S4 at $999.99 in Costco warehouses.
 - [Best robot lawn mower under $1,000](/guides/best-robot-lawn-mower-under-1000/), 12 budget models with sale vs regular prices and 5-year cost.
 - [Best robot lawn mower for 1/2 acre](/guides/best-robot-lawn-mower-for-half-acre/), for lawns between 1/4 and 3/4 acre.
 - [Best robot lawn mower for 1 acre](/guides/best-robot-lawn-mower-for-1-acre/), if your lawn is bigger than it looks.
