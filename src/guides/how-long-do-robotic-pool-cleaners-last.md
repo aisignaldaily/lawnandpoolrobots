@@ -28,7 +28,7 @@ Most sources land between 3 and 7 years, and they disagree on where in that rang
 
 Two of those numbers come from sellers. Shasta's page also passes on a Beatbot rep's claim of a battery rated for about 1,000 charge cycles and a failure rate under 1%. Neither is something we could check, and Beatbot's own battery article gives no cycle count at all.
 
-So the honest range is 3 to 5 years for most people. (For corded vs cordless picks by pool type, see our [pool robot guides](/pool-robots/).) Run it daily and leave it in the water, and you'll be at the short end.
+So the honest range is 3 to 5 years for most people. (For which type to buy, see [cordless vs corded robotic pool cleaners](/guides/cordless-vs-corded-robotic-pool-cleaner/).) Run it daily and leave it in the water, and you'll be at the short end.
 
 ## Do cordless pool robots die sooner than corded ones?
 
@@ -157,6 +157,7 @@ No independent reliability data exists that we could find, so nobody can rank br
 
 ## Related guides and tools
 
+- [Cordless vs corded robotic pool cleaner: which to buy?](/guides/cordless-vs-corded-robotic-pool-cleaner/)
 - [Aiper vs Beatbot: 11 cordless pool robots compared](/guides/aiper-vs-beatbot/)
 - [Pool heat pump vs gas heater: cost per season](/guides/pool-heat-pump-vs-gas-heater/)
 - [All robotic pool cleaner guides](/pool-robots/)

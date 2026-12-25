@@ -22,7 +22,7 @@ Pick by budget first, then by whether you want the robot to skim the water surfa
 - Large pool, everything in one robot: Beatbot AquaSense 2 Ultra ($1,999 sale) and Aiper Scuba V3 Ultra ($1,999.99) cost the same and both list 3,875 sq ft coverage. The Beatbot has a clear 3-year warranty; Aiper's V3 Ultra page lists both 2 and 3 years, so confirm before you buy.
 - Hands-off cleaning with a self-emptying dock: only Beatbot sells one, the AquaSense X, at $4,250 ($250 deposit plus $4,000). It's a lot of money; most pools don't need it.
 
-For corded robots, older models or a budget cap, see all our [robotic pool cleaner guides](/pool-robots/). To compare any robot with paying a pool service, try the [pool robot cost calculator](/pool-robot-cost-calculator/).
+Not sure you want cordless at all? Our [cordless vs corded robotic pool cleaner](/guides/cordless-vs-corded-robotic-pool-cleaner/) comparison covers the corded side. For older models or a budget cap, see all our [robotic pool cleaner guides](/pool-robots/). To compare any robot with paying a pool service, try the [pool robot cost calculator](/pool-robot-cost-calculator/).
 
 ## Aiper vs Beatbot comparison table (December 2026)
 
