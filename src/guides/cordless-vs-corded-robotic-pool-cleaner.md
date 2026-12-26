@@ -124,7 +124,7 @@ And if you own an older Aiper, check the recalls first. The CPSC recalled about 
 
 Pool robots and their power supplies sit next to water, so follow the maker's electrical instructions to the letter. Plug a corded robot's power supply into a GFCI-protected outlet, keep it the distance from the pool the manual sets, and don't improvise an extension cord near the water; have an electrician add an outlet if you need one. Never handle the plug with wet hands, and don't swim while the robot is running.
 
-For cordless robots, charge only with the supplied charger and adapter, in the shade, with the charging port dried first. If a battery swells, gets hot or smells, stop charging and contact the maker. More on setup and storage in our [setup and care guides](/setup-care/).
+For cordless robots, charge only with the supplied charger and adapter, in the shade, with the charging port dried first. If a battery swells, gets hot or smells, stop charging and contact the maker. More on setup and storage in our [setup and care guides](/setup-care/). Got a vinyl liner? Check it first with our guide to [whether robotic pool cleaners are safe for vinyl liners](/guides/are-robotic-pool-cleaners-safe-for-vinyl-liners/).
 
 ## What we couldn't verify
 

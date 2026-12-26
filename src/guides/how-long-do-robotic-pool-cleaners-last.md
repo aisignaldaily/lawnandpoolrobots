@@ -162,6 +162,7 @@ No independent reliability data exists that we could find, so nobody can rank br
 - [Pool heat pump vs gas heater: cost per season](/guides/pool-heat-pump-vs-gas-heater/)
 - [All robotic pool cleaner guides](/pool-robots/)
 - [Pool robot cost calculator](/pool-robot-cost-calculator/)
+- [Are robotic pool cleaners safe for vinyl liners?](/guides/are-robotic-pool-cleaners-safe-for-vinyl-liners/)
 - [Setup and care guides](/setup-care/)
 
 ## Sources
