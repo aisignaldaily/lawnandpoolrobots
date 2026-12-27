@@ -63,7 +63,7 @@ The chart shows the trade-off plainly. Everything under 63 lb is push or auger-p
 
 **Long drive, heavy snow or the plow pile every time: a two-stage with reverse, or hire it out.** The Toro Power Max e24 (169 lb, 6 forward and 2 reverse speeds, Quick Stick chute) drives itself and chews through what a single-stage can't. It's a lot of machine to turn at the end of each pass. For many older owners, a seasonal plow contract is the better deal here (see the cost math below).
 
-**Don't want to go outside at all: Yarbo, $5,199.** It clears on a schedule during the storm, which suits its 12-inch intake. It needs RTK positioning and mapping before the first snow, much like a [wire-free robot mower](/guides/best-robot-lawn-mower-without-perimeter-wire/), so plan on someone handy doing the setup.
+**Don't want to go outside at all: Yarbo, $5,199.** It clears on a schedule during the storm, which suits its 12-inch intake. It needs RTK positioning and mapping before the first snow, much like a [wire-free robot mower](/guides/best-robot-lawn-mower-without-perimeter-wire/), so plan on someone handy doing the setup. Our [robot snow blower cost breakdown](/guides/is-a-robot-snow-blower-worth-it/) compares it with a plow contract over 5 years.
 
 ## Can a battery snow blower handle wet snow and the plow pile?
 

@@ -149,7 +149,7 @@ They work, but runtime drops in the cold. Keep batteries indoors at room tempera
 
 ### Is a robot snow blower worth it for a gravel driveway?
 
-Only if hands-free clearing is worth about $3,500 more than a walk-behind kit to you. The Yarbo's 12-inch intake means it works best clearing during a storm, not after a 20-inch dump. It also needs mapping and RTK setup, much like a robot mower (see [do robot lawn mowers need Wi-Fi or a subscription?](/guides/do-robot-lawn-mowers-need-wifi-or-subscription/)).
+Only if hands-free clearing is worth about $3,500 more than a walk-behind kit to you. The Yarbo's 12-inch intake means it works best clearing during a storm, not after a 20-inch dump. It also needs mapping and RTK setup, much like a robot mower (see [do robot lawn mowers need Wi-Fi or a subscription?](/guides/do-robot-lawn-mowers-need-wifi-or-subscription/)). We ran the full 5-year numbers in [is a robot snow blower worth it?](/guides/is-a-robot-snow-blower-worth-it/)
 
 ## Sources
 
