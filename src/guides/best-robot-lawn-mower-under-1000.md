@@ -70,7 +70,7 @@ On the budget ANTHBOT models, the owner pattern adds a few specifics. GadgetRevi
 None of this is unique to ANTHBOT; it's what you trade for a low price on a new brand. So match navigation to your yard:
 
 - Mostly open sky: RTK mowers (Navimow, ANTHBOT, Mammotion, GOAT RTK) are fine and cheapest.
-- Big trees or tall walls over much of the lawn: LiDAR (GOAT O1000 LiDAR PRO) or a boundary wire.
+- Big trees or tall walls over much of the lawn: LiDAR (GOAT O1000 LiDAR PRO) or a boundary wire. More options in our guide to the [best robot lawn mower for yards with trees](/guides/best-robot-lawn-mower-for-yards-with-trees/).
 - Wi-Fi doesn't reach the far corner: check the internet column. Our guide to [Wi-Fi and subscription rules](/guides/do-robot-lawn-mowers-need-wifi-or-subscription/) covers each brand.
 
 ## What does a budget robot mower cost over 5 years?

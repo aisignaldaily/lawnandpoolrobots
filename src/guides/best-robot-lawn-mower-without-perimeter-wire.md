@@ -157,7 +157,7 @@ Run your own numbers: the [robot mower vs lawn service calculator](/robot-mower-
 
 ### Do robot lawn mowers without perimeter wire work under trees?
 
-Some do. RTK-only mowers lose accuracy under thick canopy, as Navimow and Mammotion both note in their own support pages. LiDAR or vision mowers, like the Dreame A3 and LUBA mini 2, don't depend on satellites and handle shade better.
+Some do. RTK-only mowers lose accuracy under thick canopy, as Navimow and Mammotion both note in their own support pages. LiDAR or vision mowers, like the Dreame A3 and LUBA mini 2, don't depend on satellites and handle shade better. Our guide to the [best robot lawn mower for yards with trees](/guides/best-robot-lawn-mower-for-yards-with-trees/) compares 11 options and each maker's tree rules.
 
 ### Do wire-free robot mowers need Wi-Fi or a subscription?
 
