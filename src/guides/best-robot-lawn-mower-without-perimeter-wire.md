@@ -29,6 +29,8 @@ Wire-free mowers find the lawn's edge with one of three systems, or a combinatio
 - LiDAR: a laser scanner builds a 3D map of fences, walls and trees. It works under shade and needs no satellite. Examples: Dreame A3, Mammotion LUBA mini 2, Ecovacs GOAT O1000 LiDAR PRO.
 - Vision only: cameras recognize grass and edges. Simple to set up, but it relies on light and clear edges. Example: eufy E18.
 
+For a side-by-side of all four systems, including the boundary wire, see [RTK vs LiDAR vs vision vs wire robot mowers](/guides/rtk-vs-lidar-vs-vision-robot-mower/).
+
 Most 2026 models fuse two or three of these. Fusion is the main reason they cope with mixed yards better than earlier wire-free mowers did. If you'd rather keep a wire, or want help choosing a layout, our [setup and care guides](/setup-care/) cover installation.
 
 ## Wire-free robot mower comparison table (December 2026)

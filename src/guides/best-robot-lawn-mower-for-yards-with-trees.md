@@ -30,6 +30,8 @@ LiDAR has the opposite weakness, and none of the top search results we read ment
 
 Sunseeker's support page spells it out for its S4. With landmarks on all four sides, the lawn can be up to 50 m (164 ft) in any one direction. With landmarks on only two sides, it drops to 25 m (82 ft), and they must be taller than 2.5 m. A lawn with landmarks on one side is "completely unsuitable," and an open area with none means the mower "cannot achieve positioning and cannot work."
 
+Vision-only mowers are a third option, with their own limits (daylight only); our [RTK vs LiDAR vs vision vs wire comparison](/guides/rtk-vs-lidar-vs-vision-robot-mower/) puts all four side by side.
+
 So the right mower depends on the shape of your shade:
 
 - **Trees and buildings everywhere, lawn under ~0.4 acre:** LiDAR. This is the yard it was built for.
