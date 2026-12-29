@@ -1,5 +1,5 @@
 ---
-title: "RTK vs LiDAR vs vision vs wire robot mowers: which to buy?"
+title: RTK vs LiDAR vs vision vs wire robot mowers: which to buy?
 description: RTK vs LiDAR vs vision vs boundary wire robot mowers, Dec 29, 2026: 10 models compared on what each needs from your yard, weak spots, fees and 5-year cost.
 hub: robot-mowers
 type: Comparison
