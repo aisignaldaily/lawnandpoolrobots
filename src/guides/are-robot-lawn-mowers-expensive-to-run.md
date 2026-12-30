@@ -98,7 +98,7 @@ Start with the dock and the data plan, since those are the lines you control:
 
 ## Who should skip a robot mower on cost grounds?
 
-Skip it if your lawn is under about 1,000 sq ft and you don't mind mowing: a battery push mower costs a few dollars a year to charge and has no dock, data plan or $160 battery waiting for you. Skip a wire-free model if your yard is heavily shaded and you'd end up paying for 4G and still fighting signal loss, which is the most common owner complaint we track (see our [no-perimeter-wire guide](/guides/best-robot-lawn-mower-without-perimeter-wire/)). And if you're in California or New England at 31 to 33¢ per kWh, a mower that publishes its standby draw is worth asking for before you buy.
+Skip it if your lawn is under about 1,000 sq ft and you don't mind mowing: a battery push mower costs a few dollars a year to charge and has no dock, data plan or $160 battery waiting for you. Skip a wire-free model if your yard is heavily shaded and you'd end up paying for 4G and still fighting signal loss, which is the most common owner complaint we track (see our [no-perimeter-wire guide](/guides/best-robot-lawn-mower-without-perimeter-wire/)). And if you're in California or New England at 31 to 33¢ per kWh, a mower that publishes its standby draw is worth asking for before you buy. One cost this math leaves out is the string trimmer you'll still need for walls and beds; our guide to [whether robot mowers do edging](/guides/do-robot-lawn-mowers-do-edging/) prices that against a mower with a built-in trimmer.
 
 ## Is it safe to leave a robot mower charging outside?
 

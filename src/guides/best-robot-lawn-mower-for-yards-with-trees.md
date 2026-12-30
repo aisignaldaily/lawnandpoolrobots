@@ -111,7 +111,7 @@ If slopes are the bigger issue than shade, see our [steep hills guide](/guides/b
 
 Treat it like any mower with spinning blades. Lift and tilt sensors stop the blades, and LiDAR and cameras add obstacle detection, but independent tests keep finding that sensors miss a small animal or a child lying on the grass. Keep children and pets off the lawn while it runs and set the schedule for daylight, which also protects hedgehogs, toads and other wildlife that come out at dusk under trees. The details are in our guide to whether [robot lawn mowers are safe for dogs and kids](/guides/are-robot-lawn-mowers-safe-for-dogs-and-kids/).
 
-Fallen branches and acorns are a blade hazard too. Clear sticks after storms; a mower that runs over one can throw it or chip a blade.
+Fallen branches and acorns are a blade hazard too. Clear sticks after storms; a mower that runs over one can throw it or chip a blade. Leaves are the other autumn chore: a robot chops a light scatter, but a thick or wet layer clogs the deck and hides the lawn edge, so see [whether robot mowers mulch leaves or edge](/guides/do-robot-lawn-mowers-do-edging/) before you count on it.
 
 The charging dock plugs into mains power outdoors. Use a GFCI-protected outlet and follow the maker's instructions for the power supply, which is usually rated for outdoor use but not for sitting in standing water.
 
