@@ -218,3 +218,17 @@ Refresh due: aiper-vs-beatbot (Dec 11) still shows the Sora 10 at $447 and Sora 
 - Pain gaps used: #1 (satellite mowers under trees) and internet/4G fees; wire breaks used as the wire-mower complaint (Worx and Husqvarna support pages plus a boards.ie owner thread; only one owner thread found, so not added to pain-gaps.md yet).
 - Prices today/yesterday: ANTHBOT M5 $679 (3 months 4G/NRTK free, later fee not stated); Navimow i206 AWD $999, garage bundle $1,198.99 (NRTK included, 4G free 1 yr); eufy E15 Gen 2 $1,799.99, E15 $1,799.99 "Notify me" (both daylight-only, no warranty term on page); Mammotion YUKA mini 2 1000H $1,399 (reg. $1,559) sold out, 4G module $129; Husqvarna boundary wire repair kit $21.99. Worx WR155 and Landroid Vision Cloud WR320.1 show no price on worx.com/Lowe's today; WR320.1 is now RTK Cloud + stereo cameras (RTK free for life), FiatLux needed after dark.
 - Runner-ups: "Sunseeker vs Navimow" (next Tuesday/Friday comparison slot), "best battery lawn mower for 1/2 acre" (Monday Jan 4), "robot mower winter storage", "how to find a robot mower boundary wire break" (how-to, wire owners).
+
+## 2026-12-30: weekly revenue review (topic bank status and order)
+- Autocomplete could NOT be pulled: WebFetch refused suggestqueries.google.com and api.bing.com (permission not answered, scheduled run) and the shell proxy blocks both hosts. No new phrasing recorded.
+- STALE BANK 2026-12-30 (robot mower seeds last pulled 2026-12-07, snow 2026-12-13, pool robots 2026-12-22: all older than 7 days now).
+- Prices moved this week (sources in revenue-log.md, 2026-12-30): Beatbot Sora 10 $499, Sora 70 $1,199, AquaSense 2 Ultra $2,299, AquaSense X $3,999; Aiper S3 $649.99, X1 $749.99, V3 $849.99, V3 Ultra $1,899.99; CHASING unchanged.
+
+PRIORITY (weekly revenue review 2026-12-30):
+1) Pool slot (Friday Jan 1): "robotic pool cleaner under $500" (both engines, Dec 22 pull). It is the most commissionable pool topic we have: CHASING Hydro 4 SE $429 (/go/chasing-hydro-4se), Hydro 3 from $299 and the older Hydro 4 from $319 (1-year warranty: say so), next to the Beatbot Sora 10 at $499 and a note that the Aiper Scuba S1 is $529.99, just over. Never CHASING alone. Re-check every price that day. Pain gaps: battery as a part, warranty years, and the WYBOT recall (old S1 and Osprey 700 Max units sold used).
+2) Snow slot (Sunday Jan 3): "battery vs gas snow blower 5-year cost".
+3) Monday Jan 4: "best battery lawn mower for 1/2 acre" (third review it has waited; PowerSmart 10-15% on Awin, EGO, Greenworks).
+4) Comparison slot (Tue Jan 5 or Wed Jan 6): "Sunseeker vs Navimow" only if the S4/S5/X7 US pages show prices; otherwise "robot mower winter storage" (in season, how-to).
+5) Sunday Jan 10: "CES 2027 robot mowers and pool robots: what was announced", maker press pages only, prices labelled as announced. Same week: re-check the 1-acre, 1/2-acre, under-$1,000 and Navimow vs Mammotion tables.
+6) Then "best robotic pool cleaner for above ground pool" (both engines, Dec 22 pull).
+Refresh due: rider guide (Yarbo Y40 + Mower Pro price); lifespan and cordless-vs-corded charts still show the Sora 10 at $469 (text fixed Dec 30).

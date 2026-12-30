@@ -4,11 +4,11 @@ description: Cordless vs corded robotic pool cleaner: 10 models compared on pric
 hub: pool-robots
 type: Comparison
 date: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-30
 minutes: 11
 ---
 
-**Buy corded if you have a GFCI outlet near the pool and the pool is over about 33 ft long; buy cordless if there's no outlet, the pool is small to mid-size, or you'd rather charge a battery than untangle a cable.** Corded robots never run out of charge and have no battery to fade, and the cheapest one we found, the CHASING Hydro 4 SE, is $429. The cheapest good cordless pick is the Beatbot Sora 10 at $469. If you can't decide, the CHASING Hydro 4 ($539) runs corded and takes a $299 add-on battery, so you can switch later.
+**Buy corded if you have a GFCI outlet near the pool and the pool is over about 33 ft long; buy cordless if there's no outlet, the pool is small to mid-size, or you'd rather charge a battery than untangle a cable.** Corded robots never run out of charge and have no battery to fade, and the cheapest one we found, the CHASING Hydro 4 SE, is $429. The cheapest good cordless pick is the Beatbot Sora 10 at $499. If you can't decide, the CHASING Hydro 4 ($539) runs corded and takes a $299 add-on battery, so you can switch later.
 
 This comparison was researched from specs, prices and owner feedback on December 25, 2026. We haven't run these robots ourselves. Flow rates, run times and pool sizes are each maker's own claims, and they're best-case numbers.
 
@@ -34,7 +34,7 @@ Ten robots, five of each type, with prices from the maker's own store unless not
 | CHASING Hydro 4 + Battery Buoy | Cordless with add-on | $539 + $299 buoy | Up to 3.5 h on the buoy | 5,070 GPH | 14.3 lb robot | Same as above | Yes: buoy $299 | 2 yr (buoy: not stated) | [Battery Buoy](https://www.chasingcleaner.com/products/battery-buoy-for-hydro-4-battery-mode) |
 | Dolphin Nautilus CC Plus Wi-Fi | Corded, swivel | $849 (out of stock) | Cable length not stated; 2 h default cycle | 4,500 GPH | 20.8 lb | 40 ft | No battery | 1 yr | [Maytronics](https://maytronics.com/en-us/store/residential-pools/best-seller-cleaners/dolphin-nautilus-cc-plus-w%2Fwi-fi/99996406-PCI.html) |
 | Dolphin Premier | Corded, swivel, weekly timer | $2,499 | Cable length not stated; 3 h default cycle | 4,500 GPH | 20.3 lb | 50 ft | No battery | 3 yr | [Maytronics](https://maytronics.com/en-us/store/residential-pools/best-seller-cleaners/dolphin-premier/99996339-SPL.html) |
-| Beatbot Sora 10 | Cordless | $469 (reg. $699) | Up to 5 h floor; 4 h floor, walls, waterline; 3.5 h charge | 6,800 GPH | 18.7 lb | 3,229 sq ft | Not listed | 2 yr | [Beatbot](https://beatbot.com/products/sora-10) |
+| Beatbot Sora 10 | Cordless | $499 (reg. $699) | Up to 5 h floor; 4 h floor, walls, waterline; 3.5 h charge | 6,800 GPH | 18.7 lb | 3,229 sq ft | Not listed | 2 yr | [Beatbot](https://beatbot.com/products/sora-10) |
 | Aiper Scuba S1 | Cordless | $498 on aiper.com (reg. $769.99) | About 150 min | 4,200 GPH | Not stated | Not stated | Not listed | 2 yr | [Aiper](https://aiper.com/us/products/aiper-scuba-s1-cordless-robotic-pool-cleaner-2024) |
 | Beatbot Sora 70 | Cordless, also skims the surface | $1,199 (reg. $1,499) | Up to 7 h surface, 5 h floor; 4.5 h charge | 6,800 GPH | 22.9 lb | 3,229 sq ft | Not listed | 3 yr | [Beatbot](https://beatbot.com/products/sora-70) |
 | Polaris Freedom | Cordless | $1,199, out of stock online ($100 mail-in rebate to 12/31) | Up to 2.5 h; 4 h charge | Not stated | 20 lb | 50 ft | Yes: about $732 | 2 yr | [Leslie's](https://lesliespool.com/polaris-freedom-cordless-robotic-pool-cleaner/63426.html) |
@@ -88,7 +88,7 @@ About $430 to $940 for the budget setups and $1,800 to $2,800 for the premium on
 |---|---|---|---|
 | CHASING Hydro 4 SE, corded, lasts 5 years | $429 | $429 | $86 |
 | CHASING Hydro 4 SE, corded, replaced at year 3 | $429 × 2 | $858 | $172 |
-| Beatbot Sora 10, cordless, replaced at year 3 | $469 × 2 | $938 | $188 |
+| Beatbot Sora 10, cordless, replaced at year 3 | $499 × 2 | $998 | $200 |
 | CHASING Hydro 4 + Battery Buoy, one new buoy | $539 + $299 + $299 | $1,137 | $227 |
 | Polaris Freedom, cordless, one battery block | $1,099 after rebate + $731.95 | $1,830.95 | $366 |
 | Beatbot Sora 70, cordless, replaced at year 4 | $1,199 × 2 | $2,398 | $480 |
@@ -96,11 +96,13 @@ About $430 to $940 for the budget setups and $1,800 to $2,800 for the premium on
 
 ![Bar chart of 5-year cost for seven corded and cordless pool robot setups, from $429 for a CHASING Hydro 4 SE that lasts to $2,799 for a Dolphin Premier with one new cable](/img/cordless-vs-corded-robotic-pool-cleaner-5-year-cost.png)
 
-*Purchase price plus the likeliest replacement, from the table above. Sources: maker and retailer pages, checked December 23 and 25, 2026.*
+*Purchase price plus the likeliest replacement, from the table above. Sources: maker and retailer pages, checked December 23 and 25, 2026. The chart was drawn then: the Sora 10 bar shows $938, and at the December 30 price of $499 it is $998, still third.*
+
+*What changed on December 30, 2026: the Beatbot Sora 10 rose from $469 to $499, so its 5-year figure went from $938 to $998. The CHASING Hydro 4 SE ($429), Hydro 4 ($539), Battery Buoy ($299) and Sora 70 ($1,199) were re-checked and haven't moved; the other rows were last checked December 23 to 25.*
 
 Electricity barely moves these numbers. Charging a Sora 10 takes at most 0.23 kWh (65 W for 3.5 hours by Beatbot's figures); 90 charges a year at the [EIA US average of 18.64¢ per kWh](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) is about **$4 a year**. CHASING and Maytronics don't publish the power supply's wattage, so we couldn't do the same math for corded robots.
 
-The budget corded robot wins on paper, and it's our pick for a typical in-ground pool with an outlet nearby. The catch is that the Hydro 4 SE has a 2-year warranty and no long-term owner record, so the $172-a-year line is the safer one to plan on. The Sora 10 costs only $16 a year more in that case and you never touch a cable.
+The budget corded robot wins on paper, and it's our pick for a typical in-ground pool with an outlet nearby. The catch is that the Hydro 4 SE has a 2-year warranty and no long-term owner record, so the $172-a-year line is the safer one to plan on. The Sora 10 costs $28 a year more in that case and you never touch a cable.
 
 To run your own numbers against a pool service, use the [pool robot cost calculator](/pool-robot-cost-calculator/).
 
@@ -110,7 +112,7 @@ Go corded when the pool is long, deep or busy, and cordless when it's small, out
 
 **Pick corded if:** your pool is over 33 ft long (the Liberty 400's limit) or you want daily, unattended cleaning on a timer. The Dolphin Premier covers 50 ft and has a weekly timer; the Hydro 4 SE is the budget version. You'll need a GFCI outlet within reach of the power supply, since the cable runs from there.
 
-**Pick cordless if:** there's no outlet near the pool, the cable routine sounds like a chore you'll skip, or you run the robot once or twice a week. The Sora 10 at $469 is the value pick; spend up to the Sora 70 only if you want surface skimming.
+**Pick cordless if:** there's no outlet near the pool, the cable routine sounds like a chore you'll skip, or you run the robot once or twice a week. The Sora 10 at $499 is the value pick; spend up to the Sora 70 only if you want surface skimming.
 
 **Pick the CHASING Hydro 4 if:** you're not sure. Run it corded at $539 and buy the $299 Battery Buoy later if the cable annoys you. It's also the only cordless setup under $700 where the battery is a part you can order today. CHASING doesn't state a warranty for the buoy, and we found no owner reports on how it holds up.
 
@@ -134,7 +136,7 @@ No one publishes how GPH is measured, so the flow-rate figures can't be compared
 
 ### Are cordless robotic pool cleaners worth it?
 
-Yes, if there's no outlet near your pool or you'll run it once or twice a week. Expect to replace a sealed-battery model after 3 to 4 years, which still works out to about $190 a year for a $469 Sora 10.
+Yes, if there's no outlet near your pool or you'll run it once or twice a week. Expect to replace a sealed-battery model after 3 to 4 years, which still works out to about $200 a year for a $499 Sora 10.
 
 ### Do corded pool robots clean better than cordless?
 
