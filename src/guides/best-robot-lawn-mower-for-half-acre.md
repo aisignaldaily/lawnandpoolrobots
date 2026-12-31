@@ -110,7 +110,7 @@ Skip it if your half acre is mostly steep banks past 45%, a rough field, or lawn
 
 ## What we couldn't verify
 
-ANTHBOT's US product page wouldn't load for us on December 14, so the Genie 1000's price isn't re-checked. On December 12 its page showed $799 on sale, and TechRadar's review lists it at $1,199. Check it at checkout. Ecovacs doesn't state a rated area or warranty on its A2000 page. Dreame's A3 AWD page gives the free 4G period as both 1 year and 3 years. Mammotion and Sunseeker list no battery replacement price, and Mammotion's 4G renewal price wasn't shown on the product page. Navimow doesn't publish a cutting height for the H2.
+ANTHBOT's US product page wouldn't load for us on December 14, so the Genie 1000's price isn't re-checked. On December 12 its page showed $799 on sale, and TechRadar's review lists it at $1,199. Check it at checkout. Ecovacs doesn't state a rated area or warranty on its A2000 page. Dreame's A3 AWD page gives the free 4G period as both 1 year and 3 years. Mammotion and Sunseeker list no battery replacement price, and Mammotion's 4G renewal price wasn't shown on the product page. Navimow's product page doesn't list a cutting height for the H2, but its [support article](https://segwaynavimow.zendesk.com/hc/en-us/articles/54023754541337--Navimow-H2-How-to-adjust-the-cutting-height-on-Navimow-H2) gives 2 to 4 inches for North American units (checked Dec 31). If your lawn is St. Augustine, cut height decides the shortlist: see our [St. Augustine guide](/guides/best-robot-lawn-mower-for-st-augustine-grass/).
 
 ## Is a robot mower safe around kids, dogs and wildlife?
 

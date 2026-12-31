@@ -5,6 +5,7 @@
 Independent buying guides by Raheel, researched from maker specifications, prices checked on the date shown, and owner feedback. Products are not tested in person unless a guide says so. Every guide links its sources.
 
 ## Robot mowers
+- [Best robot lawn mower for St. Augustine grass: 13 compared](https://lawnandpoolrobots.com/guides/best-robot-lawn-mower-for-st-augustine-grass/): Best robot lawn mower for St. Augustine grass, Dec 31, 2026: 13 models compared on cut height, price and 5-year cost. 10 reach the 3.5 inches Floratam needs.
 - [RTK vs LiDAR vs vision vs wire robot mowers: which to buy?](https://lawnandpoolrobots.com/guides/rtk-vs-lidar-vs-vision-robot-mower/): RTK vs LiDAR vs vision vs boundary wire robot mowers, Dec 29, 2026: 10 models compared on what each needs from your yard, weak spots, fees and 5-year cost.
 - [Best robot lawn mower for yards with trees: 11 compared](https://lawnandpoolrobots.com/guides/best-robot-lawn-mower-for-yards-with-trees/): Best robot lawn mower for yards with trees, Dec 28, 2026: 11 LiDAR, RTK and wired models compared on price, tree rules, fees and 5-year cost.
 - [Costco robot lawn mower vs buying direct: price and returns](https://lawnandpoolrobots.com/guides/costco-robot-lawn-mower/): Costco robot lawn mowers vs buying direct on Dec 24, 2026: Sunseeker S4 and X7 prices, the Sam's Club MOVA deal, return windows at 10 stores and 5-year cost.
