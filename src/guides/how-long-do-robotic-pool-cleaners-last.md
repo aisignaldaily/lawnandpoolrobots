@@ -159,6 +159,7 @@ No independent reliability data exists that we could find, so nobody can rank br
 
 ## Related guides and tools
 
+- [Best robotic pool cleaner under $500: 9 compared](/guides/best-robotic-pool-cleaner-under-500/)
 - [Cordless vs corded robotic pool cleaner: which to buy?](/guides/cordless-vs-corded-robotic-pool-cleaner/)
 - [Aiper vs Beatbot: 11 cordless pool robots compared](/guides/aiper-vs-beatbot/)
 - [Pool heat pump vs gas heater: cost per season](/guides/pool-heat-pump-vs-gas-heater/)

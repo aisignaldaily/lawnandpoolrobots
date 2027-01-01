@@ -112,7 +112,7 @@ Go corded when the pool is long, deep or busy, and cordless when it's small, out
 
 **Pick corded if:** your pool is over 33 ft long (the Liberty 400's limit) or you want daily, unattended cleaning on a timer. The Dolphin Premier covers 50 ft and has a weekly timer; the Hydro 4 SE is the budget version. You'll need a GFCI outlet within reach of the power supply, since the cable runs from there.
 
-**Pick cordless if:** there's no outlet near the pool, the cable routine sounds like a chore you'll skip, or you run the robot once or twice a week. The Sora 10 at $499 is the value pick; spend up to the Sora 70 only if you want surface skimming.
+**Pick cordless if:** there's no outlet near the pool, the cable routine sounds like a chore you'll skip, or you run the robot once or twice a week. The Sora 10 at $499 is the value pick (see our [under-$500 comparison](/guides/best-robotic-pool-cleaner-under-500/)); spend up to the Sora 70 only if you want surface skimming.
 
 **Pick the CHASING Hydro 4 if:** you're not sure. Run it corded at $539 and buy the $299 Battery Buoy later if the cable annoys you. It's also the only cordless setup under $700 where the battery is a part you can order today. CHASING doesn't state a warranty for the buoy, and we found no owner reports on how it holds up.
 
@@ -160,6 +160,7 @@ Yes. The CHASING Hydro 4 is sold corded at $539 and runs cordless with its $299 
 
 ## Related guides and tools
 
+- [Best robotic pool cleaner under $500: 9 compared](/guides/best-robotic-pool-cleaner-under-500/)
 - [How long do robotic pool cleaners last? Cost per year](/guides/how-long-do-robotic-pool-cleaners-last/)
 - [Aiper vs Beatbot: 11 cordless pool robots compared](/guides/aiper-vs-beatbot/)
 - [Pool robot cost calculator](/pool-robot-cost-calculator/)
